@@ -2243895,6 +2243895,188 @@
 "filterAuthor": "human"
 },
 {
+"title": "Street Fighter",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/street-fighter/#dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 19.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000385280679023",
+"-1.998682108618685",
+"0.9982992772204718"
+],
+"a": [
+"1.9986828457209633",
+"-0.9986838207972161"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 19.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000385280679023",
+"-1.998682108618685",
+"0.9982992772204718"
+],
+"a": [
+"1.9986828457209633",
+"-0.9986838207972161"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 19.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000385280679023",
+"-1.998682108618685",
+"0.9982992772204718"
+],
+"a": [
+"1.9986828457209633",
+"-0.9986838207972161"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 19.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000385280679023",
+"-1.998682108618685",
+"0.9982992772204718"
+],
+"a": [
+"1.9986828457209633",
+"-0.9986838207972161"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 30.0,
+"gain": -3.3,
+"q": 2.6,
+"biquads": {
+"96000": {
+"b": [
+"0.9998557431278665",
+"-1.999083383474434",
+"0.9992314939000545"
+],
+"a": [
+"1.999083383474434",
+"-0.9990872370279209"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 60.0,
+"gain": 0.1,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000075303140679",
+"-1.998683955117732",
+"0.9986918360120328"
+],
+"a": [
+"1.998683955117732",
+"-0.9986993663261007"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 80.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000030062545675",
+"-1.9947802614526042",
+"0.9947775432360203"
+],
+"a": [
+"1.9947802614526042",
+"-0.9948076057816954"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/S/Street%20Fighter/Street%20Fighter%20(2026)%20(IMAX)%204K%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/S/Street%20Fighter/Street%20Fighter%20(2026)%20(IMAX)%204K%20DD%2B%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "street fighter",
+"edition": "IMAX",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
+"theMovieDB": "1153576",
+"rating": "PG-13",
+"runtime": "120",
+"genres": [
+"Action",
+"Fantasy"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Street Fighter (2026) (IMAX) BEQ DD+ Atmos",
+"digest": "d49648afa9909ba1c7ac1166040bf1abdd5a4655c8e9aeb366420b59a5ec51de",
+"created_at": 1795977979,
+"updated_at": 1795977979,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Stripes",
 "year": "1981",
 "audioTypes": [
