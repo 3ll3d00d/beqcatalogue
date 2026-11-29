@@ -2097075,6 +2097075,567 @@
 "filterAuthor": "human"
 },
 {
+"title": "Batman: The Killing Joke",
+"year": "2016",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/batman-the-killing-joke/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": -10.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"0.9996180573747349",
+"-1.9982548203276072",
+"0.9986373044807151"
+],
+"a": [
+"1.9982542348608285",
+"-0.9982559473222287"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 32.0,
+"gain": -2.1,
+"q": 2.6,
+"biquads": {
+"96000": {
+"b": [
+"0.9999024292094133",
+"-1.9990869844054335",
+"0.9991889396924113"
+],
+"a": [
+"1.9990869844054335",
+"-0.9990913689018248"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 60.0,
+"gain": 0.1,
+"q": 2.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000112917994781",
+"-1.998034277452017",
+"0.9980383918514524"
+],
+"a": [
+"1.998034277452017",
+"-0.9980496836509306"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/B/Batman/Batman%20-%20The%20Killing%20Joke%20(2016)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/B/Batman/Batman%20-%20The%20Killing%20Joke%20(2016)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "batman: the killing joke",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "As Batman hunts for the escaped Joker, the Clown Prince of Crime attacks the Gordon family to prove a diabolical point mirroring his own fall into madness.",
+"theMovieDB": "382322",
+"rating": "R",
+"runtime": "77",
+"genres": [
+"Animation",
+"Crime",
+"Drama",
+"Action",
+"Thriller"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Batman- The Killing Joke (2016) BEQ DD+",
+"digest": "1f6a2a8fd038fcfcee5566412d761a0597e76dccb288b4f04fab1c4ccb7c86ba",
+"created_at": 1795925216,
+"updated_at": 1795925216,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "Batman: The Long Halloween, Part One",
+"year": "2021",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/batman-the-long-halloween-part-one/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 28.0,
+"gain": -6.4,
+"q": 2.3,
+"biquads": {
+"96000": {
+"b": [
+"0.9996999424652091",
+"-1.998845608415658",
+"0.9991490224237404"
+],
+"a": [
+"1.998845608415658",
+"-0.9988489648889495"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 60.0,
+"gain": 0.4,
+"q": 2.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000451716939236",
+"-1.9980676368035568",
+"0.99803787156577"
+],
+"a": [
+"1.9980676368035568",
+"-0.9980830432596935"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 100.0,
+"gain": 0.2,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000025090626399",
+"-1.9978028596907451",
+"0.9978205595935006"
+],
+"a": [
+"1.9978028596907451",
+"-0.9978456502198997"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/B/Batman/Batman%20-%20The%20Long%20Halloween%20Part%201%20(2021)%204K%20HDR%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/B/Batman/Batman%20-%20The%20Long%20Halloween%20Part%201%20(2021)%204K%20HDR%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "batman: the long halloween, part one",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Following a brutal series of murders taking place on Halloween, Thanksgiving, and Christmas, Gotham City's young vigilante known as the Batman sets out to pursue the mysterious serial killer alongside police officer James Gordon and district attorney Harvey Dent.",
+"theMovieDB": "736073",
+"rating": "PG-13",
+"runtime": "86",
+"genres": [
+"Animation",
+"Mystery",
+"Action",
+"Crime"
+],
+"altTitle": "",
+"collection": {
+"id": "785583",
+"name": "Batman: The Long Halloween Collection"
+},
+"underlying": "Batman- The Long Halloween, Part One (2021) BEQ DD+",
+"digest": "194f5cb689df005f485c4b6d91ff288b85cbfece93a52b0a6b422f174d776487",
+"created_at": 1795925216,
+"updated_at": 1795925216,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "Batman: The Long Halloween, Part Two",
+"year": "2021",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/batman-the-long-halloween-part-two/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000379806853703",
+"-1.998592654274975",
+"0.9982154841895409"
+],
+"a": [
+"1.9985934167011294",
+"-0.998594528617089"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000379806853703",
+"-1.998592654274975",
+"0.9982154841895409"
+],
+"a": [
+"1.9985934167011294",
+"-0.998594528617089"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000379806853703",
+"-1.998592654274975",
+"0.9982154841895409"
+],
+"a": [
+"1.9985934167011294",
+"-0.998594528617089"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000379806853703",
+"-1.998592654274975",
+"0.9982154841895409"
+],
+"a": [
+"1.9985934167011294",
+"-0.998594528617089"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000379806853703",
+"-1.998592654274975",
+"0.9982154841895409"
+],
+"a": [
+"1.9985934167011294",
+"-0.998594528617089"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 28.0,
+"gain": -5.9,
+"q": 2.2,
+"biquads": {
+"96000": {
+"b": [
+"0.9997117861225386",
+"-1.998827440938527",
+"0.9991190112587731"
+],
+"a": [
+"1.998827440938527",
+"-0.9988307973813115"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 69.0,
+"gain": 0.3,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000778201393181",
+"-1.995550775152881",
+"0.9954933044285988"
+],
+"a": [
+"1.995550775152881",
+"-0.9955711245679171"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/B/Batman/Batman%20-%20The%20Long%20Halloween%20Part%20Two%20(2021)%204K%20HDR%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/B/Batman/Batman%20-%20The%20Long%20Halloween%20Part%20Two%20(2021)%204K%20HDR%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "batman: the long halloween, part two",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "As Gotham City's young vigilante, the Batman, struggles to pursue a brutal serial killer, district attorney Harvey Dent gets caught in a feud involving the criminal family of the Falcones.",
+"theMovieDB": "736074",
+"rating": "R",
+"runtime": "88",
+"genres": [
+"Animation",
+"Mystery",
+"Action",
+"Crime"
+],
+"altTitle": "",
+"collection": {
+"id": "785583",
+"name": "Batman: The Long Halloween Collection"
+},
+"underlying": "Batman- The Long Halloween, Part Two (2021) BEQ DD+",
+"digest": "33c3276742aad16b2f380638c2dfa7fadae9cce2f1c32d45e91e9e3aee8df809",
+"created_at": 1795925216,
+"updated_at": 1795925216,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Battle of Oslo",
 "year": "2025",
 "audioTypes": [
@@ -2113319,6 +2113880,132 @@
 "filterAuthor": "human"
 },
 {
+"title": "Charming",
+"year": "2018",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/charming/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 6.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000378758967842",
+"-1.9981632082754461",
+"0.9977882276286283"
+],
+"a": [
+"1.9981641506128272",
+"-0.9981660442590887"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 6.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000378758967842",
+"-1.9981632082754461",
+"0.9977882276286283"
+],
+"a": [
+"1.9981641506128272",
+"-0.9981660442590887"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 36.0,
+"gain": -1.7,
+"q": 2.4,
+"biquads": {
+"96000": {
+"b": [
+"0.9999038250371616",
+"-1.998912358682971",
+"0.9990140822920166"
+],
+"a": [
+"1.998912358682971",
+"-0.998917907329178"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 100.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000375537116137",
+"-1.9934710360146628",
+"0.9934761800497618"
+],
+"a": [
+"1.9934710360146628",
+"-0.9935137337613755"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/C/Charming/Charming%20(2018)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/C/Charming/Charming%20(2018)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "charming",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Three fairy tale princesses find themselves engaged to the same guy, Prince Charming.",
+"theMovieDB": "354279",
+"rating": "G",
+"runtime": "90",
+"genres": [
+"Animation",
+"Adventure",
+"Comedy",
+"Family",
+"Fantasy"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Charming (2018) BEQ DD+",
+"digest": "e3e25b883c2d0a3e84cde2484451bee76e68d04e29a0650a6264c6e51aed3e5d",
+"created_at": 1795925216,
+"updated_at": 1795925216,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Child's Play",
 "year": "2019",
 "audioTypes": [
@@ -2114272,6 +2114959,149 @@
 ],
 "audioChannelCounts": [
 "5.1"
+],
+"filterAuthor": "human"
+},
+{
+"title": "City of Ember",
+"year": "2008",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/city-of-ember/#dd",
+"filters": [
+{
+"type": "PeakingEQ",
+"freq": 17.0,
+"gain": 3.4,
+"q": 2.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000109554931414",
+"-1.9995414339193474",
+"0.9994331166889553"
+],
+"a": [
+"1.9995414339193474",
+"-0.9995426716203695"
+]
+}
+}
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000379806853703",
+"-1.998592654274975",
+"0.9982154841895409"
+],
+"a": [
+"1.9985934167011294",
+"-0.998594528617089"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000379806853703",
+"-1.998592654274975",
+"0.9982154841895409"
+],
+"a": [
+"1.9985934167011294",
+"-0.998594528617089"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 30.0,
+"gain": -2.3,
+"q": 2.4,
+"biquads": {
+"96000": {
+"b": [
+"0.9998914156521007",
+"-1.9990626437091448",
+"0.999175081570552"
+],
+"a": [
+"1.9990626437091448",
+"-0.9990664972226525"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 60.0,
+"gain": 0.1,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000075303140679",
+"-1.998683955117732",
+"0.9986918360120328"
+],
+"a": [
+"1.998683955117732",
+"-0.9986993663261007"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/C/City%20of%20Ember/City%20of%20Ember%20(2008)%202K%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/C/City%20of%20Ember/City%20of%20Ember%20(2008)%202K%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "city of ember",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "For generations, the people of the City of Ember have flourished in an amazing world of glittering lights. But Ember's once powerful generator is failing and the great lamps that illuminate the city are starting to flicker. Now, two teenagers, in a race against time, must search Ember for clues that will unlock the ancient mystery of the city's existence, before the the lights go out forever.",
+"theMovieDB": "13600",
+"rating": "PG",
+"runtime": "95",
+"genres": [
+"Adventure",
+"Family",
+"Fantasy"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "City of Ember (2008) BEQ DD+",
+"digest": "a9a3d7e2c99b5d11632d2e9b591095f58c7d1b905a75d27d921033be08089ecc",
+"created_at": 1795925216,
+"updated_at": 1795925216,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
 ],
 "filterAuthor": "human"
 },
@@ -2120810,6 +2121640,153 @@
 "filterAuthor": "human"
 },
 {
+"title": "Crank",
+"year": "2006",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/crank/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 23.0,
+"gain": 7.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0004072648713422",
+"-1.9983580210059806",
+"0.9979541439269431"
+],
+"a": [
+"1.9983589582665149",
+"-0.9983604715377506"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 23.0,
+"gain": 7.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0004072648713422",
+"-1.9983580210059806",
+"0.9979541439269431"
+],
+"a": [
+"1.9983589582665149",
+"-0.9983604715377506"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 23.0,
+"gain": 7.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0004072648713422",
+"-1.9983580210059806",
+"0.9979541439269431"
+],
+"a": [
+"1.9983589582665149",
+"-0.9983604715377506"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 32.0,
+"gain": -3.4,
+"q": 2.2,
+"biquads": {
+"96000": {
+"b": [
+"0.9998125920316423",
+"-1.9988384803989512",
+"0.9990302723186686"
+],
+"a": [
+"1.9988384803989512",
+"-0.9988428643503111"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 80.0,
+"gain": 0.2,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000601269835425",
+"-1.994809988069973",
+"0.9947772058230127"
+],
+"a": [
+"1.994809988069973",
+"-0.9948373328065552"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/C/Crank/Crank%20(2006)%20(Directors%20Cut)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/C/Crank/Crank%20(2006)%20(Directors%20Cut)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "crank",
+"edition": "Director\"s Cut",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Chev Chelios, a hit man wanting to go straight, lets his latest target slip away. Then he awakes the next morning to a phone call that informs him he has been poisoned and has only an hour to live unless he keeps adrenaline coursing through his body while he searches for an antidote.",
+"theMovieDB": "1948",
+"rating": "R",
+"runtime": "88",
+"genres": [
+"Action",
+"Thriller",
+"Crime"
+],
+"altTitle": "",
+"collection": {
+"id": "64751",
+"name": "Crank Collection"
+},
+"underlying": "Crank (2006) (Director's Cut) BEQ DD+",
+"digest": "020dd718bf804d2ac45ed30ea58ee2fdc980181af815a2ecbc2e75419b5db953",
+"created_at": 1795925216,
+"updated_at": 1795925216,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Crater",
 "year": "2023",
 "audioTypes": [
@@ -2121707,6 +2122684,92 @@
 ],
 "audioChannelCounts": [
 "5.1"
+],
+"filterAuthor": "human"
+},
+{
+"title": "Creed",
+"year": "2015",
+"audioTypes": [
+"DTS-HD MA 7.1"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/creed/#dts-hd-ma-71",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 6.6,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003336386508712",
+"-1.9985558348352108",
+"0.9982246997786056"
+],
+"a": [
+"1.998556501122835",
+"-0.998557672141853"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 36.0,
+"gain": -0.4,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"0.99998192122251",
+"-1.9991910817174268",
+"0.9992147099148126"
+],
+"a": [
+"1.9991910817174268",
+"-0.9991966311373225"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/C/Creed/Creed%20(2015)%202K%20DTS-HD%20MA%207.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/C/Creed/Creed%20(2015)%202K%20DTS-HD%20MA%207.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "creed",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "The former World Heavyweight Champion Rocky Balboa serves as a trainer and mentor to Adonis Johnson, the son of his late friend and former rival Apollo Creed.",
+"theMovieDB": "312221",
+"rating": "PG-13",
+"runtime": "133",
+"genres": [
+"Drama"
+],
+"altTitle": "",
+"collection": {
+"id": "553717",
+"name": "Creed Collection"
+},
+"underlying": "Creed (2015) BEQ DTS-HD MA 7.1",
+"digest": "73ce68d22f7a9fb0a6365f1a6f3e8e7de9228fc637433fa5e2b0d0b1c30e9968",
+"created_at": 1795925216,
+"updated_at": 1795925216,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"7.1"
 ],
 "filterAuthor": "human"
 },
@@ -2144232,6 +2145295,130 @@
 "digest": "414e09e88d014e458776fd0846bc89058ba930c173ded94072f9b1520984fd4d",
 "created_at": 1750133528,
 "updated_at": 1750133528,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "Finch",
+"year": "2021",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/finch/#dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 12.0,
+"gain": 9.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002743670245922",
+"-1.9991914071047228",
+"0.9989180752325476"
+],
+"a": [
+"1.9991917410379625",
+"-0.9991921083239"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 12.0,
+"gain": 9.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002743670245922",
+"-1.9991914071047228",
+"0.9989180752325476"
+],
+"a": [
+"1.9991917410379625",
+"-0.9991921083239"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 14.0,
+"gain": 6.0,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001075910061197",
+"-1.9997829541593277",
+"0.999676202664149"
+],
+"a": [
+"1.9997829541593277",
+"-0.9997837936702687"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 20.0,
+"gain": -2.4,
+"q": 2.6,
+"biquads": {
+"96000": {
+"b": [
+"0.9999302430847142",
+"-1.9994204043729311",
+"0.9994918742658655"
+],
+"a": [
+"1.9994204043729311",
+"-0.9994221173505797"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/F/Finch/Finch%20(2021)%20DD%2B%205.1%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/F/Finch/Finch%20(2021)%20DD%2B%205.1%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "finch",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "On a post-apocalyptic Earth, a robot, built to protect the life of his dying creator's beloved dog, learns about life, love, friendship, and what it means to be human.",
+"theMovieDB": "522402",
+"rating": "PG-13",
+"runtime": "116",
+"genres": [
+"Science Fiction",
+"Drama",
+"Adventure"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Finch (2021) BEQ DD+ Atmos",
+"digest": "11b0e743ccc9085db93f554144aed130e121cdea3e52117535d04aeccc2574dd",
+"created_at": 1795925216,
+"updated_at": 1795925216,
 "audioCodecs": [
 "DD+ Atmos"
 ],
@@ -2172847,6 +2174034,133 @@
 "updated_at": 1780371238,
 "audioCodecs": [
 "DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "Iron Man 3",
+"year": "2013",
+"audioTypes": [
+"Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/iron-man-3/#atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 7.8,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000494102936131",
+"-1.998255608972413",
+"0.9977656970490337"
+],
+"a": [
+"1.9982568508108194",
+"-0.9982585581467586"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 7.8,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000494102936131",
+"-1.998255608972413",
+"0.9977656970490337"
+],
+"a": [
+"1.9982568508108194",
+"-0.9982585581467586"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 36.0,
+"gain": -2.3,
+"q": 2.4,
+"biquads": {
+"96000": {
+"b": [
+"0.9998697109818555",
+"-1.998874353004505",
+"0.9990101905633595"
+],
+"a": [
+"1.998874353004505",
+"-0.9988799015452149"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/I/Iron%20Man/Iron%20Man%203%20(2013)%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/I/Iron%20Man/Iron%20Man%203%20(2013)%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "iron man 3",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Plagued with worry and insomnia since saving New York from destruction, Tony Stark, now, is more dependent on the suits that give him his Iron Man persona\u2014so much so that every aspect of his life is affected, including his relationship with Pepper. After a malevolent enemy known as the Mandarin reduces his personal world to rubble, Tony must rely solely on instinct and ingenuity to avenge his losses and protect the people he loves, as he begins an odyssey of rebuilding and retribution.",
+"theMovieDB": "68721",
+"rating": "PG-13",
+"runtime": "130",
+"genres": [
+"Action",
+"Adventure",
+"Science Fiction"
+],
+"altTitle": "",
+"collection": {
+"id": "131292",
+"name": "Iron Man Collection"
+},
+"underlying": "Iron Man 3 (2013) BEQ Atmos",
+"digest": "37b1fcff53e0202d07dd489eab80f377c4196e6c2ad04d527975eb30f9c79e89",
+"created_at": 1795925216,
+"updated_at": 1795925216,
+"audioCodecs": [
+"Atmos"
 ],
 "audioChannelCounts": [
 ""
