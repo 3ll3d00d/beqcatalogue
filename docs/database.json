@@ -2079074,6 +2079074,129 @@
 "filterAuthor": "human"
 },
 {
+"title": "A Loose End",
+"year": "2025",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/a-loose-end/#dd",
+"filters": [
+{
+"type": "PeakingEQ",
+"freq": 18.0,
+"gain": 7.0,
+"q": 2.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0002437861999698",
+"-1.9996050028666894",
+"0.9993626043065302"
+],
+"a": [
+"1.9996050028666894",
+"-0.9996063905065"
+]
+}
+}
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 4.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002014249662",
+"-1.99844392513423",
+"0.9982446556261616"
+],
+"a": [
+"1.9984443228622264",
+"-0.998445682864365"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 31.0,
+"gain": -1.4,
+"q": 2.2,
+"biquads": {
+"96000": {
+"b": [
+"0.9999256323469181",
+"-1.998996736265164",
+"0.9990752184791257"
+],
+"a": [
+"1.998996736265164",
+"-0.9990008508260441"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 50.0,
+"gain": -0.1,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"0.999993724092513",
+"-1.9988927719287886",
+"0.9989097511614332"
+],
+"a": [
+"1.9988927719287886",
+"-0.9989034752539461"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/A/A%20Loose%20End/A%20Loose%20End%20(2025)%204K%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/A/A%20Loose%20End/A%20Loose%20End%20(2025)%204K%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "a loose end",
+"edition": "",
+"note": "",
+"language": "Spanish",
+"source": "Disc",
+"overview": "Santiago, an Argentine police corporal, crosses the border into Uruguay fleeing from other police officers who are looking for him. Using his uniform, he inspects regional food stalls, sampling dairy products and cold cuts to survive, while trying to go unnoticed among the locals. Without money or lodging, but with empathy and cunning, he begins to plot a new life, receiving help from local characters he meets along the way and even finding what he believes to be the love of his life.",
+"theMovieDB": "1339367",
+"rating": "",
+"runtime": "95",
+"genres": [
+"Comedy",
+"Drama",
+"Thriller"
+],
+"altTitle": "Un cabo suelto",
+"collection": {},
+"underlying": "A Loose End (2025) BEQ DD+",
+"digest": "b02b58891bb2088e71e2ab00550ac889f6bb1163e456149303ebe9726e5a64a2",
+"created_at": 1796013261,
+"updated_at": 1796013261,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "A Man Called Otto",
 "year": "2022",
 "audioTypes": [
@@ -2083059,6 +2083182,168 @@
 "filterAuthor": "human"
 },
 {
+"title": "Air Force One",
+"year": "1997",
+"audioTypes": [
+"Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/air-force-one/#atmos",
+"filters": [
+{
+"type": "PeakingEQ",
+"freq": 19.0,
+"gain": 3.6,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000086502759587",
+"-1.9996615796815689",
+"0.9995766230706801"
+],
+"a": [
+"1.9996615796815689",
+"-0.9996631258302671"
+]
+}
+}
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 7.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005312684657173",
+"-1.9978578502044881",
+"0.9973323440309325"
+],
+"a": [
+"1.997859444389888",
+"-0.99786201831125"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 7.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005312684657173",
+"-1.9978578502044881",
+"0.9973323440309325"
+],
+"a": [
+"1.997859444389888",
+"-0.99786201831125"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 37.0,
+"gain": -4.0,
+"q": 2.1,
+"biquads": {
+"96000": {
+"b": [
+"0.9997323162036675",
+"-1.9985434469071828",
+"0.9988169908082531"
+],
+"a": [
+"1.9985434469071828",
+"-0.9985493070119209"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.2,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000067620955594",
+"-1.9941592828797094",
+"0.9941262589221723"
+],
+"a": [
+"1.9941592828797094",
+"-0.9941938798777665"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/A/Air%20Force%20One/Air%20Force%20One%20(1997)%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/A/Air%20Force%20One/Air%20Force%20One%20(1997)%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "air force one",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "When Russian neo-nationalists hijack Air Force One, the world's most secure and extraordinary aircraft, the President is faced with a nearly impossible decision to give in to terrorist demands or sacrifice not only the country's dignity, but the lives of his wife and daughter.",
+"theMovieDB": "9772",
+"rating": "R",
+"runtime": "124",
+"genres": [
+"Action",
+"Thriller"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Air Force One (1997) BEQ Atmos",
+"digest": "3ce89a47999b2ad839a033ad34198bc2a49d45ee9f20e58486b5d2a0527f3b2b",
+"created_at": 1796013261,
+"updated_at": 1796013261,
+"audioCodecs": [
+"Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Aladdin",
 "year": "2019",
 "audioTypes": [
@@ -2085075,6 +2085360,130 @@
 "updated_at": 1794511797,
 "audioCodecs": [
 "DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "Alma & the Wolf",
+"year": "2025",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/alma-the-wolf/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 6.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000328523374608",
+"-1.9985516843199689",
+"0.9982256501640028"
+],
+"a": [
+"1.9985523400408225",
+"-0.9985535178177568"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 6.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000328523374608",
+"-1.9985516843199689",
+"0.9982256501640028"
+],
+"a": [
+"1.9985523400408225",
+"-0.9985535178177568"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 27.0,
+"gain": -2.4,
+"q": 2.2,
+"biquads": {
+"96000": {
+"b": [
+"0.9998887251835508",
+"-1.9990750519539382",
+"0.9991894481347506"
+],
+"a": [
+"1.9990750519539382",
+"-0.9990781733183013"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/A/Alma%20and%20the%20Wolf/Alma%20and%20the%20Wolf%20(2025)%202K%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/A/Alma%20and%20the%20Wolf/Alma%20and%20the%20Wolf%20(2025)%202K%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "alma & the wolf",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "After a violent animal attack, paranoia spreads through Spiral Creek. But when Deputy Ren Accord gets too close, his son vanishes, and reality begins to fracture.",
+"theMovieDB": "1328956",
+"rating": "R",
+"runtime": "89",
+"genres": [
+"Horror",
+"Mystery",
+"Thriller"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Alma & the Wolf (2025) BEQ DD+",
+"digest": "f6ee6b305a45d6186ababb2d8a28df2cc41d3bbaab14aa35cba2f2f7e7866833",
+"created_at": 1796013261,
+"updated_at": 1796013261,
+"audioCodecs": [
+"DD+"
 ],
 "audioChannelCounts": [
 ""
@@ -2151312,6 +2151721,148 @@
 "filterAuthor": "human"
 },
 {
+"title": "Ghosts: The Possession of Button House",
+"year": "2026",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/ghosts-the-possession-of-button-house/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 9.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000604264759595",
+"-1.9983385615683136",
+"0.9977389188844537"
+],
+"a": [
+"1.998340098488367",
+"-0.9983416467239953"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 9.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000604264759595",
+"-1.9983385615683136",
+"0.9977389188844537"
+],
+"a": [
+"1.998340098488367",
+"-0.9983416467239953"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 30.0,
+"gain": 4.2,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001597439964884",
+"-1.9994823425174009",
+"0.9993264528434571"
+],
+"a": [
+"1.9994823425174009",
+"-0.9994861968399456"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 41.0,
+"gain": -2.4,
+"q": 2.4,
+"biquads": {
+"96000": {
+"b": [
+"0.9998451362869462",
+"-1.998709876427175",
+"0.9988719363870389"
+],
+"a": [
+"1.998709876427175",
+"-0.9987170726739848"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/G/Ghosts%20-%20The%20Possession%20of%20Button%20House/Ghosts%20-%20The%20Possession%20of%20Button%20House%20(2026)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/G/Ghosts%20-%20The%20Possession%20of%20Button%20House/Ghosts%20-%20The%20Possession%20of%20Button%20House%20(2026)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "ghosts: the possession of button house",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "It's a matter of life and death for Alison, Mike, Mia and the Ghosts.",
+"theMovieDB": "1643567",
+"rating": "",
+"runtime": "93",
+"genres": [
+"Fantasy",
+"Comedy"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Ghosts- The Possession of Button House (2026) BEQ DD+",
+"digest": "7cae4d9deede154bed6a3e189e51a707acb0878f76a9ea590d12d44b5fc73f92",
+"created_at": 1796013261,
+"updated_at": 1796013261,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Giant",
 "year": "2026",
 "audioTypes": [
@@ -2154181,6 +2154732,129 @@
 ],
 "audioChannelCounts": [
 "5.1"
+],
+"filterAuthor": "human"
+},
+{
+"title": "Green Lantern: Beware My Power",
+"year": "2022",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/green-lantern-beware-my-power/#dd",
+"filters": [
+{
+"type": "PeakingEQ",
+"freq": 12.0,
+"gain": 5.8,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000890328824896",
+"-1.9998119148943132",
+"0.999723498804247"
+],
+"a": [
+"1.9998119148943132",
+"-0.9998125316867366"
+]
+}
+}
+},
+{
+"type": "LowShelf",
+"freq": 13.0,
+"gain": 10.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003311312431309",
+"-1.9991487868787805",
+"0.9988189424600568"
+],
+"a": [
+"1.9991492268261806",
+"-0.999149633755788"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 16.0,
+"gain": -3.6,
+"q": 2.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9998907501280501",
+"-1.999354944034986",
+"0.9994652901764567"
+],
+"a": [
+"1.999354944034986",
+"-0.9993560403045068"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/G/Green%20Lantern/Green%20Lantern%20-%20Beware%20My%20Power%20(2022)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/G/Green%20Lantern/Green%20Lantern%20-%20Beware%20My%20Power%20(2022)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "green lantern: beware my power",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Recently discharged Marine sniper John Stewart is at a crossroads in his life, one which is only complicated by receiving an extraterrestrial ring which grants him the powers of the Green Lantern of Earth. Unfortunately, the ring doesn't come with instructions - but it does come with baggage, like a horde of interplanetary killers bent on eliminating every Green Lantern in the universe. Now, with the aid of the light-hearted Green Arrow, Adam Strange and Hawkgirl, this reluctant soldier must journey into the heart of a galactic Rann/Thanagar war and somehow succeed where all other Green Lanterns have failed.",
+"theMovieDB": "887357",
+"rating": "PG-13",
+"runtime": "88",
+"genres": [
+"Animation",
+"Science Fiction",
+"Action"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Green Lantern- Beware My Power (2022) BEQ DD+",
+"digest": "5bc881bca6e54ed953965c378140125ae07f9b60f8fe7238ed36ea99d48aa81f",
+"created_at": 1796013261,
+"updated_at": 1796013261,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
 ],
 "filterAuthor": "human"
 },
