@@ -2136662,6 +2136662,131 @@
 "filterAuthor": "human"
 },
 {
+"title": "Early Man",
+"year": "2018",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/early-man/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000379806853703",
+"-1.998592654274975",
+"0.9982154841895409"
+],
+"a": [
+"1.9985934167011294",
+"-0.998594528617089"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000379806853703",
+"-1.998592654274975",
+"0.9982154841895409"
+],
+"a": [
+"1.9985934167011294",
+"-0.998594528617089"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 30.0,
+"gain": -1.9,
+"q": 2.6,
+"biquads": {
+"96000": {
+"b": [
+"0.9999172728273114",
+"-1.9991540275146056",
+"0.9992406083769593"
+],
+"a": [
+"1.9991540275146056",
+"-0.9991578812042706"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 70.0,
+"gain": 0.1,
+"q": 2.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000131716131102",
+"-1.9977040366512853",
+"0.9977118311694377"
+],
+"a": [
+"1.9977040366512853",
+"-0.9977250027825482"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/E/Early%20Man/Early%20Man%20(2018)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/E/Early%20Man/Early%20Man%20(2018)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "early man",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Dug, along with his sidekick Hognob, unite a cavemen tribe to save their hidden valley from being spoiled and, all together as a team, to face the menace of a mysterious and mighty enemy, on the turf of an ancient and sacred sport.",
+"theMovieDB": "387592",
+"rating": "PG",
+"runtime": "89",
+"genres": [
+"Family",
+"Comedy",
+"Animation",
+"Adventure"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Early Man (2018) BEQ DD+",
+"digest": "49901e61ff4bf493040fff37f4f94239358b02ca63c4fb1957187f9a217f6a1c",
+"created_at": 1796014045,
+"updated_at": 1796014045,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Earthquake",
 "year": "1974",
 "audioTypes": [
@@ -2148198,6 +2148323,150 @@
 "updated_at": 1795404465,
 "audioCodecs": [
 "DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "Forgotten Island",
+"year": "2026",
+"audioTypes": [
+"Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/forgotten-island/#atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003041498537468",
+"-1.9989596998348271",
+"0.9986570767526609"
+],
+"a": [
+"1.99896015931126",
+"-0.9989607671299741"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003041498537468",
+"-1.9989596998348271",
+"0.9986570767526609"
+],
+"a": [
+"1.99896015931126",
+"-0.9989607671299741"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003041498537468",
+"-1.9989596998348271",
+"0.9986570767526609"
+],
+"a": [
+"1.99896015931126",
+"-0.9989607671299741"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 24.0,
+"gain": -2.4,
+"q": 2.6,
+"biquads": {
+"96000": {
+"b": [
+"0.999916296549249",
+"-1.9993041144341621",
+"0.999390284430035"
+],
+"a": [
+"1.9993041144341621",
+"-0.9993065809792839"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/F/Forgotten%20Island/Forgotten%20Island%20(2026)%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/F/Forgotten%20Island/Forgotten%20Island%20(2026)%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "forgotten island",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "While celebrating their last night together, high school graduates and best friends Jo and Raissa stumble upon a mysterious portal that transports them to the fantastical island of Nakali. When they discover that the memories of their entire friendship are the price for returning home, Jo and Raissa must race to find a way to leave the island before they forget each other forever.",
+"theMovieDB": "1465063",
+"rating": "PG",
+"runtime": "109",
+"genres": [
+"Animation",
+"Fantasy",
+"Adventure"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Forgotten Island (2026) BEQ Atmos",
+"digest": "3ca292b960b7afe5645aece4ada3844643541534ff61bf8b7354d5d473c2d67b",
+"created_at": 1796014045,
+"updated_at": 1796014045,
+"audioCodecs": [
+"Atmos"
 ],
 "audioChannelCounts": [
 ""
@@ -2163288,6 +2163557,169 @@
 "updated_at": 1743219600,
 "audioCodecs": [
 "Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "Hidden Figures",
+"year": "2016",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/hidden-figures/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002848337203765",
+"-1.9989446566761233",
+"0.9986613063985105"
+],
+"a": [
+"1.9989450856161919",
+"-0.998945711178818"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002848337203765",
+"-1.9989446566761233",
+"0.9986613063985105"
+],
+"a": [
+"1.9989450856161919",
+"-0.998945711178818"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002848337203765",
+"-1.9989446566761233",
+"0.9986613063985105"
+],
+"a": [
+"1.9989450856161919",
+"-0.998945711178818"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002848337203765",
+"-1.9989446566761233",
+"0.9986613063985105"
+],
+"a": [
+"1.9989450856161919",
+"-0.998945711178818"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 20.0,
+"gain": -5.6,
+"q": 2.2,
+"biquads": {
+"96000": {
+"b": [
+"0.9998049359970795",
+"-1.9991772978985034",
+"0.9993740746707943"
+],
+"a": [
+"1.9991772978985034",
+"-0.9991790106678738"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 45.0,
+"gain": 0.3,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000507914853605",
+"-1.9971007089558452",
+"0.9970585793838974"
+],
+"a": [
+"1.9971007089558452",
+"-0.9971093708692579"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/H/Hidden%20Figures/Hidden%20Figures%20(2016)%202K%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/H/Hidden%20Figures/Hidden%20Figures%20(2016)%202K%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "hidden figures",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "HBOMax",
+"overview": "The untold story of Katherine G. Johnson, Dorothy Vaughan and Mary Jackson \u2013 brilliant African-American women working at NASA and serving as the brains behind one of the greatest operations in history \u2013 the launch of astronaut John Glenn into orbit. The visionary trio crossed all gender and race lines to inspire generations to dream big.",
+"theMovieDB": "381284",
+"rating": "PG",
+"runtime": "127",
+"genres": [
+"Drama",
+"History"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Hidden Figures (2016) (HBOMax) BEQ DD+",
+"digest": "ef259d3ca6a2b42ddf2d58d816433eb3faa135a5b03da76d016128077816de50",
+"created_at": 1796014045,
+"updated_at": 1796014045,
+"audioCodecs": [
+"DD+"
 ],
 "audioChannelCounts": [
 ""
@@ -2265127,6 +2265559,172 @@
 "filterAuthor": "human"
 },
 {
+"title": "The Gentleman Thief",
+"year": "2026",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/the-gentleman-thief/#dts-hd-ma-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002848337203765",
+"-1.9989446566761233",
+"0.9986613063985105"
+],
+"a": [
+"1.9989450856161919",
+"-0.998945711178818"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002848337203765",
+"-1.9989446566761233",
+"0.9986613063985105"
+],
+"a": [
+"1.9989450856161919",
+"-0.998945711178818"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002848337203765",
+"-1.9989446566761233",
+"0.9986613063985105"
+],
+"a": [
+"1.9989450856161919",
+"-0.998945711178818"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 15.0,
+"gain": 10.0,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001989390669699",
+"-1.9998150274526028",
+"0.9996170521254338"
+],
+"a": [
+"1.9998150274526028",
+"-0.9998159911924037"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 18.0,
+"gain": 10.0,
+"q": 6.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001193678246918",
+"-1.999888202823648",
+"0.9997702228352953"
+],
+"a": [
+"1.999888202823648",
+"-0.9998895906599872"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 24.0,
+"gain": -3.8,
+"q": 2.4,
+"biquads": {
+"96000": {
+"b": [
+"0.9998557456635244",
+"-1.999183332626787",
+"0.9993300533593755"
+],
+"a": [
+"1.999183332626787",
+"-0.9991857990228998"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Gentleman%20Thief/The%20Gentleman%20Thief%20(2026)%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Gentleman%20Thief/The%20Gentleman%20Thief%20(2026)%20DTS-HD%20MA%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "gentleman thief",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "A retired master thief must protect his impulsive brother from disaster when a 100 million dollar yacht heist spirals into a dangerous web of deception. Old foes emerge as the stakes rise, forcing him to use every trick he knows to stay alive.",
+"theMovieDB": "1458215",
+"rating": "",
+"runtime": "97",
+"genres": [
+"Action",
+"Crime",
+"Thriller"
+],
+"altTitle": "",
+"collection": {
+"id": "1149170",
+"name": "Cash Out Collection"
+},
+"underlying": "The Gentleman Thief (2026) BEQ DTS-HD MA 5.1",
+"digest": "49c21a719514f02fe9bd6c5b27841c4c40ba1fe13e6c4e6ddc0884db6beaf0a0",
+"created_at": 1796014045,
+"updated_at": 1796014045,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "human"
+},
+{
 "title": "The Get Out",
 "year": "2026",
 "audioTypes": [
@@ -2270693,6 +2271291,209 @@
 "digest": "64d7cc5b0199ec4df2f27c0cff6c58d18140c6740e513f5766c804bd066fefb1",
 "created_at": 1763255419,
 "updated_at": 1763255419,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "The Invite",
+"year": "2026",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/the-invite/#dd",
+"filters": [
+{
+"type": "PeakingEQ",
+"freq": 17.0,
+"gain": 6.0,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001306431866985",
+"-1.999736232019799",
+"0.9996068266547014"
+],
+"a": [
+"1.999736232019799",
+"-0.9997374698414"
+]
+}
+}
+},
+{
+"type": "LowShelf",
+"freq": 17.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003228212617923",
+"-1.9988038689829022",
+"0.9984829529870148"
+],
+"a": [
+"1.9988044198938695",
+"-0.9988052233378397"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 17.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003228212617923",
+"-1.9988038689829022",
+"0.9984829529870148"
+],
+"a": [
+"1.9988044198938695",
+"-0.9988052233378397"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0006084428963844",
+"-1.997918347186967",
+"0.9973160082053688"
+],
+"a": [
+"1.9979201841382377",
+"-0.9979226141504823"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0006084428963844",
+"-1.997918347186967",
+"0.9973160082053688"
+],
+"a": [
+"1.9979201841382377",
+"-0.9979226141504823"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0006084428963844",
+"-1.997918347186967",
+"0.9973160082053688"
+],
+"a": [
+"1.9979201841382377",
+"-0.9979226141504823"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 45.0,
+"gain": -3.2,
+"q": 2.6,
+"biquads": {
+"96000": {
+"b": [
+"0.9997902941556317",
+"-1.9986303520896656",
+"0.9988487264818824"
+],
+"a": [
+"1.9986303520896656",
+"-0.9986390206375141"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 100.0,
+"gain": 0.2,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000075110065843",
+"-1.9935081458550943",
+"0.9934757343308118"
+],
+"a": [
+"1.9935081458550943",
+"-0.993550844396655"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Invite/The%20Invite%20(2026)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Invite/The%20Invite%20(2026)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "invite",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "HBOMax",
+"overview": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?",
+"theMovieDB": "950028",
+"rating": "R",
+"runtime": "107",
+"genres": [
+"Comedy",
+"Drama",
+"Romance"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "The Invite (2026) (HBOMax) BEQ DD+",
+"digest": "676ed5e35f81c9fb80890f3552fb4cc31670b2805ab33614fa5402c34023ceaa",
+"created_at": 1796014045,
+"updated_at": 1796014045,
 "audioCodecs": [
 "DD+"
 ],
