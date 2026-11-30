@@ -1612029,11 +1612029,12 @@
 "title": "Spider-Man: Brand New Day",
 "year": "2026",
 "audioTypes": [
+"Atmos",
 "DD+ Atmos"
 ],
 "content_type": "film",
 "author": "t1g8rsfan",
-"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/t1g8rsfan/spider-man-brand-new-day/#dd-atmos",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/t1g8rsfan/spider-man-brand-new-day/#atmos-dd-atmos",
 "filters": [
 {
 "type": "LowShelf",
@@ -1612155,17 +1612156,17 @@
 }
 ],
 "images": [
-"https://raw.githubusercontent.com/T1G8RS-FAN/BEQImages/refs/heads/main/Images/Spider%20Man%20Brand%20New%20Day%20(2026)%20(%2B1%20gain)%20DD%2B%20Atmos.jpg",
-"https://raw.githubusercontent.com/T1G8RS-FAN/BEQImages/refs/heads/main/Images/Spider%20Man%20Brand%20New%20Day%20(2026)%20DD%2B%20Atmos.jpg"
+"https://raw.githubusercontent.com/T1G8RS-FAN/BEQImages/refs/heads/main/Images/Spider%20Man%20Brand%20New%20Day%20(2026)%20(%2B1%20gain)%20Atmos.jpg",
+"https://raw.githubusercontent.com/T1G8RS-FAN/BEQImages/refs/heads/main/Images/Spider%20Man%20Brand%20New%20Day%20(2026)%20Atmos.jpg"
 ],
 "warning": "",
 "mv": "1.0",
 "avs": "",
 "sortTitle": "spider-man: brand new day",
 "edition": "",
-"note": "+6dB Dialnorm Compensation",
+"note": "+6dB Dialnorm Compensation - DD+ Atmos (iTunes)",
 "language": "English",
-"source": "iTunes",
+"source": "Disc",
 "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him\u2014and the pressure of seeing his old friends move on without him\u2014sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
 "theMovieDB": "969681",
 "rating": "PG-13",
@@ -1612180,14 +1612181,16 @@
 "id": "531241",
 "name": "Spider-Man (MCU) Collection"
 },
-"underlying": "Spider-Man- Brand New Day (2026) (iTunes) (+1.0 gain) BEQ DD+ Atmos",
+"underlying": "Spider-Man- Brand New Day (2026) (+1.0 gain) BEQ Atmos",
 "digest": "20ed0b6956e7d5b76306b37b36b81d8edafe28dcbd1509911d32c15c791c6389",
-"created_at": 1791239977,
-"updated_at": 1791239977,
+"created_at": 1796052867,
+"updated_at": 1796052867,
 "audioCodecs": [
+"Atmos",
 "DD+ Atmos"
 ],
 "audioChannelCounts": [
+"",
 ""
 ],
 "filterAuthor": "human"
