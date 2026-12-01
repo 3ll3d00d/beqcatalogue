@@ -2182925,6 +2182925,171 @@
 "filterAuthor": "human"
 },
 {
+"title": "Kill Command",
+"year": "2016",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/kill-command/#dts-hd-ma-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 11.0,
+"gain": 7.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0001947452370192",
+"-1.999214981303713",
+"0.9990210112997175"
+],
+"a": [
+"1.9992151957782889",
+"-0.9992155420621606"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 11.0,
+"gain": 7.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0001947452370192",
+"-1.999214981303713",
+"0.9990210112997175"
+],
+"a": [
+"1.9992151957782889",
+"-0.9992155420621606"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 11.0,
+"gain": 7.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0001947452370192",
+"-1.999214981303713",
+"0.9990210112997175"
+],
+"a": [
+"1.9992151957782889",
+"-0.9992155420621606"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 11.0,
+"gain": 7.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0001947452370192",
+"-1.999214981303713",
+"0.9990210112997175"
+],
+"a": [
+"1.9992151957782889",
+"-0.9992155420621606"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 13.0,
+"gain": 7.8,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001316550368045",
+"-1.999818270788915",
+"0.9996873396288847"
+],
+"a": [
+"1.999818270788915",
+"-0.999818994665689"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 24.0,
+"gain": -1.0,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999698509557707",
+"-1.9994430633190845",
+"0.999475679079857"
+],
+"a": [
+"1.9994430633190845",
+"-0.9994455300356277"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/K/Kill%20Command/Kill%20Command%20(2016)%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/K/Kill%20Command/Kill%20Command%20(2016)%20DTS-HD%20MA%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "kill command",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Set in a near future, technology-reliant society that pits man against killing machines. Against this backdrop an elite army unit is helicoptered to a remote, off-the-grid island training facility. What starts out as a simple training exercise for Captain Bukes and his tight-knit unit, descends into a terrifying battle to the death, as the marines discover the island is overrun by an enemy that transcends the human concept of evil.",
+"theMovieDB": "384798",
+"rating": "",
+"runtime": "99",
+"genres": [
+"Action",
+"Horror",
+"Science Fiction",
+"Thriller"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Kill Command (2016) BEQ DTS-HD MA 5.1",
+"digest": "a29e0202e97fb434603ed6358ed36da341819ffaec016dd202153c73b5ac141c",
+"created_at": 1796093453,
+"updated_at": 1796093453,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "human"
+},
+{
 "title": "Killer Whale",
 "year": "2026",
 "audioTypes": [
@@ -2186897,6 +2187062,129 @@
 "filterAuthor": "human"
 },
 {
+"title": "Last Breath",
+"year": "2025",
+"audioTypes": [
+"TrueHD 5.1"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/last-breath/#truehd-51",
+"filters": [
+{
+"type": "PeakingEQ",
+"freq": 23.0,
+"gain": 6.0,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001767443280674",
+"-1.9996425629887198",
+"0.9994680843258276"
+],
+"a": [
+"1.9996425629887198",
+"-0.9996448286538951"
+]
+}
+}
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005069959941155",
+"-1.9982655815500239",
+"0.9977628251195103"
+],
+"a": [
+"1.9982668574314897",
+"-0.9982685452321594"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005069959941155",
+"-1.9982655815500239",
+"0.9977628251195103"
+],
+"a": [
+"1.9982668574314897",
+"-0.9982685452321594"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 43.0,
+"gain": -1.5,
+"q": 2.8,
+"biquads": {
+"96000": {
+"b": [
+"0.9999131505446531",
+"-1.998896916159146",
+"0.9989916818009935"
+],
+"a": [
+"1.998896916159146",
+"-0.9989048323456469"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/L/Last%20Breath/Last%20Breath%20(2025)%20TrueHD%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/L/Last%20Breath/Last%20Breath%20(2025)%20TrueHD%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "last breath",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Seasoned deep-sea divers battle the raging elements to rescue their crewmate trapped hundreds of feet below the ocean's surface.",
+"theMovieDB": "972533",
+"rating": "PG-13",
+"runtime": "93",
+"genres": [
+"Thriller",
+"Drama"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Last Breath (2025) BEQ TrueHD 5.1",
+"digest": "cb45c069eedc6442427956c08ace4dbaaa022c78ce9adda5c89a378ab44281f3",
+"created_at": 1796093453,
+"updated_at": 1796093453,
+"audioCodecs": [
+"TrueHD"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "human"
+},
+{
 "title": "Last Seen Alive",
 "year": "2022",
 "audioTypes": [
@@ -2187898,6 +2188186,316 @@
 "updated_at": 1779375713,
 "audioCodecs": [
 "DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "Left Behind",
+"year": "2014",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/left-behind/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000379806853703",
+"-1.998592654274975",
+"0.9982154841895409"
+],
+"a": [
+"1.9985934167011294",
+"-0.998594528617089"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 25.0,
+"gain": -1.8,
+"q": 2.2,
+"biquads": {
+"96000": {
+"b": [
+"0.9999228294281489",
+"-1.999172717459301",
+"0.9992525642282363"
+],
+"a": [
+"1.999172717459301",
+"-0.9991753936563852"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/L/Left%20Behind/Left%20Behind%20(2014)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/L/Left%20Behind/Left%20Behind%20(2014)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "left behind",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "A small group of survivors are left behind after millions of people suddenly vanish during the rapture and the world is plunged into chaos and destruction.",
+"theMovieDB": "218043",
+"rating": "PG-13",
+"runtime": "110",
+"genres": [
+"Thriller",
+"Action",
+"Science Fiction"
+],
+"altTitle": "",
+"collection": {
+"id": "1099297",
+"name": "Left Behind (Reboot) Collection"
+},
+"underlying": "Left Behind (2014) BEQ DD+",
+"digest": "93dade6028c588251458652cba71566d9fa406b3bcc44105dd514a49ece943f0",
+"created_at": 1796093453,
+"updated_at": 1796093453,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "Legend",
+"year": "2015",
+"audioTypes": [
+"Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/legend/#atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": -5.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"0.9998739805307161",
+"-1.9989923242208676",
+"0.9991186647592193"
+],
+"a": [
+"1.9989921992801452",
+"-0.9989927702306581"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 10.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0006369312862577",
+"-1.9983621913423553",
+"0.9977300171552922"
+],
+"a": [
+"1.998363817728527",
+"-0.9983653220553782"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 10.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0006369312862577",
+"-1.9983621913423553",
+"0.9977300171552922"
+],
+"a": [
+"1.998363817728527",
+"-0.9983653220553782"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 10.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0006369312862577",
+"-1.9983621913423553",
+"0.9977300171552922"
+],
+"a": [
+"1.998363817728527",
+"-0.9983653220553782"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 10.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0006369312862577",
+"-1.9983621913423553",
+"0.9977300171552922"
+],
+"a": [
+"1.998363817728527",
+"-0.9983653220553782"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 10.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0006369312862577",
+"-1.9983621913423553",
+"0.9977300171552922"
+],
+"a": [
+"1.998363817728527",
+"-0.9983653220553782"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 40.0,
+"gain": -5.2,
+"q": 2.6,
+"biquads": {
+"96000": {
+"b": [
+"0.9996942789612324",
+"-1.9986357754945874",
+"0.9989483457697365"
+],
+"a": [
+"1.9986357754945874",
+"-0.9986426247309689"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 70.0,
+"gain": 0.1,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000008784406157",
+"-1.998461785818272",
+"0.9984739754960419"
+],
+"a": [
+"1.998461785818272",
+"-0.9984827599021988"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 100.0,
+"gain": 0.2,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000075110065843",
+"-1.9935081458550943",
+"0.9934757343308118"
+],
+"a": [
+"1.9935081458550943",
+"-0.993550844396655"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/L/Legend/Legend%20(2015)%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/L/Legend/Legend%20(2015)%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "legend",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Suave, charming and volatile, Reggie Kray and his unstable twin brother Ronnie start to leave their mark on the London underworld in the 1960s. Using violence to get what they want, the siblings orchestrate robberies and murders while running nightclubs and protection rackets. With police Detective Leonard \"Nipper\" Read hot on their heels, the brothers continue their rapid rise to power and achieve tabloid notoriety.",
+"theMovieDB": "276907",
+"rating": "R",
+"runtime": "132",
+"genres": [
+"Crime",
+"Thriller"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Legend (2015) BEQ Atmos",
+"digest": "8a20ab8b7bd5275ddcdf9293496867387171982211ab8c6154ab5b38c3112c48",
+"created_at": 1796093453,
+"updated_at": 1796093453,
+"audioCodecs": [
+"Atmos"
 ],
 "audioChannelCounts": [
 ""
@@ -2204021,6 +2204619,169 @@
 "digest": "b138a747ea0aea968db2ef11b2e75d4cc6b65710a5ee98f47050a378c9b01de4",
 "created_at": 1787191240,
 "updated_at": 1787191240,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "My Dinner with Herv\u00e9",
+"year": "2018",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/my-dinner-with-herve/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002027506418185",
+"-1.9993065836021406",
+"0.9991045116430174"
+],
+"a": [
+"1.9993067878492643",
+"-0.9993070580377119"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002027506418185",
+"-1.9993065836021406",
+"0.9991045116430174"
+],
+"a": [
+"1.9993067878492643",
+"-0.9993070580377119"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 9.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0004573406993695",
+"-1.9986519291705869",
+"0.9981974631205194"
+],
+"a": [
+"1.9986528565132071",
+"-0.998653876477269"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 9.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0004573406993695",
+"-1.9986519291705869",
+"0.9981974631205194"
+],
+"a": [
+"1.9986528565132071",
+"-0.998653876477269"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 29.0,
+"gain": -2.8,
+"q": 2.6,
+"biquads": {
+"96000": {
+"b": [
+"0.9998818756679607",
+"-1.9991390713427164",
+"0.9992607967063339"
+],
+"a": [
+"1.9991390713427164",
+"-0.9991426723742947"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/M/My%20Dinner%20with%20Herve/My%20Dinner%20with%20Herve%20(2018)%202K%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/M/My%20Dinner%20with%20Herve/My%20Dinner%20with%20Herve%20(2018)%202K%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "my dinner with herv\u00e9",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "An unlikely friendship evolves over one wild night in LA between a struggling journalist and actor Herv\u00e9 Villechaize, the world's most famous gun-toting dwarf, resulting in life-changing consequences for both.",
+"theMovieDB": "463158",
+"rating": "",
+"runtime": "106",
+"genres": [
+"Drama",
+"TV Movie"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "My Dinner with Herv\u00e9 (2018) BEQ DD+",
+"digest": "ec97ff02e663cbe6804a8efe42a55a6ede5e98624176fbf7ab8c73e23a654212",
+"created_at": 1796093453,
+"updated_at": 1796093453,
 "audioCodecs": [
 "DD+"
 ],
