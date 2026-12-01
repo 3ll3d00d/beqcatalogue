@@ -2311375,6 +2311375,248 @@
 "filterAuthor": "human"
 },
 {
+"title": "Whalefall",
+"year": "2026",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/whalefall/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": -7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"0.99981016118686",
+"-1.998917195034902",
+"0.9991073118719479"
+],
+"a": [
+"1.998917004397565",
+"-0.9989176636961447"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": -7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"0.99981016118686",
+"-1.998917195034902",
+"0.9991073118719479"
+],
+"a": [
+"1.998917004397565",
+"-0.9989176636961447"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": -7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"0.99981016118686",
+"-1.998917195034902",
+"0.9991073118719479"
+],
+"a": [
+"1.998917004397565",
+"-0.9989176636961447"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003041498537468",
+"-1.9989596998348271",
+"0.9986570767526609"
+],
+"a": [
+"1.99896015931126",
+"-0.9989607671299741"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003041498537468",
+"-1.9989596998348271",
+"0.9986570767526609"
+],
+"a": [
+"1.99896015931126",
+"-0.9989607671299741"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003041498537468",
+"-1.9989596998348271",
+"0.9986570767526609"
+],
+"a": [
+"1.99896015931126",
+"-0.9989607671299741"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003041498537468",
+"-1.9989596998348271",
+"0.9986570767526609"
+],
+"a": [
+"1.99896015931126",
+"-0.9989607671299741"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003041498537468",
+"-1.9989596998348271",
+"0.9986570767526609"
+],
+"a": [
+"1.99896015931126",
+"-0.9989607671299741"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 28.0,
+"gain": -1.9,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"0.999933077518469",
+"-1.999315407326014",
+"0.9993856870697257"
+],
+"a": [
+"1.999315407326014",
+"-0.9993187645881948"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/W/Whalefall/Whalefall%20(2026)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/W/Whalefall/Whalefall%20(2026)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "whalefall",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+"theMovieDB": "1255833",
+"rating": "PG-13",
+"runtime": "106",
+"genres": [
+"Thriller"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Whalefall (2026) BEQ DD+",
+"digest": "c73a81b1abfdfd0853a2d184f3355ca28cf92b7b201aff201ed30abc47c77618",
+"created_at": 1796087127,
+"updated_at": 1796087127,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "When Evil Lurks",
 "year": "2023",
 "audioTypes": [
