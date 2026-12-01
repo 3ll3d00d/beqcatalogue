@@ -2213437,6 +2213437,129 @@
 "filterAuthor": "human"
 },
 {
+"title": "On the Last Day of Christmas",
+"year": "2026",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/on-the-last-day-of-christmas/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 9.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005717245339598",
+"-1.9983145866329366",
+"0.9977473529829284"
+],
+"a": [
+"1.9983160353620346",
+"-0.9983176287877903"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 9.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005717245339598",
+"-1.9983145866329366",
+"0.9977473529829284"
+],
+"a": [
+"1.9983160353620346",
+"-0.9983176287877903"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 33.0,
+"gain": -4.0,
+"q": 2.3,
+"biquads": {
+"96000": {
+"b": [
+"0.9997819860242584",
+"-1.9988138268422968",
+"0.999036502990598"
+],
+"a": [
+"1.9988138268422968",
+"-0.9988184890148564"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.2,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000067620955594",
+"-1.9941592828797094",
+"0.9941262589221723"
+],
+"a": [
+"1.9941592828797094",
+"-0.9941938798777665"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/O/On%20the%20Last%20Day%20of%20Christmas/On%20the%20Last%20Day%20of%20Christmas%20(2026)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/O/On%20the%20Last%20Day%20of%20Christmas/On%20the%20Last%20Day%20of%20Christmas%20(2026)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "on the last day of christmas",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Paramount+",
+"overview": "Christmas Eve becomes a night of terror when demonic beings invade an apartment building and begin hunting everyone inside. Trapped with her teenage son Curtis, Sadie must battle alongside a group of survivors as their home is transformed into a nightmare. But as the night grows bloodier, they discover these creatures haven\u2019t come by chance. They\u2019re searching for something in particular and they\u2019ll slaughter everyone in the building to find it.",
+"theMovieDB": "1828828",
+"rating": "",
+"runtime": "108",
+"genres": [
+"Horror",
+"Comedy"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "On the Last Day of Christmas (2026) (Paramount+) BEQ DD+",
+"digest": "beeec5189dd411197e490f72bbceaa343a2b86db390c1ed9b7a93d8c8f6052b8",
+"created_at": 1796094256,
+"updated_at": 1796094256,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Once Upon a Time in Venice",
 "year": "2017",
 "audioTypes": [
@@ -2216757,6 +2216880,150 @@
 ],
 "audioChannelCounts": [
 ""
+],
+"filterAuthor": "human"
+},
+{
+"title": "Out of Sight",
+"year": "1998",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/out-of-sight/#dts-hd-ma-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 9.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0004573406993695",
+"-1.9986519291705869",
+"0.9981974631205194"
+],
+"a": [
+"1.9986528565132071",
+"-0.998653876477269"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 9.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0004573406993695",
+"-1.9986519291705869",
+"0.9981974631205194"
+],
+"a": [
+"1.9986528565132071",
+"-0.998653876477269"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 9.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0004573406993695",
+"-1.9986519291705869",
+"0.9981974631205194"
+],
+"a": [
+"1.9986528565132071",
+"-0.998653876477269"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 33.0,
+"gain": -2.4,
+"q": 2.6,
+"biquads": {
+"96000": {
+"b": [
+"0.9998849227592402",
+"-1.9990420104385718",
+"0.9991617503841224"
+],
+"a": [
+"1.9990420104385718",
+"-0.9990466731433628"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.2,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000067620955594",
+"-1.9941592828797094",
+"0.9941262589221723"
+],
+"a": [
+"1.9941592828797094",
+"-0.9941938798777665"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/O/Out%20of%20Sight/Out%20of%20Sight%20(1998)%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/O/Out%20of%20Sight/Out%20of%20Sight%20(1998)%20DTS-HD%20MA%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "out of sight",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Meet Jack Foley, a smooth criminal who bends the law and is determined to make one last heist. Karen Sisco is a federal marshal who chooses all the right moves \u2026 and all the wrong guys. Now they're willing to risk it all to find out if there's more between them than just the law.",
+"theMovieDB": "1389",
+"rating": "R",
+"runtime": "123",
+"genres": [
+"Romance",
+"Comedy",
+"Crime"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Out of Sight (1998) BEQ DTS-HD MA 5.1",
+"digest": "e1ae20e430eb59c46300927d5a0dfaa63f4152e5df29eaf993fb5cb303aef9fd",
+"created_at": 1796094256,
+"updated_at": 1796094256,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
 ],
 "filterAuthor": "human"
 },
@@ -2221280,6 +2221547,173 @@
 "digest": "9a6e90739c2b86f9e94e707f0f61381bc94033c6bf25f1e3bdf2ae42081ed476",
 "created_at": 1752938979,
 "updated_at": 1752938979,
+"audioCodecs": [
+"Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "Practical Magic 2",
+"year": "2026",
+"audioTypes": [
+"Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/practical-magic-2/#atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002027506418185",
+"-1.9993065836021406",
+"0.9991045116430174"
+],
+"a": [
+"1.9993067878492643",
+"-0.9993070580377119"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002027506418185",
+"-1.9993065836021406",
+"0.9991045116430174"
+],
+"a": [
+"1.9993067878492643",
+"-0.9993070580377119"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 10.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0006369312862577",
+"-1.9983621913423553",
+"0.9977300171552922"
+],
+"a": [
+"1.998363817728527",
+"-0.9983653220553782"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 10.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0006369312862577",
+"-1.9983621913423553",
+"0.9977300171552922"
+],
+"a": [
+"1.998363817728527",
+"-0.9983653220553782"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 32.0,
+"gain": -4.6,
+"q": 2.1,
+"biquads": {
+"96000": {
+"b": [
+"0.9997329860999815",
+"-1.998696772727345",
+"0.9989681702679232"
+],
+"a": [
+"1.998696772727345",
+"-0.9987011563679047"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.2,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000067620955594",
+"-1.9941592828797094",
+"0.9941262589221723"
+],
+"a": [
+"1.9941592828797094",
+"-0.9941938798777665"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/P/Practical%20Magic/Practical%20Magic%202%20(2026)%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/P/Practical%20Magic/Practical%20Magic%202%20(2026)%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "practical magic 2",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "The Owens sisters must confront the dark curse that threatens to unravel their family once and for all.",
+"theMovieDB": "1302904",
+"rating": "PG-13",
+"runtime": "130",
+"genres": [
+"Romance",
+"Fantasy",
+"Comedy"
+],
+"altTitle": "",
+"collection": {
+"id": "1354706",
+"name": "Practical Magic Collection"
+},
+"underlying": "Practical Magic 2 (2026) BEQ Atmos",
+"digest": "1836f1a8ec05308992e6a50971b542be78076f6597a2b54e63754493f66a2127",
+"created_at": 1796094256,
+"updated_at": 1796094256,
 "audioCodecs": [
 "Atmos"
 ],
@@ -2225975,6 +2226409,133 @@
 "updated_at": 1745558770,
 "audioCodecs": [
 "Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "Red Dragon",
+"year": "2002",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/red-dragon/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 32.0,
+"gain": -1.6,
+"q": 2.6,
+"biquads": {
+"96000": {
+"b": [
+"0.999925735249931",
+"-1.9991127526944539",
+"0.9991914019974301"
+],
+"a": [
+"1.9991127526944539",
+"-0.9991171372473612"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/R/Red%20Dragon/Red%20Dragon%20(2002)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/R/Red%20Dragon/Red%20Dragon%20(2002)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "red dragon",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Netflix",
+"overview": "Former FBI Agent Will Graham, who was once almost killed by the savage Hannibal 'The Cannibal' Lecter, now has no choice but to face him again, as it seems Lecter is the only one who can help Graham track down a new serial killer.",
+"theMovieDB": "9533",
+"rating": "R",
+"runtime": "124",
+"genres": [
+"Crime",
+"Thriller",
+"Horror"
+],
+"altTitle": "",
+"collection": {
+"id": "9743",
+"name": "The Hannibal Lecter Collection"
+},
+"underlying": "Red Dragon (2002) (Netflix) BEQ DD+",
+"digest": "9350d7740c463660f5a2b8e96358029d98f8801c0b35f83a9e4eba07364ef8d8",
+"created_at": 1796094256,
+"updated_at": 1796094256,
+"audioCodecs": [
+"DD+"
 ],
 "audioChannelCounts": [
 ""
@@ -2244070,6 +2244631,174 @@
 "updated_at": 1761961926,
 "audioCodecs": [
 "DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "Star Trek: First Contact",
+"year": "1996",
+"audioTypes": [
+"Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/star-trek-first-contact/#atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 7.2,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005466655954947",
+"-1.997870090346228",
+"0.9973292538029028"
+],
+"a": [
+"1.9978717326355333",
+"-0.9978742771090922"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 7.2,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005466655954947",
+"-1.997870090346228",
+"0.9973292538029028"
+],
+"a": [
+"1.9978717326355333",
+"-0.9978742771090922"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 7.2,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005466655954947",
+"-1.997870090346228",
+"0.9973292538029028"
+],
+"a": [
+"1.9978717326355333",
+"-0.9978742771090922"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 7.2,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005466655954947",
+"-1.997870090346228",
+"0.9973292538029028"
+],
+"a": [
+"1.9978717326355333",
+"-0.9978742771090922"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 39.0,
+"gain": -6.1,
+"q": 2.2,
+"biquads": {
+"96000": {
+"b": [
+"0.999584504473016",
+"-1.9983464948067806",
+"0.9987685004457778"
+],
+"a": [
+"1.9983464948067806",
+"-0.9983530049187939"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.3,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000101435924585",
+"-1.9941925128076392",
+"0.9941256744576228"
+],
+"a": [
+"1.9941925128076392",
+"-0.9942271103822078"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/S/Star%20Trek%20-%20First%20Contact/Star%20Trek%20-%20First%20Contact%20(1996)%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/S/Star%20Trek%20-%20First%20Contact/Star%20Trek%20-%20First%20Contact%20(1996)%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "star trek: first contact",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "The Borg, a relentless race of cyborgs, are on a direct course for Earth. Violating orders to stay away from the battle, Captain Picard and the crew of the newly-commissioned USS Enterprise E pursue the Borg back in time to prevent the invaders from changing Federation history and assimilating the galaxy.",
+"theMovieDB": "199",
+"rating": "PG-13",
+"runtime": "111",
+"genres": [
+"Science Fiction",
+"Action",
+"Adventure",
+"Thriller"
+],
+"altTitle": "",
+"collection": {
+"id": "115570",
+"name": "Star Trek: The Next Generation Collection"
+},
+"underlying": "Star Trek- First Contact (1996) BEQ Atmos",
+"digest": "9e8f07ee9fb8647c2e999c246a08d4fdb2532575192f7f7a60677736f15ab806",
+"created_at": 1796094256,
+"updated_at": 1796094256,
+"audioCodecs": [
+"Atmos"
 ],
 "audioChannelCounts": [
 ""
