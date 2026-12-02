@@ -2280284,6 +2280284,191 @@
 "filterAuthor": "human"
 },
 {
+"title": "The Man with the Bag",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/the-man-with-the-bag/#dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003041498537468",
+"-1.9989596998348271",
+"0.9986570767526609"
+],
+"a": [
+"1.99896015931126",
+"-0.9989607671299741"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 9.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005717245339598",
+"-1.9983145866329366",
+"0.9977473529829284"
+],
+"a": [
+"1.9983160353620346",
+"-0.9983176287877903"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 9.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005717245339598",
+"-1.9983145866329366",
+"0.9977473529829284"
+],
+"a": [
+"1.9983160353620346",
+"-0.9983176287877903"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 9.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005717245339598",
+"-1.9983145866329366",
+"0.9977473529829284"
+],
+"a": [
+"1.9983160353620346",
+"-0.9983176287877903"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 9.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005717245339598",
+"-1.9983145866329366",
+"0.9977473529829284"
+],
+"a": [
+"1.9983160353620346",
+"-0.9983176287877903"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 41.0,
+"gain": -3.3,
+"q": 2.6,
+"biquads": {
+"96000": {
+"b": [
+"0.9998028820369749",
+"-1.9987455703031713",
+"0.9989498846415203"
+],
+"a": [
+"1.9987455703031713",
+"-0.9987527666784952"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 100.0,
+"gain": 0.2,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000075110065843",
+"-1.9935081458550943",
+"0.9934757343308118"
+],
+"a": [
+"1.9935081458550943",
+"-0.993550844396655"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Man%20with%20the%20Bag/The%20Man%20with%20the%20Bag%20(2026)%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Man%20with%20the%20Bag/The%20Man%20with%20the%20Bag%20(2026)%20DD%2B%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "man with the bag",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Amazon",
+"overview": "After Santa\u2019s magic bag is stolen, he turns to his naughty list to find Vance, a thief, to help him get it back. Along with his daughter, Santa, and a group of misfits, Vance will have to pull off the greatest heist of his life to save Christmas.",
+"theMovieDB": "1137888",
+"rating": "PG",
+"runtime": "113",
+"genres": [
+"Fantasy",
+"Comedy",
+"Family",
+"Action"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "The Man with the Bag (2026) (Amazon) BEQ DD+ Atmos",
+"digest": "c007cee5deec59e9ba3e2810853473d87fc8e22eb19c98c5bc4f34c62ca630c8",
+"created_at": 1796216090,
+"updated_at": 1796216090,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "The Man with the Iron Fists",
 "year": "2012",
 "audioTypes": [
