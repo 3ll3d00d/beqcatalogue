@@ -2231118,6 +2231118,152 @@
 "filterAuthor": "human"
 },
 {
+"title": "Rise of the Footsoldier: Retribution",
+"year": "2026",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/rise-of-the-footsoldier-retribution/#dts-hd-ma-51",
+"filters": [
+{
+"type": "PeakingEQ",
+"freq": 14.0,
+"gain": 3.5,
+"q": 5.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000371699558432",
+"-1.999849352782569",
+"0.9998130223655409"
+],
+"a": [
+"1.999849352782569",
+"-0.999850192321384"
+]
+}
+}
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 8.6,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003274132441962",
+"-1.9989774670610456",
+"0.9986516342565595"
+],
+"a": [
+"1.9989779636863858",
+"-0.9989785508754158"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 8.6,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003274132441962",
+"-1.9989774670610456",
+"0.9986516342565595"
+],
+"a": [
+"1.9989779636863858",
+"-0.9989785508754158"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 19.0,
+"gain": -4.0,
+"q": 2.0,
+"biquads": {
+"96000": {
+"b": [
+"0.999855619428221",
+"-1.9992159941218022",
+"0.9993619204977502"
+],
+"a": [
+"1.9992159941218022",
+"-0.9992175399259713"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 45.0,
+"gain": 0.2,
+"q": 1.5,
+"biquads": {
+"96000": {
+"b": [
+"1.0000225841249135",
+"-1.9980521992499296",
+"0.9980382811652744"
+],
+"a": [
+"1.9980521992499296",
+"-0.9980608652901879"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/R/Rise%20Of%20The%20Footsoldier%20-%20Retribution/Rise%20Of%20The%20Footsoldier%20-%20Retribution%20(2026)%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/R/Rise%20Of%20The%20Footsoldier%20-%20Retribution/Rise%20Of%20The%20Footsoldier%20-%20Retribution%20(2026)%20DTS-HD%20MA%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "rise of the footsoldier: retribution",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Tate battles ruthless mercenaries throughout Ibiza as he avenges his friend's death.  Get ready for the biggest and most action packed film in the successful independent crime saga.",
+"theMovieDB": "1383750",
+"rating": "",
+"runtime": "112",
+"genres": [
+"Action",
+"Crime",
+"Thriller"
+],
+"altTitle": "",
+"collection": {
+"id": "286177",
+"name": "Rise of the Footsoldier Collection"
+},
+"underlying": "Rise of the Footsoldier- Retribution (2026) BEQ DTS-HD MA 5.1",
+"digest": "c978bab7ac630615373890f0be20f402e63e727df6ad03adf14f59dbecd30169",
+"created_at": 1796184638,
+"updated_at": 1796184638,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "human"
+},
+{
 "title": "Robin Hood",
 "year": "2010",
 "audioTypes": [
@@ -2256651,6 +2256797,149 @@
 "filterAuthor": "human"
 },
 {
+"title": "The Big Short",
+"year": "2015",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/the-big-short/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0006084428963844",
+"-1.997918347186967",
+"0.9973160082053688"
+],
+"a": [
+"1.9979201841382377",
+"-0.9979226141504823"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0006084428963844",
+"-1.997918347186967",
+"0.9973160082053688"
+],
+"a": [
+"1.9979201841382377",
+"-0.9979226141504823"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0006084428963844",
+"-1.997918347186967",
+"0.9973160082053688"
+],
+"a": [
+"1.9979201841382377",
+"-0.9979226141504823"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 42.0,
+"gain": -4.1,
+"q": 2.4,
+"biquads": {
+"96000": {
+"b": [
+"0.9997273563748869",
+"-1.9985432390346538",
+"0.9988234335954648"
+],
+"a": [
+"1.9985432390346538",
+"-0.9985507899703518"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.6,
+"biquads": {
+"96000": {
+"b": [
+"1.0000211540061856",
+"-1.9963116518130481",
+"0.9963251321467229"
+],
+"a": [
+"1.9963116518130481",
+"-0.9963462861529085"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Big%20Short/The%20Big%20Short%20(2015)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Big%20Short/The%20Big%20Short%20(2015)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "big short",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "In 2008, Wall Street outsider Michael Burry discovers that the U.S. housing market is on the verge of collapse due to widespread defaults on subprime mortgages, causing him to bet against the housing market by throwing more than $1 billion of his investors' money into credit default swaps. His actions attract the attention of banker Jared Vennett, hedge-fund specialist Mark Baum, and other greedy opportunists. Together, these men make a fortune by taking full advantage of the impending economic collapse in America.",
+"theMovieDB": "318846",
+"rating": "R",
+"runtime": "131",
+"genres": [
+"Comedy",
+"Drama"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "The Big Short (2015) BEQ DD+",
+"digest": "ea6644f37fd259e59a904415ffc325a82c156c593fb6091aabde0c12862dda28",
+"created_at": 1796184638,
+"updated_at": 1796184638,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "The Black Phone",
 "year": "2022",
 "audioTypes": [
@@ -2259519,6 +2259808,190 @@
 "digest": "73d85769e688ee4533d3b4485173a2e200ad62ccdd7276e40b43ec6ad1b6fa46",
 "created_at": 1775742543,
 "updated_at": 1775742543,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "human"
+},
+{
+"title": "The Covenant",
+"year": "2006",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/the-covenant/#dts-hd-ma-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003041498537468",
+"-1.9989596998348271",
+"0.9986570767526609"
+],
+"a": [
+"1.99896015931126",
+"-0.9989607671299741"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003041498537468",
+"-1.9989596998348271",
+"0.9986570767526609"
+],
+"a": [
+"1.99896015931126",
+"-0.9989607671299741"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005069959941155",
+"-1.9982655815500239",
+"0.9977628251195103"
+],
+"a": [
+"1.9982668574314897",
+"-0.9982685452321594"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005069959941155",
+"-1.9982655815500239",
+"0.9977628251195103"
+],
+"a": [
+"1.9982668574314897",
+"-0.9982685452321594"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005069959941155",
+"-1.9982655815500239",
+"0.9977628251195103"
+],
+"a": [
+"1.9982668574314897",
+"-0.9982685452321594"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 44.0,
+"gain": -1.5,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"0.999917053366885",
+"-1.998945757888876",
+"0.9990369933883619"
+],
+"a": [
+"1.998945757888876",
+"-0.998954046755247"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.2,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000067620955594",
+"-1.9941592828797094",
+"0.9941262589221723"
+],
+"a": [
+"1.9941592828797094",
+"-0.9941938798777665"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Covenant/The%20Covenant%20(2006)%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Covenant/The%20Covenant%20(2006)%20DTS-HD%20MA%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "covenant",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Four young men who belong to a supernatural legacy are forced to battle a fifth power long thought to have died out. Another great force they must contend with is the jealousy and suspicion that threatens to tear them apart.",
+"theMovieDB": "9954",
+"rating": "PG-13",
+"runtime": "97",
+"genres": [
+"Fantasy",
+"Horror",
+"Adventure"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "The Covenant (2006) BEQ DTS-HD MA 5.1",
+"digest": "66539e572a96c42c8362aaa15e6efe2573d102117bb0b3a9e5d2dde83bb98283",
+"created_at": 1796184638,
+"updated_at": 1796184638,
 "audioCodecs": [
 "DTS-HD MA"
 ],
@@ -2276058,6 +2276531,231 @@
 "filterAuthor": "human"
 },
 {
+"title": "The Legend of Halloween Jack",
+"year": "2018",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/the-legend-of-halloween-jack/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": -9.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"0.9995428683655316",
+"-1.9977392090661747",
+"0.998197360198447"
+],
+"a": [
+"1.9977382821474716",
+"-0.9977411554826813"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": -9.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"0.9995428683655316",
+"-1.9977392090661747",
+"0.998197360198447"
+],
+"a": [
+"1.9977382821474716",
+"-0.9977411554826813"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": -9.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"0.9995428683655316",
+"-1.9977392090661747",
+"0.998197360198447"
+],
+"a": [
+"1.9977382821474716",
+"-0.9977411554826813"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0006084428963844",
+"-1.997918347186967",
+"0.9973160082053688"
+],
+"a": [
+"1.9979201841382377",
+"-0.9979226141504823"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0006084428963844",
+"-1.997918347186967",
+"0.9973160082053688"
+],
+"a": [
+"1.9979201841382377",
+"-0.9979226141504823"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0006084428963844",
+"-1.997918347186967",
+"0.9973160082053688"
+],
+"a": [
+"1.9979201841382377",
+"-0.9979226141504823"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0006084428963844",
+"-1.997918347186967",
+"0.9973160082053688"
+],
+"a": [
+"1.9979201841382377",
+"-0.9979226141504823"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 47.0,
+"gain": -3.0,
+"q": 2.4,
+"biquads": {
+"96000": {
+"b": [
+"0.999777721535047",
+"-1.9984683719370462",
+"0.9987001058472131"
+],
+"a": [
+"1.9984683719370462",
+"-0.9984778273822602"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 100.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000375537116137",
+"-1.9934710360146628",
+"0.9934761800497618"
+],
+"a": [
+"1.9934710360146628",
+"-0.9935137337613755"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Legend%20of%20Halloween%20Jack/The%20Legend%20of%20Halloween%20Jack%20(2018)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Legend%20of%20Halloween%20Jack/The%20Legend%20of%20Halloween%20Jack%20(2018)%20DD%2B%205.1.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "legend of halloween jack",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "On Halloween night, a serial killer returns from the dead to take revenge on the vigilantes who put him to death one year earlier.",
+"theMovieDB": "550412",
+"rating": "R",
+"runtime": "84",
+"genres": [
+"Horror"
+],
+"altTitle": "",
+"collection": {
+"id": "995662",
+"name": "Halloween Jack Collection"
+},
+"underlying": "The Legend of Halloween Jack (2018) BEQ DD+",
+"digest": "09d8c17471279264827235a447507e198e6ffbbffcef4953db29b56910f816ae",
+"created_at": 1796184638,
+"updated_at": 1796184638,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "The Legend of Ochi",
 "year": "2025",
 "audioTypes": [
@@ -2291530,6 +2292228,191 @@
 "updated_at": 1766937952,
 "audioCodecs": [
 "DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "The Social Reckoning",
+"year": "2026",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/the-social-reckoning/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002848337203765",
+"-1.9989446566761233",
+"0.9986613063985105"
+],
+"a": [
+"1.9989450856161919",
+"-0.998945711178818"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002848337203765",
+"-1.9989446566761233",
+"0.9986613063985105"
+],
+"a": [
+"1.9989450856161919",
+"-0.998945711178818"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002848337203765",
+"-1.9989446566761233",
+"0.9986613063985105"
+],
+"a": [
+"1.9989450856161919",
+"-0.998945711178818"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002848337203765",
+"-1.9989446566761233",
+"0.9986613063985105"
+],
+"a": [
+"1.9989450856161919",
+"-0.998945711178818"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 18.0,
+"gain": 5.6,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000128776801071",
+"-1.9997141674741494",
+"0.9995867783886446"
+],
+"a": [
+"1.9997141674741494",
+"-0.9997155551897153"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 27.0,
+"gain": -2.4,
+"q": 2.6,
+"biquads": {
+"96000": {
+"b": [
+"0.9999058377090574",
+"-1.9992168159080463",
+"0.9993140997847029"
+],
+"a": [
+"1.9992168159080463",
+"-0.9992199374937603"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 55.0,
+"gain": 0.1,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000006903164831",
+"-1.9987947369609627",
+"0.9988007841965291"
+],
+"a": [
+"1.9987947369609627",
+"-0.9988076873613604"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Social%20Reckoning/The%20Social%20Reckoning%20(2026)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Social%20Reckoning/The%20Social%20Reckoning%20(2026)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "social reckoning",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Amazon",
+"overview": "Frances Haugen, a young Facebook engineer, enlists the help of Jeff Horwitz, a Wall Street Journal reporter, to go on a dangerous journey that ends up blowing the whistle on the social network's most guarded secrets.",
+"theMovieDB": "1281331",
+"rating": "R",
+"runtime": "113",
+"genres": [
+"Drama",
+"Thriller"
+],
+"altTitle": "",
+"collection": {
+"id": "1504252",
+"name": "The Social Network Collection"
+},
+"underlying": "The Social Reckoning (2026) (Amazon) BEQ DD+",
+"digest": "147bb6a0ec140897932333029d361d6a30e86bc6da9122459246865a0f3f9bc0",
+"created_at": 1796184638,
+"updated_at": 1796184638,
+"audioCodecs": [
+"DD+"
 ],
 "audioChannelCounts": [
 ""
