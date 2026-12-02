@@ -2127576,6 +2127576,167 @@
 "filterAuthor": "human"
 },
 {
+"title": "Dead Eyes",
+"year": "2026",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/dead-eyes/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 9.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005717245339598",
+"-1.9983145866329366",
+"0.9977473529829284"
+],
+"a": [
+"1.9983160353620346",
+"-0.9983176287877903"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 9.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005717245339598",
+"-1.9983145866329366",
+"0.9977473529829284"
+],
+"a": [
+"1.9983160353620346",
+"-0.9983176287877903"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 9.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005717245339598",
+"-1.9983145866329366",
+"0.9977473529829284"
+],
+"a": [
+"1.9983160353620346",
+"-0.9983176287877903"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 27.0,
+"gain": 1.7,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000577208236912",
+"-1.9994628857871082",
+"0.9994082869333454"
+],
+"a": [
+"1.9994628857871082",
+"-0.9994660077570366"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 36.0,
+"gain": -4.4,
+"q": 2.3,
+"biquads": {
+"96000": {
+"b": [
+"0.9997379172426634",
+"-1.9986755989293605",
+"0.998943229675699"
+],
+"a": [
+"1.9986755989293605",
+"-0.9986811469183624"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.2,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000067620955594",
+"-1.9941592828797094",
+"0.9941262589221723"
+],
+"a": [
+"1.9941592828797094",
+"-0.9941938798777665"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/D/Dead%20Eyes/Dead%20Eyes%20(2026)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/D/Dead%20Eyes/Dead%20Eyes%20(2026)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "dead eyes",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "After the death of his sister, Sean and his friends venture into a remote forest to search for his missing father, only to uncover his dark secrets, where grief has become a bridge between the living and the dead.",
+"theMovieDB": "1571900",
+"rating": "",
+"runtime": "81",
+"genres": [
+"Horror"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Dead Eyes (2026) BEQ DD+",
+"digest": "478fb6c78d8da276b7c7f2a762d29b7f2bdae85020ab7e4d2e67685fe9492a90",
+"created_at": 1796183554,
+"updated_at": 1796183554,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Dead Howling",
 "year": "2026",
 "audioTypes": [
@@ -2195277,6 +2195438,190 @@
 "filterAuthor": "human"
 },
 {
+"title": "Madfabulous",
+"year": "2026",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/madfabulous/#dts-hd-ma-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": -9.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"0.9997584166516886",
+"-1.998853074271776",
+"0.9990949054012039"
+],
+"a": [
+"1.9988528283016151",
+"-0.9988535680230534"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": -9.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"0.9997584166516886",
+"-1.998853074271776",
+"0.9990949054012039"
+],
+"a": [
+"1.9988528283016151",
+"-0.9988535680230534"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 31.0,
+"gain": -2.8,
+"q": 2.6,
+"biquads": {
+"96000": {
+"b": [
+"0.9998737329059529",
+"-1.9990794587708105",
+"0.9992098405960064"
+],
+"a": [
+"1.9990794587708105",
+"-0.999083573501959"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 80.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000030062545675",
+"-1.9947802614526042",
+"0.9947775432360203"
+],
+"a": [
+"1.9947802614526042",
+"-0.9948076057816954"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/M/Madfabulous/Madfabulous%20(2026)%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/M/Madfabulous/Madfabulous%20(2026)%20DTS-HD%20MA%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "madfabulous",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "When the flamboyant Henry Paget arrives in 1890s North Wales to claim his aristocratic inheritance, his theatrical flair and defiant eccentricities send shockwaves through the upper-class elite, much to the amusement of the local townspeople. Alongside his spirited cousin, Lily, and loyal butler, Gelert, Henry tries to carve out his own identity as the Fifth Marquess, navigating suffocating traditions, scheming relatives, and the long shadow cast by his estranged father.",
+"theMovieDB": "1287145",
+"rating": "",
+"runtime": "108",
+"genres": [
+"History",
+"Comedy",
+"Drama"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Madfabulous (2026) BEQ DTS-HD MA 5.1",
+"digest": "61903d8f4ce3165bef6b3d71dc2fe953604688e1b0ae8b305a913148dd23c4e8",
+"created_at": 1796183554,
+"updated_at": 1796183554,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "human"
+},
+{
 "title": "Maleficent",
 "year": "2014",
 "audioTypes": [
@@ -2204016,6 +2204361,171 @@
 "digest": "ad95d269572be2567a6166c58a498de63dd921f2d58432dabd861b73d54aac9f",
 "created_at": 1794075902,
 "updated_at": 1794075902,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "Mummies",
+"year": "2023",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/mummies/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 9.8,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000374241695001",
+"-1.999012090302478",
+"0.998639542108517"
+],
+"a": [
+"1.9990126630499006",
+"-0.999013211056095"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 30.0,
+"gain": -3.5,
+"q": 2.6,
+"biquads": {
+"96000": {
+"b": [
+"0.9998468864275646",
+"-1.9990728190771736",
+"0.9992297861827316"
+],
+"a": [
+"1.9990728190771736",
+"-0.9990766726102963"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 70.0,
+"gain": 0.2,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000526281481656",
+"-1.9954602607311576",
+"0.9954285751655713"
+],
+"a": [
+"1.9954602607311576",
+"-0.9954812033137369"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/M/Mummies/Mummies%20(2023)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/M/Mummies/Mummies%20(2023)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "mummies",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Hulu",
+"overview": "Through a series of unfortunate events, three mummies end up in present-day London and embark on a wacky and hilarious journey in search of an old ring belonging to the Royal Family, stolen by ambitious archaeologist Lord Carnaby.",
+"theMovieDB": "816904",
+"rating": "PG",
+"runtime": "88",
+"genres": [
+"Animation",
+"Adventure",
+"Fantasy",
+"Family"
+],
+"altTitle": "Momias",
+"collection": {},
+"underlying": "Mummies (2023) (Hulu) BEQ DD+",
+"digest": "84aa2b31488efd338c97bb365a34eef12f9fd48f1de671c81b24a4b88dc43d89",
+"created_at": 1796183554,
+"updated_at": 1796183554,
 "audioCodecs": [
 "DD+"
 ],
@@ -2233782,6 +2234292,149 @@
 "filterAuthor": "human"
 },
 {
+"title": "Scouts Guide to the Zombie Apocalypse",
+"year": "2015",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/scouts-guide-to-the-zombie-apocalypse/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 7.2,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0004555213515378",
+"-1.9982253422435219",
+"0.9977738695620685"
+],
+"a": [
+"1.9982264829242684",
+"-0.9982282502328598"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 7.2,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0004555213515378",
+"-1.9982253422435219",
+"0.9977738695620685"
+],
+"a": [
+"1.9982264829242684",
+"-0.9982282502328598"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 7.2,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0004555213515378",
+"-1.9982253422435219",
+"0.9977738695620685"
+],
+"a": [
+"1.9982264829242684",
+"-0.9982282502328598"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 37.0,
+"gain": -2.7,
+"q": 2.4,
+"biquads": {
+"96000": {
+"b": [
+"0.9998426345452405",
+"-1.9988161457970335",
+"0.9989793721561353"
+],
+"a": [
+"1.9988161457970335",
+"-0.9988220067013758"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/S/Scouts%20Guide%20to%20the%20Zombie%20Apocalypse/Scouts%20Guide%20to%20the%20Zombie%20Apocalypse%20(2015)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/S/Scouts%20Guide%20to%20the%20Zombie%20Apocalypse/Scouts%20Guide%20to%20the%20Zombie%20Apocalypse%20(2015)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "scouts guide to the zombie apocalypse",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Three scouts and lifelong friends join forces with one badass cocktail waitress to become the world\u2019s most unlikely team of heroes.  When their peaceful town is ravaged by a zombie invasion, they\u2019ll fight for the badge of a lifetime and put their scouting skills to the test to save mankind from the undead.",
+"theMovieDB": "273477",
+"rating": "R",
+"runtime": "93",
+"genres": [
+"Comedy",
+"Horror"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Scouts Guide to the Zombie Apocalypse (2015) BEQ DD+",
+"digest": "a8efabd637388df02f1a5cbcb7e1f4253194ceba9e5d1ad3e0e1af3de449fc28",
+"created_at": 1796183554,
+"updated_at": 1796183554,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Scream",
 "year": "1996",
 "audioTypes": [
@@ -2241927,6 +2242580,128 @@
 "digest": "79275b2ce400fb8cb7f0a36d9de000004f7db4fcb0095488b2a763775e9ed7e4",
 "created_at": 1777042314,
 "updated_at": 1777042314,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "human"
+},
+{
+"title": "Solitary",
+"year": "2020",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/solitary/#dts-hd-ma-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005069959941155",
+"-1.9982655815500239",
+"0.9977628251195103"
+],
+"a": [
+"1.9982668574314897",
+"-0.9982685452321594"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005069959941155",
+"-1.9982655815500239",
+"0.9977628251195103"
+],
+"a": [
+"1.9982668574314897",
+"-0.9982685452321594"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 33.0,
+"gain": -3.2,
+"q": 2.2,
+"biquads": {
+"96000": {
+"b": [
+"0.9998182383219077",
+"-1.9988157145582697",
+"0.9990021384133247"
+],
+"a": [
+"1.9988157145582697",
+"-0.9988203767352323"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/S/Solitary/Solitary%20(2020)%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/S/Solitary/Solitary%20(2020)%20DTS-HD%20MA%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "solitary",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "A man wakes up inside a room to discover he's a prisoner sent into space to form Earth's first colony, and worse - his cell mate Alana is hell bent on destroying everything.",
+"theMovieDB": "725273",
+"rating": "",
+"runtime": "89",
+"genres": [
+"Science Fiction"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Solitary (2020) BEQ DTS-HD MA 5.1",
+"digest": "9bd6704cea374cb77a18e90c5fea1b11b5cb80aaff1b1938d19e517aec1c1a2c",
+"created_at": 1796183554,
+"updated_at": 1796183554,
 "audioCodecs": [
 "DTS-HD MA"
 ],
