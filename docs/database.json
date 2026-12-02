@@ -1958374,6 +1958374,133 @@
 "filterAuthor": "human"
 },
 {
+"title": "The Man with the Bag",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/the-man-with-the-bag/#dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 17.52,
+"gain": 14.34,
+"q": 0.88,
+"biquads": {
+"96000": {
+"b": [
+"1.000553585621028",
+"-1.9991361810055444",
+"0.9985855959166287"
+],
+"a": [
+"1.9991373934202419",
+"-0.9991379691229589"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 28.15,
+"gain": 5.23,
+"q": 0.33,
+"biquads": {
+"96000": {
+"b": [
+"1.0008421017237739",
+"-1.995205126938188",
+"0.9943676011759919"
+],
+"a": [
+"1.995206161915219",
+"-0.9952086679227351"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 29.72,
+"gain": 14.05,
+"q": 1.16,
+"biquads": {
+"96000": {
+"b": [
+"1.0006980577795683",
+"-1.9988764243661072",
+"0.9981868568668139"
+],
+"a": [
+"1.9988798273512447",
+"-0.9988815116612446"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 70.94,
+"gain": 1.49,
+"q": 1.01,
+"biquads": {
+"96000": {
+"b": [
+"1.0001976972347728",
+"-1.9955840388315493",
+"0.9954097781518614"
+],
+"a": [
+"1.995585886049361",
+"-0.9956056281688226"
+]
+}
+},
+"count": 1
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/The%20Man%20with%20the%20Bag%20%282026%29%20%28%2B5.0%20gain%29%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/The%20Man%20with%20the%20Bag%20%282026%29%20%28%2B5.0%20gain%29%20DD%2B%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "5.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1812#post-65065233",
+"sortTitle": "the man with the bag",
+"edition": "",
+"note": "Dialnorm Compensation: 4dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "After Santa\u2019s magic bag is stolen, he turns to his naughty list to find Vance, a thief, to help him get it back. Along with his daughter, Santa, and a group of misfits, Vance will have to pull off the greatest heist of his life to save Christmas.",
+"theMovieDB": "1137888",
+"rating": "PG",
+"runtime": "113",
+"genres": [
+"Fantasy",
+"Comedy",
+"Family",
+"Action"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "The Man with the Bag (2026) (+5.0 gain) BEQ DD+ Atmos remixmark",
+"digest": "0f0d1d1e7c8f896d26b0b1fee428a71c044b8125cc1e4c88e9bc287cd86b0b70",
+"created_at": 1796219095,
+"updated_at": 1796219095,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
 "title": "The Mandalorian and Grogu",
 "year": "2026",
 "audioTypes": [
