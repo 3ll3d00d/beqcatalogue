@@ -1,6 +1,6 @@
 # Whalefall
 
-## DD+
+## DD+ Atmos, DD+
 
 **2026 • PG-13 • 1h 46m • Thriller • mikejl**
 
@@ -10,7 +10,7 @@ Following the death of his father, Jay Gardiner goes diving off the central Coas
 [TMDB](https://www.themoviedb.org/movie/1255833)  [Compare across authors](../compare/index.md?t=film-whalefall_1255833)
 { data-search-exclude }
 
-![img 0](https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/W/Whalefall/Whalefall%20(2026)%20DD%2B%205.1.jpg)
+![img 0](https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/W/Whalefall/Whalefall%20(2026)%20DD%2B%20Atmos.jpg)
 
-![img 1](https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/W/Whalefall/Whalefall%20(2026)%20DD%2B%205.1hm.jpg)
+![img 1](https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/W/Whalefall/Whalefall%20(2026)%20DD%2B%20Atmoshm.jpg)
 

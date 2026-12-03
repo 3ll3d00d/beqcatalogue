@@ -2315020,11 +2315020,12 @@
 "title": "Whalefall",
 "year": "2026",
 "audioTypes": [
+"DD+ Atmos",
 "DD+"
 ],
 "content_type": "film",
 "author": "mikejl",
-"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/whalefall/#dd",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/whalefall/#dd-atmos-dd",
 "filters": [
 {
 "type": "LowShelf",
@@ -2315226,8 +2315227,8 @@
 }
 ],
 "images": [
-"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/W/Whalefall/Whalefall%20(2026)%20DD%2B%205.1.jpg",
-"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/W/Whalefall/Whalefall%20(2026)%20DD%2B%205.1hm.jpg"
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/W/Whalefall/Whalefall%20(2026)%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/W/Whalefall/Whalefall%20(2026)%20DD%2B%20Atmoshm.jpg"
 ],
 "warning": "",
 "mv": "0",
@@ -2315246,14 +2315247,16 @@
 ],
 "altTitle": "",
 "collection": {},
-"underlying": "Whalefall (2026) BEQ DD+",
+"underlying": "Whalefall (2026) BEQ DD+ Atmos",
 "digest": "c73a81b1abfdfd0853a2d184f3355ca28cf92b7b201aff201ed30abc47c77618",
-"created_at": 1796087127,
-"updated_at": 1796087127,
+"created_at": 1796334766,
+"updated_at": 1796334766,
 "audioCodecs": [
+"DD+ Atmos",
 "DD+"
 ],
 "audioChannelCounts": [
+"",
 ""
 ],
 "filterAuthor": "human"
