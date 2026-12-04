@@ -1987269,6 +1987269,208 @@
 "filterAuthor": "model"
 },
 {
+"title": "Whalefall",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/whalefall/#dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 15.69,
+"gain": 5.96,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.000136311189365",
+"-1.9993336962133288",
+"0.9991988706814146"
+],
+"a": [
+"1.9993340650273392",
+"-0.9993348130567701"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.69,
+"gain": 5.96,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.000136311189365",
+"-1.9993336962133288",
+"0.9991988706814146"
+],
+"a": [
+"1.9993340650273392",
+"-0.9993348130567701"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.69,
+"gain": 5.96,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.000136311189365",
+"-1.9993336962133288",
+"0.9991988706814146"
+],
+"a": [
+"1.9993340650273392",
+"-0.9993348130567701"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 33.14,
+"gain": 2.99,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001440606758911",
+"-1.9984655152494941",
+"0.9983270385026219"
+],
+"a": [
+"1.99846632837759",
+"-0.9984702860504165"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 33.14,
+"gain": 2.99,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001440606758911",
+"-1.9984655152494941",
+"0.9983270385026219"
+],
+"a": [
+"1.99846632837759",
+"-0.9984702860504165"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 11.99,
+"gain": -7.59,
+"q": 1.03,
+"biquads": {
+"96000": {
+"b": [
+"0.9998321735595022",
+"-1.9990518673038673",
+"0.9992200913932706"
+],
+"a": [
+"1.999051589730467",
+"-0.9990525425261735"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 26.23,
+"gain": -4.58,
+"q": 2.43,
+"biquads": {
+"96000": {
+"b": [
+"0.9998116604149442",
+"-1.99907787364088",
+"0.9992691590994908"
+],
+"a": [
+"1.99907787364088",
+"-0.999080819514435"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 48.17,
+"gain": 2.52,
+"q": 1.18,
+"biquads": {
+"96000": {
+"b": [
+"1.0003884895538635",
+"-1.9976817252675494",
+"0.997303163871295"
+],
+"a": [
+"1.9976817252675494",
+"-0.9976916534251586"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Whalefall%20%282026%29%20%28%2B2.0%20gain%29%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Whalefall%20%282026%29%20%28%2B2.0%20gain%29%20DD%2B%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "2.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1813#post-65070289",
+"sortTitle": "whalefall",
+"edition": "",
+"note": "Dialnorm Compensation: 4dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+"theMovieDB": "1255833",
+"rating": "PG-13",
+"runtime": "106",
+"genres": [
+"Thriller"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Whalefall (2026) (+2.0 gain) BEQ DD+ Atmos remixmark",
+"digest": "c41876debd8eea7e7f4c48238acde2f5dd89872fc178b92db83e82c579a3723d",
+"created_at": 1796347088,
+"updated_at": 1796347088,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
 "title": "What Lies Beneath",
 "year": "2000",
 "audioTypes": [
