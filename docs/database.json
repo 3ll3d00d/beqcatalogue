@@ -1965078,6 +1965078,189 @@
 "filterAuthor": "human"
 },
 {
+"title": "The Samurai and the Prisoner",
+"year": "2026",
+"audioTypes": [
+"DD+ 5.1"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/the-samurai-and-the-prisoner/#dd-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 11.34,
+"gain": 2.57,
+"q": 0.95,
+"biquads": {
+"96000": {
+"b": [
+"1.0000578631774695",
+"-1.9992741468893065",
+"0.9992169221749978"
+],
+"a": [
+"1.999274228652475",
+"-0.9992747035892984"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 11.34,
+"gain": 2.57,
+"q": 0.95,
+"biquads": {
+"96000": {
+"b": [
+"1.0000578631774695",
+"-1.9992741468893065",
+"0.9992169221749978"
+],
+"a": [
+"1.999274228652475",
+"-0.9992747035892984"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 11.34,
+"gain": 2.57,
+"q": 0.95,
+"biquads": {
+"96000": {
+"b": [
+"1.0000578631774695",
+"-1.9992741468893065",
+"0.9992169221749978"
+],
+"a": [
+"1.999274228652475",
+"-0.9992747035892984"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 11.34,
+"gain": 2.57,
+"q": 0.95,
+"biquads": {
+"96000": {
+"b": [
+"1.0000578631774695",
+"-1.9992741468893065",
+"0.9992169221749978"
+],
+"a": [
+"1.999274228652475",
+"-0.9992747035892984"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 21.65,
+"gain": 6.95,
+"q": 6.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000970164904148",
+"-1.9998397105781431",
+"0.9997447017868433"
+],
+"a": [
+"1.9998397105781431",
+"-0.999841718277258"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 24.48,
+"gain": 4.38,
+"q": 3.8,
+"biquads": {
+"96000": {
+"b": [
+"1.0001074203701554",
+"-1.9996698173248164",
+"0.9995649636177075"
+],
+"a": [
+"1.9996698173248164",
+"-0.9996723839878631"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 52.74,
+"gain": -0.44,
+"q": 4.7,
+"biquads": {
+"96000": {
+"b": [
+"0.999981403067735",
+"-1.9992351040971181",
+"0.9992656116269454"
+],
+"a": [
+"1.9992351040971181",
+"-0.9992470146946804"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/The%20Samurai%20and%20the%20Prisoner%20%282026%29%20%28%2B10.5%20gain%29%20DD%2B%205.1%20Japanese.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/The%20Samurai%20and%20the%20Prisoner%20%282026%29%20%28%2B10.5%20gain%29%20DD%2B%205.1%20Japanese%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "10.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1813#post-65070239",
+"sortTitle": "the samurai and the prisoner",
+"edition": "",
+"note": "AI Created",
+"language": "Japanese",
+"source": "Disc",
+"overview": "When Lord Murashige rises up against the tyrannical Oda, he finds himself besieged within the walls of his own castle. Isolated, he is confronted with a series of mysterious crimes that shatter the fragile order of his court, plunging the fortress into fear and suspicion. With Oda's army closing in and a traitor hiding among his ranks, Murashige is forced into an uneasy alliance with Kanbei, a brilliant and dangerous strategist held prisoner in the dungeon, as he must outwit his enemies and uncover the truth before time runs out.",
+"theMovieDB": "1620313",
+"rating": "",
+"runtime": "147",
+"genres": [
+"Drama",
+"History",
+"Mystery"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "The Samurai and the Prisoner (2026) (+10.5 gain) BEQ DD+ 5.1 Japanese remixmark",
+"digest": "e206014f3a9fbfef59fb0f7dd8cd08d839ba4368f070dceb090822f64c12afba",
+"created_at": 1796345892,
+"updated_at": 1796345892,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
 "title": "The Santa Clause",
 "year": "1994",
 "audioTypes": [
@@ -2290726,6 +2290909,130 @@
 "digest": "ab963ae2ccdf8477b1c71b26c1e94626a01dffae7aa55c26b8c8b5e93b85ecba",
 "created_at": 1754785876,
 "updated_at": 1754785876,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "The Samurai and the Prisoner",
+"year": "2026",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/the-samurai-and-the-prisoner/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 35.0,
+"gain": 6.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005303317611092",
+"-1.9974278474949352",
+"0.9969049185275595"
+],
+"a": [
+"1.9974296937989457",
+"-0.9974334039846581"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 35.0,
+"gain": 6.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005303317611092",
+"-1.9974278474949352",
+"0.9969049185275595"
+],
+"a": [
+"1.9974296937989457",
+"-0.9974334039846581"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 37.0,
+"gain": 4.4,
+"q": 2.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0003098260442285",
+"-1.9990546835928118",
+"0.9987507191523632"
+],
+"a": [
+"1.9990546835928118",
+"-0.9990605451965919"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 51.0,
+"gain": -2.8,
+"q": 2.2,
+"biquads": {
+"96000": {
+"b": [
+"0.999754607685942",
+"-1.9982078496646203",
+"0.9984643739045088"
+],
+"a": [
+"1.9982078496646203",
+"-0.9982189815904506"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Samurai%20and%20the%20Prisoner/The%20Samurai%20and%20the%20Prisoner%20(2026)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Samurai%20and%20the%20Prisoner/The%20Samurai%20and%20the%20Prisoner%20(2026)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "samurai and the prisoner",
+"edition": "",
+"note": "",
+"language": "Japanese",
+"source": "Amazon",
+"overview": "When Lord Murashige rises up against the tyrannical Oda, he finds himself besieged within the walls of his own castle. Isolated, he is confronted with a series of mysterious crimes that shatter the fragile order of his court, plunging the fortress into fear and suspicion. With Oda's army closing in and a traitor hiding among his ranks, Murashige is forced into an uneasy alliance with Kanbei, a brilliant and dangerous strategist held prisoner in the dungeon, as he must outwit his enemies and uncover the truth before time runs out.",
+"theMovieDB": "1620313",
+"rating": "",
+"runtime": "147",
+"genres": [
+"Drama",
+"History",
+"Mystery"
+],
+"altTitle": "\u9ed2\u7262\u57ce",
+"collection": {},
+"underlying": "The Samurai and the Prisoner (2026) (Amazon) BEQ DD+",
+"digest": "d42232f7bb232acb97769d33c1df0b18915a6750749eb9c62c5be0dbd3f40493",
+"created_at": 1796345063,
+"updated_at": 1796345063,
 "audioCodecs": [
 "DD+"
 ],
