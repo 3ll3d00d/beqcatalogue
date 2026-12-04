@@ -1882259,6 +1882259,111 @@
 "filterAuthor": "human"
 },
 {
+"title": "Hope",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/hope/#dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 12.13,
+"gain": 4.88,
+"q": 0.8,
+"biquads": {
+"96000": {
+"b": [
+"1.0001398760131937",
+"-1.999137374853154",
+"0.9989983331964561"
+],
+"a": [
+"1.9991375541712697",
+"-0.9991380298915341"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 12.13,
+"gain": 4.88,
+"q": 0.8,
+"biquads": {
+"96000": {
+"b": [
+"1.0001398760131937",
+"-1.999137374853154",
+"0.9989983331964561"
+],
+"a": [
+"1.9991375541712697",
+"-0.9991380298915341"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 22.5,
+"gain": -0.14,
+"q": 0.9,
+"biquads": {
+"96000": {
+"b": [
+"0.999986824142549",
+"-1.9983497070108511",
+"0.998365049695084"
+],
+"a": [
+"1.9983497070108511",
+"-0.9983518738376328"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Hope%20%282026%29%20%28%2B1.0%20gain%29%20DD%2B%20Atmos%20Korean.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Hope%20%282026%29%20%28%2B1.0%20gain%29%20DD%2B%20Atmos%20Korean%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "1.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1813#post-65073085",
+"sortTitle": "hope",
+"edition": "",
+"note": "Dialnorm Compensation: 5dB AI Created",
+"language": "Korean",
+"source": "Disc",
+"overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
+"theMovieDB": "1058424",
+"rating": "R",
+"runtime": "157",
+"genres": [
+"Science Fiction",
+"Mystery",
+"Action"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Hope (2026) (+1.0 gain) BEQ DD+ Atmos Korean remixmark",
+"digest": "4b84f896ca8c73c166f15eecc81d9c0d242dbcf4e4e4caf0f9fc45ac7cb56d68",
+"created_at": 1796424266,
+"updated_at": 1796424266,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
 "title": "Hoppers",
 "year": "2026",
 "audioTypes": [
