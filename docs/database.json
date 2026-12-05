@@ -2289768,6 +2289768,228 @@
 "filterAuthor": "human"
 },
 {
+"title": "The Right Stuff",
+"year": "1983",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/the-right-stuff/#dts-hd-ma-51",
+"filters": [
+{
+"type": "PeakingEQ",
+"freq": 19.0,
+"gain": 6.0,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001460107110285",
+"-1.9997050423043048",
+"0.9995605777755803"
+],
+"a": [
+"1.9997050423043048",
+"-0.9997065884866084"
+]
+}
+}
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 10.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0006369312862577",
+"-1.9983621913423553",
+"0.9977300171552922"
+],
+"a": [
+"1.998363817728527",
+"-0.9983653220553782"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 10.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0006369312862577",
+"-1.9983621913423553",
+"0.9977300171552922"
+],
+"a": [
+"1.998363817728527",
+"-0.9983653220553782"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 10.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0006369312862577",
+"-1.9983621913423553",
+"0.9977300171552922"
+],
+"a": [
+"1.998363817728527",
+"-0.9983653220553782"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 10.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0006369312862577",
+"-1.9983621913423553",
+"0.9977300171552922"
+],
+"a": [
+"1.998363817728527",
+"-0.9983653220553782"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 10.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0006369312862577",
+"-1.9983621913423553",
+"0.9977300171552922"
+],
+"a": [
+"1.998363817728527",
+"-0.9983653220553782"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 10.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0006369312862577",
+"-1.9983621913423553",
+"0.9977300171552922"
+],
+"a": [
+"1.998363817728527",
+"-0.9983653220553782"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 42.0,
+"gain": -5.1,
+"q": 2.4,
+"biquads": {
+"96000": {
+"b": [
+"0.9996591531388298",
+"-1.9984574341727397",
+"0.9988058316454183"
+],
+"a": [
+"1.9984574341727397",
+"-0.9984649847842478"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 100.0,
+"gain": 0.4,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000150235632857",
+"-1.9935817318213276",
+"0.9934741963061541"
+],
+"a": [
+"1.9935817318213276",
+"-0.993624431939011"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Right%20Stuff/The%20Right%20Stuff%20(1983)%20DTS-HD%20MA%2051.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Right%20Stuff/The%20Right%20Stuff%20(1983)%20DTS-HD%20MA%2051hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "right stuff",
+"edition": "UHD",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "At the dawn of the Space Race, seven test pilots set out to become the first American astronauts to enter space. However, the road to making history brings momentous challenges.",
+"theMovieDB": "9549",
+"rating": "PG",
+"runtime": "193",
+"genres": [
+"Drama",
+"History"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "The Right Stuff (1983) (UHD) BEQ DTS-HD MA 5.1",
+"digest": "b3997b4124c35164ae37b4c29598d054fe77022271eb080c52dc8d5aa877d5ae",
+"created_at": 1796441758,
+"updated_at": 1796441758,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "human"
+},
+{
 "title": "The Rip",
 "year": "2026",
 "audioTypes": [
