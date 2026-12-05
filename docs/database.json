@@ -1860938,6 +1860938,131 @@
 "filterAuthor": "human"
 },
 {
+"title": "Die Hard: With a Vengeance",
+"year": "1995",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/die-hard-with-a-vengeance/#dts-hd-ma-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 27.07,
+"gain": 6.15,
+"q": 0.33,
+"biquads": {
+"96000": {
+"b": [
+"1.0009537432138034",
+"-1.995508882865575",
+"0.9945596020483577"
+],
+"a": [
+"1.9955100149614355",
+"-0.9955122131663002"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 39.85,
+"gain": 6.1,
+"q": 1.26,
+"biquads": {
+"96000": {
+"b": [
+"1.0003662018519597",
+"-1.998257621304883",
+"0.9979010754460099"
+],
+"a": [
+"1.9982600572696176",
+"-0.9982648413332351"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 24.3,
+"gain": 9.68,
+"q": 1.97,
+"biquads": {
+"96000": {
+"b": [
+"1.0002285245223284",
+"-1.9993862446453012",
+"0.9991621347821918"
+],
+"a": [
+"1.9993877277604555",
+"-0.9993891761893657"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 65.45,
+"gain": 2.22,
+"q": 0.9,
+"biquads": {
+"96000": {
+"b": [
+"1.0003048280247022",
+"-1.9955264540699464",
+"0.9952424310422853"
+],
+"a": [
+"1.995528800230761",
+"-0.9955449129061731"
+]
+}
+},
+"count": 1
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Die%20Hard%20-%20With%20a%20Vengeance%20%281995%29%20%28%2B2.5%20gain%29%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Die%20Hard%20-%20With%20a%20Vengeance%20%281995%29%20%28%2B2.5%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "2.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1813#post-65074595",
+"sortTitle": "die hard: with a vengeance",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "New York detective John McClane is back and kicking bad-guy butt in the third installment of this action-packed series, which finds him teaming with civilian Zeus Carver to prevent the loss of innocent lives. McClane thought he'd seen it all, until a genius named Simon engages McClane, his new \"partner\" -- and his beloved city -- in a deadly game that demands their concentration.",
+"theMovieDB": "1572",
+"rating": "R",
+"runtime": "128",
+"genres": [
+"Action",
+"Thriller"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Die Hard - With a Vengeance (1995) (+2.5 gain) BEQ DTS-HD MA 5.1 remixmark",
+"digest": "8ae4306b2b86328b7dbd94b597050fb5298e7e6600b0c7e7762cc7dc0340f49a",
+"created_at": 1796483328,
+"updated_at": 1796483328,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
 "title": "Die My Love",
 "year": "2025",
 "audioTypes": [
