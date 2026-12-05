@@ -2391276,6 +2391276,170 @@
 "filterAuthor": "human"
 },
 {
+"title": "The Right Stuff",
+"year": "1983",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "bombaycat007",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/bombaycat007/the-right-stuff/#dts-hd-ma-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": -8.5,
+"q": 0.9,
+"biquads": {
+"96000": {
+"b": [
+"0.9997304010006083",
+"-1.9986067089697181",
+"0.9988768984383355"
+],
+"a": [
+"1.9986062186661977",
+"-0.9986077897424642"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 11.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0008432876166407",
+"-1.9980896500626142",
+"0.9972536175863889"
+],
+"a": [
+"1.998092255244626",
+"-0.9980943000210171"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 11.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0008432876166407",
+"-1.9980896500626142",
+"0.9972536175863889"
+],
+"a": [
+"1.998092255244626",
+"-0.9980943000210171"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 11.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0008432876166407",
+"-1.9980896500626142",
+"0.9972536175863889"
+],
+"a": [
+"1.998092255244626",
+"-0.9980943000210171"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 11.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0008432876166407",
+"-1.9980896500626142",
+"0.9972536175863889"
+],
+"a": [
+"1.998092255244626",
+"-0.9980943000210171"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 100.0,
+"gain": 0.1,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0000500175443003",
+"-1.9913183325362158",
+"0.9913109666303144"
+],
+"a": [
+"1.9913183325362158",
+"-0.9913609841746146"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/BombayCat007/Images/refs/heads/main/Images/The%20Right%20Stuff%20(1983)%20(%2B4.0%20Gain)%20DTS-HD%20MA%205.1.png",
+"https://raw.githubusercontent.com/BombayCat007/Images/refs/heads/main/Images/The%20Right%20Stuff%20(1983)%20(%2B4.0%20Gain)%20DTS-HD%20MA%205.1%20peak%20spectrum.png"
+],
+"warning": "",
+"mv": "4.0",
+"avs": "",
+"sortTitle": "right stuff",
+"edition": "Criterion UHD 70mm",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "At the dawn of the Space Race, seven test pilots set out to become the first American astronauts to enter space. However, the road to making history brings momentous challenges.",
+"theMovieDB": "9549",
+"rating": "PG",
+"runtime": "193",
+"genres": [
+"Drama",
+"History"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "The Right Stuff (1983) (Criterion UHD 70mm) (+4.0 gain) BEQ DTS-HD MA 5.1",
+"digest": "c2d47f9486a42aee3cb93456a45348527f12046be6b1a506e81839e9fdace817",
+"created_at": 1796508050,
+"updated_at": 1796508050,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "human"
+},
+{
 "title": "To Live and Die in L.A.",
 "year": "1985",
 "audioTypes": [
