@@ -2367994,6 +2367994,208 @@
 "filterAuthor": "human"
 },
 {
+"title": "Teach You a Lesson",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "TV",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/teach-you-a-lesson/#season-01",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 10.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002547022877692",
+"-1.9993453067601548",
+"0.9990913659816586"
+],
+"a": [
+"1.9993455671096032",
+"-0.9993458079199797"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 10.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002547022877692",
+"-1.9993453067601548",
+"0.9990913659816586"
+],
+"a": [
+"1.9993455671096032",
+"-0.9993458079199797"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 10.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002547022877692",
+"-1.9993453067601548",
+"0.9990913659816586"
+],
+"a": [
+"1.9993455671096032",
+"-0.9993458079199797"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 29.0,
+"gain": 4.5,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001656889351507",
+"-1.9995082192982663",
+"0.9993461320596368"
+],
+"a": [
+"1.9995082192982663",
+"-0.9995118209947875"
+]
+}
+}
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 6.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0004545404311582",
+"-1.9977955738190445",
+"0.997346473172463"
+],
+"a": [
+"1.997796930536041",
+"-0.9977996568866244"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 6.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0004545404311582",
+"-1.9977955738190445",
+"0.997346473172463"
+],
+"a": [
+"1.997796930536041",
+"-0.9977996568866244"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 36.0,
+"gain": -4.4,
+"q": 2.1,
+"biquads": {
+"96000": {
+"b": [
+"0.999712975005955",
+"-1.9985500849322975",
+"0.9988426575669385"
+],
+"a": [
+"1.9985500849322975",
+"-0.9985556325728936"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 80.0,
+"gain": 0.2,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000601269835425",
+"-1.994809988069973",
+"0.9947772058230127"
+],
+"a": [
+"1.994809988069973",
+"-0.9948373328065552"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/Teach%20You%20a%20Lesson/Teach%20You%20a%20Lesson%20S01E01-10%20(2026)%20(ko)%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/Teach%20You%20a%20Lesson/Teach%20You%20a%20Lesson%20S01E01-10%20(2026)%20(ko)%20DD%2B%20Atmoshm.jpg"
+],
+"warning": "",
+"season": "01",
+"episode": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "teach you a lesson",
+"edition": "",
+"note": "",
+"language": "Korean",
+"source": "Netflix",
+"overview": "An inspector from the Educational Rights Protection Bureau (ERPB) who is authorized by the government to use physical intervention and unconventional methods to discipline delinquent students and reform the educational system.",
+"theMovieDB": "276161",
+"rating": "TV-MA",
+"genres": [
+"Action & Adventure",
+"Drama",
+"Comedy"
+],
+"underlying": "Teach You a Lesson (2026) (Season 01) (Netflix) BEQ DD+ Atmos",
+"digest": "120c6da69cfededf0565c37add1ea9e52dda3c1a8b5fc35b634d6161baf8b54b",
+"created_at": 1796495682,
+"updated_at": 1796495682,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Terminator: The Sarah Connor Chronicles",
 "year": "2008",
 "audioTypes": [
