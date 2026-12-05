@@ -2116785,6 +2116785,91 @@
 "filterAuthor": "human"
 },
 {
+"title": "Clayface",
+"year": "2026",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/clayface/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 10.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003820885611732",
+"-1.9990177449462851",
+"0.9986373695008236"
+],
+"a": [
+"1.9990183306367637",
+"-0.9990188723715183"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 21.0,
+"gain": -1.7,
+"q": 2.3,
+"biquads": {
+"96000": {
+"b": [
+"0.9999414462859205",
+"-1.9993393065345977",
+"0.9993997487300718"
+],
+"a": [
+"1.9993393065345977",
+"-0.9993411950159923"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/C/Clayface/Clayface%20(2026)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/C/Clayface/Clayface%20(2026)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "clayface",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Amazon",
+"overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self\u2026 but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+"theMovieDB": "1400940",
+"rating": "R",
+"runtime": "109",
+"genres": [
+"Horror",
+"Thriller",
+"Science Fiction"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Clayface (2026) (Amazon) BEQ DD+",
+"digest": "cc39bc0fe4d9543bd1c99df2d23b420ac5944f2eae5e1708c0a17b963cd1eb91",
+"created_at": 1796479940,
+"updated_at": 1796479940,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Cleaner",
 "year": "2025",
 "audioTypes": [
