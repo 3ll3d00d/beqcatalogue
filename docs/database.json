@@ -2116700,6 +2116700,208 @@
 "filterAuthor": "human"
 },
 {
+"title": "Clayface",
+"year": "2026",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/clayface/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002848337203765",
+"-1.9989446566761233",
+"0.9986613063985105"
+],
+"a": [
+"1.9989450856161919",
+"-0.998945711178818"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002848337203765",
+"-1.9989446566761233",
+"0.9986613063985105"
+],
+"a": [
+"1.9989450856161919",
+"-0.998945711178818"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002848337203765",
+"-1.9989446566761233",
+"0.9986613063985105"
+],
+"a": [
+"1.9989450856161919",
+"-0.998945711178818"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002848337203765",
+"-1.9989446566761233",
+"0.9986613063985105"
+],
+"a": [
+"1.9989450856161919",
+"-0.998945711178818"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 17.0,
+"gain": 8.0,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000176878307644",
+"-1.9997647785704835",
+"0.9995891381021103"
+],
+"a": [
+"1.9997647785704835",
+"-0.9997660164097544"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 22.0,
+"gain": -5.7,
+"q": 2.2,
+"biquads": {
+"96000": {
+"b": [
+"0.9997814721455882",
+"-1.9990896654945804",
+"0.9993102657093966"
+],
+"a": [
+"1.9990896654945804",
+"-0.9990917378549848"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 42.0,
+"gain": 0.2,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000105447129541",
+"-1.999087049126284",
+"0.9990840574036616"
+],
+"a": [
+"1.999087049126284",
+"-0.9990946021166159"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 80.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000030062545675",
+"-1.9947802614526042",
+"0.9947775432360203"
+],
+"a": [
+"1.9947802614526042",
+"-0.9948076057816954"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/C/Clayface/Clayface%20(2026)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/C/Clayface/Clayface%20(2026)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "clayface",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self\u2026 but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+"theMovieDB": "1400940",
+"rating": "R",
+"runtime": "109",
+"genres": [
+"Horror",
+"Thriller",
+"Science Fiction"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Clayface (2026) BEQ DD+",
+"digest": "f6fbef768468d7721e445710a33583d19d09a0c67cdd5c7f070a434ec42948c2",
+"created_at": 1796440216,
+"updated_at": 1796440216,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Cleaner",
 "year": "2025",
 "audioTypes": [
