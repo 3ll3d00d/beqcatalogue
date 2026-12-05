@@ -1964327,6 +1964327,131 @@
 "filterAuthor": "human"
 },
 {
+"title": "The Right Stuff",
+"year": "1983",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/the-right-stuff/#dts-hd-ma-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 40.07,
+"gain": 5.38,
+"q": 0.32,
+"biquads": {
+"96000": {
+"b": [
+"1.0012707698755554",
+"-1.992997519917732",
+"0.9917360919210897"
+],
+"a": [
+"1.9929996766316231",
+"-0.9930047050827542"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 22.43,
+"gain": 12.53,
+"q": 1.5,
+"biquads": {
+"96000": {
+"b": [
+"1.0003613824373572",
+"-1.9993151205374966",
+"0.998958169875208"
+],
+"a": [
+"1.999316812767065",
+"-0.9993178600829965"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 33.66,
+"gain": 11.93,
+"q": 1.65,
+"biquads": {
+"96000": {
+"b": [
+"1.0004691045414715",
+"-1.9990472686322787",
+"0.9985878043777336"
+],
+"a": [
+"1.999050868213406",
+"-0.9990533093380785"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 66.01,
+"gain": 6.07,
+"q": 0.9,
+"biquads": {
+"96000": {
+"b": [
+"1.000844565453765",
+"-1.9959574488709186",
+"0.9951393021658766"
+],
+"a": [
+"1.9959640910149485",
+"-0.995977225475612"
+]
+}
+},
+"count": 1
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/The%20Right%20Stuff%20%281983%29%20%28%2B4.0%20gain%29%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/The%20Right%20Stuff%20%281983%29%20%28%2B4.0%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "4.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1813#post-65074581",
+"sortTitle": "the right stuff",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "At the dawn of the Space Race, seven test pilots set out to become the first American astronauts to enter space. However, the road to making history brings momentous challenges.",
+"theMovieDB": "9549",
+"rating": "PG",
+"runtime": "193",
+"genres": [
+"Drama",
+"History"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "The Right Stuff (1983) (+4.0 gain) BEQ DTS-HD MA 5.1 remixmark",
+"digest": "9e82c8f84eb914a35ec73ffbcf67770901c805a23969d483bc60f52604c25d9b",
+"created_at": 1796482925,
+"updated_at": 1796482925,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
 "title": "The Rip",
 "year": "2026",
 "audioTypes": [
