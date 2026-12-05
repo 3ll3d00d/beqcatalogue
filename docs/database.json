@@ -1852998,6 +1852998,91 @@
 "filterAuthor": "human"
 },
 {
+"title": "Clayface",
+"year": "2026",
+"audioTypes": [
+"DD+ 5.1"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/clayface/#dd-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 18.56,
+"gain": 6.26,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.000169479633847",
+"-1.9992183757483748",
+"0.9990510110824767"
+],
+"a": [
+"1.999218918864524",
+"-0.9992199476001741"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 33.38,
+"gain": 1.73,
+"q": 2.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001089104066372",
+"-1.999006903966888",
+"0.9989027641832484"
+],
+"a": [
+"1.999006903966888",
+"-0.9990116745898853"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Clayface%20%282026%29%20%28%2B2.0%20gain%29%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Clayface%20%282026%29%20%28%2B2.0%20gain%29%20DD%2B%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "2.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1813#post-65074285",
+"sortTitle": "clayface",
+"edition": "",
+"note": "Dialnorm Compensation: 6dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self\u2026 but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+"theMovieDB": "1400940",
+"rating": "R",
+"runtime": "109",
+"genres": [
+"Horror",
+"Thriller",
+"Science Fiction"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Clayface (2026) (+2.0 gain) BEQ DD+ 5.1 remixmark",
+"digest": "563890207546f667a66d210aae2804d941b2468443ee89144bdf8a054740da77",
+"created_at": 1796472639,
+"updated_at": 1796472639,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
 "title": "Cleaner",
 "year": "2025",
 "audioTypes": [
