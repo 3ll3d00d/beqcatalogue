@@ -1860312,6 +1860312,131 @@
 "filterAuthor": "human"
 },
 {
+"title": "Diary of a Wimpy Kid Christmas: The Getaway",
+"year": "2026",
+"audioTypes": [
+"DD+ 5.1"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/diary-of-a-wimpy-kid-christmas-the-getaway/#dd-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 12.0,
+"gain": 5.48,
+"q": 0.8,
+"biquads": {
+"96000": {
+"b": [
+"1.000155524747494",
+"-1.999161210039208",
+"0.9990065305661215"
+],
+"a": [
+"1.999161407787665",
+"-0.999161857565159"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 12.0,
+"gain": 5.48,
+"q": 0.8,
+"biquads": {
+"96000": {
+"b": [
+"1.000155524747494",
+"-1.999161210039208",
+"0.9990065305661215"
+],
+"a": [
+"1.999161407787665",
+"-0.999161857565159"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 22.87,
+"gain": 8.41,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0002818764369084",
+"-1.9990940303445155",
+"0.9988157880620798"
+],
+"a": [
+"1.9990951573831481",
+"-0.9990965374603559"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 30.0,
+"gain": 1.55,
+"q": 0.5,
+"biquads": {
+"96000": {
+"b": [
+"1.0003502223435736",
+"-1.9964108114754315",
+"0.9960644375335342"
+],
+"a": [
+"1.9964108114754315",
+"-0.996414659877108"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Diary%20of%20a%20Wimpy%20Kid%20Christmas%20-%20The%20Getaway%20%282026%29%20%28%2B7.0%20gain%29%20DD%2B%205.1%20cze.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Diary%20of%20a%20Wimpy%20Kid%20Christmas%20-%20The%20Getaway%20%282026%29%20%28%2B7.0%20gain%29%20DD%2B%205.1%20cze%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "7.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1814#post-65076185",
+"sortTitle": "diary of a wimpy kid christmas: the getaway",
+"edition": "",
+"note": "Dialnorm Compensation: 7dB AI Created",
+"language": "cze",
+"source": "Disc",
+"overview": "With the stress of the holidays fast approaching, the Heffley family\u2014to Greg's dismay\u2014makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it's cracked up to be.",
+"theMovieDB": "1519780",
+"rating": "PG",
+"runtime": "74",
+"genres": [
+"Animation",
+"Comedy",
+"Family"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Diary of a Wimpy Kid Christmas - The Getaway (2026) (+7.0 gain) BEQ DD+ 5.1 cze remixmark",
+"digest": "df797a6da045e5ed27ea04493a2a0a09a8225770ffa7e4de580cf52eea39b6f8",
+"created_at": 1796515252,
+"updated_at": 1796515252,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
 "title": "Diary of a Wimpy Kid: Dog Days",
 "year": "2012",
 "audioTypes": [
