@@ -28,10 +28,13 @@ Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tr
 
 **MV Adjustment:** +2.0 dB
 
-Dialnorm Compensation: 6dB AI Created
+AI Created
 { data-search-exclude }
 
-[Discuss](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1814#post-65077237)  [TMDB](https://www.themoviedb.org/movie/1400940)  [Compare across authors](../compare/index.md?t=film-clayface_1400940)
+**DO NOT APPLY UNTIL AFTER 20 SECONDS INTO FILM THIS CAN BREAK EQUIPMENT IF APPLIED BEFORE**
+{ data-search-exclude }
+
+[Discuss](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1814?post_id=65077237#post-65077237)  [TMDB](https://www.themoviedb.org/movie/1400940)  [Compare across authors](../compare/index.md?t=film-clayface_1400940)
 { data-search-exclude }
 
 ![img 2](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Clayface%20%282026%29%20%28%2B2.0%20gain%29%20DD%2B%20Atmos.jpg)
