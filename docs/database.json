@@ -1853196,7 +1853196,7 @@
 "https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Clayface%20%282026%29%20%28%2B2.0%20gain%29%20DD%2B%20Atmos.jpg",
 "https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Clayface%20%282026%29%20%28%2B2.0%20gain%29%20DD%2B%20Atmos%20Peak%20Spectrum.jpg"
 ],
-"warning": "DO NOT APPLY UNTIL AFTER 20 SECONDS INTO FILM THIS CAN BREAK EQUIPMENT IF APPLIED BEFORE",
+"warning": " DO NOT APPLY UNTIL AFTER 20 SECONDS INTO FILM THIS CAN BREAK EQUIPMENT IF APPLIED BEFORE ",
 "mv": "2.0",
 "avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1814?post_id=65077237#post-65077237",
 "sortTitle": "clayface",
@@ -1853218,7 +1853218,7 @@
 "underlying": "Clayface (2026) (+2.0 gain) BEQ DD+ Atmos remixmark",
 "digest": "54a30d6a25565fd197ba8e387b985b3fc4a550b1c4257a5f5a95ee14d17d0171",
 "created_at": 1796562847,
-"updated_at": 1796606887,
+"updated_at": 1796607658,
 "audioCodecs": [
 "DD+ Atmos"
 ],

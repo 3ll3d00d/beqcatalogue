@@ -31,7 +31,7 @@ Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tr
 AI Created
 { data-search-exclude }
 
-**DO NOT APPLY UNTIL AFTER 20 SECONDS INTO FILM THIS CAN BREAK EQUIPMENT IF APPLIED BEFORE**
+** DO NOT APPLY UNTIL AFTER 20 SECONDS INTO FILM THIS CAN BREAK EQUIPMENT IF APPLIED BEFORE **
 { data-search-exclude }
 
 [Discuss](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1814?post_id=65077237#post-65077237)  [TMDB](https://www.themoviedb.org/movie/1400940)  [Compare across authors](../compare/index.md?t=film-clayface_1400940)
