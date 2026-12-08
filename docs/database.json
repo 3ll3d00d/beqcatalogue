@@ -2186094,6 +2186094,129 @@
 "filterAuthor": "human"
 },
 {
+"title": "Klara and the Sun",
+"year": "2026",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/klara-and-the-sun/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 7.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002655769735582",
+"-1.9989293946365287",
+"0.9986652590064043"
+],
+"a": [
+"1.9989297933960144",
+"-0.9989304372204769"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 7.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002655769735582",
+"-1.9989293946365287",
+"0.9986652590064043"
+],
+"a": [
+"1.9989297933960144",
+"-0.9989304372204769"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 22.0,
+"gain": -1.8,
+"q": 2.4,
+"biquads": {
+"96000": {
+"b": [
+"0.9999377441032369",
+"-1.9993326918429861",
+"0.9993970203520876"
+],
+"a": [
+"1.9993326918429861",
+"-0.9993347644553245"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 60.0,
+"gain": 0.1,
+"q": 2.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000112917994781",
+"-1.998034277452017",
+"0.9980383918514524"
+],
+"a": [
+"1.998034277452017",
+"-0.9980496836509306"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/K/Klara%20and%20the%20Sun/Klara%20and%20the%20Sun%20(2026)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/K/Klara%20and%20the%20Sun/Klara%20and%20the%20Sun%20(2026)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "klara and the sun",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
+"theMovieDB": "858035",
+"rating": "PG-13",
+"runtime": "116",
+"genres": [
+"Science Fiction",
+"Drama"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Klara and the Sun (2026) BEQ DD+",
+"digest": "d57006bcb0bce2b4afc720b55ba667d820ca4f622e38d073ccb3d14cb45443bf",
+"created_at": 1796744763,
+"updated_at": 1796744763,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Knights of the Zodiac",
 "year": "2023",
 "audioTypes": [
