@@ -1,6 +1,6 @@
 # Clayface
 
-## DD+
+## DD+ Atmos, DD+
 
 **2026 • R • 1h 49m • Horror, Thriller, Science Fiction • mikejl**
 
@@ -10,7 +10,7 @@ Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tr
 [TMDB](https://www.themoviedb.org/movie/1400940)  [Compare across authors](../compare/index.md?t=film-clayface_1400940)
 { data-search-exclude }
 
-![img 0](https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/C/Clayface/Clayface%20(2026)%20DD%2B%205.1.jpg)
+![img 0](https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/C/Clayface/Clayface%20(2026)%20DD%2B%205.1%20Atmos.jpg)
 
-![img 1](https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/C/Clayface/Clayface%20(2026)%20DD%2B%205.1hm.jpg)
+![img 1](https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/C/Clayface/Clayface%20(2026)%20DD%2B%205.1%20Atmoshm.jpg)
 

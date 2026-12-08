@@ -2117436,11 +2117436,12 @@
 "title": "Clayface",
 "year": "2026",
 "audioTypes": [
+"DD+ Atmos",
 "DD+"
 ],
 "content_type": "film",
 "author": "mikejl",
-"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/clayface/#dd",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/clayface/#dd-atmos-dd",
 "filters": [
 {
 "type": "LowShelf",
@@ -2117483,8 +2117484,8 @@
 }
 ],
 "images": [
-"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/C/Clayface/Clayface%20(2026)%20DD%2B%205.1.jpg",
-"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/C/Clayface/Clayface%20(2026)%20DD%2B%205.1hm.jpg"
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/C/Clayface/Clayface%20(2026)%20DD%2B%205.1%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/C/Clayface/Clayface%20(2026)%20DD%2B%205.1%20Atmoshm.jpg"
 ],
 "warning": "",
 "mv": "0",
@@ -2117505,14 +2117506,16 @@
 ],
 "altTitle": "",
 "collection": {},
-"underlying": "Clayface (2026) (Amazon) BEQ DD+",
+"underlying": "Clayface (2026) (Amazon) BEQ DD+ Atmos",
 "digest": "cc39bc0fe4d9543bd1c99df2d23b420ac5944f2eae5e1708c0a17b963cd1eb91",
-"created_at": 1796479940,
-"updated_at": 1796479940,
+"created_at": 1796745805,
+"updated_at": 1796745805,
 "audioCodecs": [
+"DD+ Atmos",
 "DD+"
 ],
 "audioChannelCounts": [
+"",
 ""
 ],
 "filterAuthor": "human"
