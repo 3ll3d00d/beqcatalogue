@@ -1990901,6 +1990901,151 @@
 "filterAuthor": "model"
 },
 {
+"title": "Wildwood",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/wildwood/#dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 12.0,
+"gain": 2.51,
+"q": 0.85,
+"biquads": {
+"96000": {
+"b": [
+"1.0000668270086757",
+"-1.999140147227524",
+"0.9990740326503755"
+],
+"a": [
+"1.9991402366265107",
+"-0.9991407702600649"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 12.0,
+"gain": 2.51,
+"q": 0.85,
+"biquads": {
+"96000": {
+"b": [
+"1.0000668270086757",
+"-1.999140147227524",
+"0.9990740326503755"
+],
+"a": [
+"1.9991402366265107",
+"-0.9991407702600649"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 12.0,
+"gain": 2.51,
+"q": 0.85,
+"biquads": {
+"96000": {
+"b": [
+"1.0000668270086757",
+"-1.999140147227524",
+"0.9990740326503755"
+],
+"a": [
+"1.9991402366265107",
+"-0.9991407702600649"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.62,
+"gain": 6.5,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001481361799627",
+"-1.9993468705772985",
+"0.9992002533272033"
+],
+"a": [
+"1.9993472707004427",
+"-0.9993479893840219"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 30.0,
+"gain": 2.24,
+"q": 1.76,
+"biquads": {
+"96000": {
+"b": [
+"1.0001441818462506",
+"-1.9990159706124493",
+"0.9988756421897367"
+],
+"a": [
+"1.9990159706124493",
+"-0.9990198240359875"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Wildwood%20%282026%29%20%28%2B1.5%20gain%29%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Wildwood%20%282026%29%20%28%2B1.5%20gain%29%20DD%2B%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "1.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1814#post-65086565",
+"sortTitle": "wildwood",
+"edition": "",
+"note": "Dialnorm Compensation: 4dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+"theMovieDB": "791523",
+"rating": "PG-13",
+"runtime": "132",
+"genres": [
+"Animation",
+"Adventure",
+"Fantasy"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Wildwood (2026) (+1.5 gain) BEQ DD+ Atmos remixmark",
+"digest": "e3b49e4e7ef9045c3fddacf9a5136071a218ad83635cc302a48ce307fa8092c2",
+"created_at": 1796827347,
+"updated_at": 1796827347,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
 "title": "Wind River",
 "year": "2017",
 "audioTypes": [
@@ -2216612,6 +2216757,148 @@
 ],
 "audioChannelCounts": [
 "5.1"
+],
+"filterAuthor": "human"
+},
+{
+"title": "Omega",
+"year": "2026",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/omega/#dd",
+"filters": [
+{
+"type": "PeakingEQ",
+"freq": 24.0,
+"gain": 4.0,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001216059180063",
+"-1.9995817104645346",
+"0.9994625714341209"
+],
+"a": [
+"1.9995817104645346",
+"-0.9995841773521269"
+]
+}
+}
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005069959941155",
+"-1.9982655815500239",
+"0.9977628251195103"
+],
+"a": [
+"1.9982668574314897",
+"-0.9982685452321594"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005069959941155",
+"-1.9982655815500239",
+"0.9977628251195103"
+],
+"a": [
+"1.9982668574314897",
+"-0.9982685452321594"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 37.0,
+"gain": -2.6,
+"q": 2.4,
+"biquads": {
+"96000": {
+"b": [
+"0.9998485066643608",
+"-1.9988229034119267",
+"0.9989802576717227"
+],
+"a": [
+"1.9988229034119267",
+"-0.9988287643360836"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/O/Omega/Omega%20(2026)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/O/Omega/Omega%20(2026)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "omega",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "After surviving a catastrophic tsunami, Raven is exiled to a remote prison island inhabited by colossal creatures known as Omegas. But when a new terror emerges, she must stop history from repeating itself - even if it costs her freedom.",
+"theMovieDB": "1796104",
+"rating": "",
+"runtime": "85",
+"genres": [
+"Adventure",
+"Action"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Omega (2026) BEQ DD+",
+"digest": "77a1ea08cb1fa05f84339db6ee30058fa4907fa95bbb909fe51a900e729a87d7",
+"created_at": 1796827374,
+"updated_at": 1796827374,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
 ],
 "filterAuthor": "human"
 },
