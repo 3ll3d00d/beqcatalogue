@@ -1915057,6 +1915057,229 @@
 "filterAuthor": "human"
 },
 {
+"title": "Omega",
+"year": "2026",
+"audioTypes": [
+"DD+ 5.1"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/omega/#dd-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 14.75,
+"gain": 1.6,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0000342411017404",
+"-1.9992901345373073",
+"0.9992569149566087"
+],
+"a": [
+"1.999290220465731",
+"-0.999291070129925"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 14.75,
+"gain": 1.6,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0000342411017404",
+"-1.9992901345373073",
+"0.9992569149566087"
+],
+"a": [
+"1.999290220465731",
+"-0.999291070129925"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 14.75,
+"gain": 1.6,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0000342411017404",
+"-1.9992901345373073",
+"0.9992569149566087"
+],
+"a": [
+"1.999290220465731",
+"-0.999291070129925"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 40.0,
+"gain": 5.88,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005938898980826",
+"-1.9970499140995137",
+"0.9964656247868799"
+],
+"a": [
+"1.9970522750781632",
+"-0.9970571537063135"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 40.0,
+"gain": 5.88,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005938898980826",
+"-1.9970499140995137",
+"0.9964656247868799"
+],
+"a": [
+"1.9970522750781632",
+"-0.9970571537063135"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 40.0,
+"gain": 5.88,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005938898980826",
+"-1.9970499140995137",
+"0.9964656247868799"
+],
+"a": [
+"1.9970522750781632",
+"-0.9970571537063135"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 13.21,
+"gain": -12.0,
+"q": 0.85,
+"biquads": {
+"96000": {
+"b": [
+"0.9996416343836698",
+"-1.9985633120261745",
+"0.9989220520210181"
+],
+"a": [
+"1.9985627540015773",
+"-0.9985642444292848"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 26.41,
+"gain": -8.0,
+"q": 8.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9998969609957427",
+"-1.9996546294689175",
+"0.9997606557784858"
+],
+"a": [
+"1.9996546294689175",
+"-0.9996576167742285"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 46.15,
+"gain": -5.62,
+"q": 2.36,
+"biquads": {
+"96000": {
+"b": [
+"0.9995790552223214",
+"-1.9982236924631744",
+"0.9986537526557473"
+],
+"a": [
+"1.9982236924631744",
+"-0.9982328078780687"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Omega%20%282026%29%20%28%2B5.5%20gain%29%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Omega%20%282026%29%20%28%2B5.5%20gain%29%20DD%2B%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "5.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1814#post-65086477",
+"sortTitle": "omega",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "After surviving a catastrophic tsunami, Raven is exiled to a remote prison island inhabited by colossal creatures known as Omegas. But when a new terror emerges, she must stop history from repeating itself - even if it costs her freedom.",
+"theMovieDB": "1796104",
+"rating": "",
+"runtime": "85",
+"genres": [
+"Adventure",
+"Action"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Omega (2026) (+5.5 gain) BEQ DD+ 5.1 remixmark",
+"digest": "c29919c4174bb20dc74b9a37abbedac205a8cd3699830cec3f15fdc67dd237e0",
+"created_at": 1796825249,
+"updated_at": 1796825249,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
 "title": "One Battle After Another",
 "year": "2025",
 "audioTypes": [
