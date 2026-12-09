@@ -2082067,6 +2082067,169 @@
 "filterAuthor": "human"
 },
 {
+"title": "A Town Called Purgatory",
+"year": "2025",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/a-town-called-purgatory/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": -4.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"0.9998866560372863",
+"-1.9990067118800277",
+"0.9991203862895742"
+],
+"a": [
+"1.9990065997257085",
+"-0.9990071544811798"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005069959941155",
+"-1.9982655815500239",
+"0.9977628251195103"
+],
+"a": [
+"1.9982668574314897",
+"-0.9982685452321594"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005069959941155",
+"-1.9982655815500239",
+"0.9977628251195103"
+],
+"a": [
+"1.9982668574314897",
+"-0.9982685452321594"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 26.0,
+"gain": 3.6,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001183648254943",
+"-1.9995361479015035",
+"0.9994206781772444"
+],
+"a": [
+"1.9995361479015035",
+"-0.999539043002739"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 33.0,
+"gain": -4.1,
+"q": 2.2,
+"biquads": {
+"96000": {
+"b": [
+"0.9997662811582316",
+"-1.998753028747943",
+"0.9989914096204612"
+],
+"a": [
+"1.998753028747943",
+"-0.9987576907786928"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.2,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000067620955594",
+"-1.9941592828797094",
+"0.9941262589221723"
+],
+"a": [
+"1.9941592828797094",
+"-0.9941938798777665"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/A/A%20Town%20Called%20Purgatory/A%20Town%20Called%20Purgatory%20(2025)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/A/A%20Town%20Called%20Purgatory/A%20Town%20Called%20Purgatory%20(2025)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "a town called purgatory",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "In the ashes of the Civil War, two battered gunslingers-one Union, one Confederate, chase a gang into a ghost town with a blood-soaked past. But it ain't just outlaws lurking in Purgatory. Something ancient. Something evil. And it wants revenge. Saddle up, sinner-this ride is going straight to hell.",
+"theMovieDB": "1589530",
+"rating": "",
+"runtime": "87",
+"genres": [
+"Horror",
+"Western",
+"Drama"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "A Town Called Purgatory (2025) BEQ DD+",
+"digest": "b43d5127a2b8bd82e0c30a60d365b2f15a13681df2361f291acf40635d70f5c6",
+"created_at": 1796790385,
+"updated_at": 1796790385,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "A Working Man",
 "year": "2025",
 "audioTypes": [
@@ -2102374,6 +2102537,150 @@
 "updated_at": 1745949842,
 "audioCodecs": [
 "DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "Beware Boi\u00fana",
+"year": "2026",
+"audioTypes": [
+"Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/beware-boiuna/#atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 10.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002547022877692",
+"-1.9993453067601548",
+"0.9990913659816586"
+],
+"a": [
+"1.9993455671096032",
+"-0.9993458079199797"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 9.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005717245339598",
+"-1.9983145866329366",
+"0.9977473529829284"
+],
+"a": [
+"1.9983160353620346",
+"-0.9983176287877903"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 9.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005717245339598",
+"-1.9983145866329366",
+"0.9977473529829284"
+],
+"a": [
+"1.9983160353620346",
+"-0.9983176287877903"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 32.0,
+"gain": -4.1,
+"q": 2.2,
+"biquads": {
+"96000": {
+"b": [
+"0.9997733592708367",
+"-1.998790929934083",
+"0.999021954510316"
+],
+"a": [
+"1.998790929934083",
+"-0.9987953137811526"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.2,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000067620955594",
+"-1.9941592828797094",
+"0.9941262589221723"
+],
+"a": [
+"1.9941592828797094",
+"-0.9941938798777665"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/B/Beware%20Boiuna/Beware%20Boiuna%20(2026)%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/B/Beware%20Boiuna/Beware%20Boiuna%20(2026)%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "beware boi\u00fana",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "A medical mission deep in the Amazon becomes a desperate fight for survival when a colossal ancient predator awakens, turning the jungle into a deadly battleground where nature decides who lives and dies.",
+"theMovieDB": "1244523",
+"rating": "R",
+"runtime": "103",
+"genres": [
+"Adventure",
+"Horror",
+"Thriller"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Beware Boi\u00fana (2026) BEQ Atmos",
+"digest": "a7adc451fe2dff7cd79f489f889403c10cc4ee7d31109dcee88c07cd1f3fb2ee",
+"created_at": 1796790385,
+"updated_at": 1796790385,
+"audioCodecs": [
+"Atmos"
 ],
 "audioChannelCounts": [
 ""
@@ -2137161,6 +2137468,111 @@
 "filterAuthor": "human"
 },
 {
+"title": "DreamQuil",
+"year": "2026",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/dreamquil/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 10.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005094982327147",
+"-1.9986900397795948",
+"0.9981835865880542"
+],
+"a": [
+"1.9986910808368978",
+"-0.9986920437634659"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 28.0,
+"gain": -1.7,
+"q": 2.4,
+"biquads": {
+"96000": {
+"b": [
+"0.999925188228986",
+"-1.9991549138637241",
+"0.9992330826274172"
+],
+"a": [
+"1.9991549138637241",
+"-0.9991582708564031"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/D/DreamQuil/DreamQuil%20(2026)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/D/DreamQuil/DreamQuil%20(2026)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "dreamquil",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Amazon",
+"overview": "In a near future where poor air quality forces people into virtual lives, a dissatisfied mother joins a digital wellness retreat, only to return home and discover that a robotic replacement has taken her place, leading to a sinister mystery.",
+"theMovieDB": "1125627",
+"rating": "",
+"runtime": "89",
+"genres": [
+"Horror",
+"Mystery",
+"Science Fiction",
+"Thriller"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "DreamQuil (2026) (Amazon) BEQ DD+",
+"digest": "f74fa8f196104d9a058dd5c05d3e6c093f689292c26ecf8a7950e7342880a93d",
+"created_at": 1796790385,
+"updated_at": 1796790385,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Drive",
 "year": "2011",
 "audioTypes": [
@@ -2171595,6 +2172007,131 @@
 "filterAuthor": "human"
 },
 {
+"title": "I'll Always Know What You Did Last Summer",
+"year": "2006",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/ill-always-know-what-you-did-last-summer/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 5.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0004163238943633",
+"-1.9977637524577012",
+"0.997352713925691"
+],
+"a": [
+"1.99776499218055",
+"-0.9977677980972054"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 5.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0004163238943633",
+"-1.9977637524577012",
+"0.997352713925691"
+],
+"a": [
+"1.99776499218055",
+"-0.9977677980972054"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 40.0,
+"gain": -2.0,
+"q": 2.2,
+"biquads": {
+"96000": {
+"b": [
+"0.999862785410085",
+"-1.9986588441526856",
+"0.9988029080580373"
+],
+"a": [
+"1.9986588441526856",
+"-0.9986656934681221"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 100.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000375537116137",
+"-1.9934710360146628",
+"0.9934761800497618"
+],
+"a": [
+"1.9934710360146628",
+"-0.9935137337613755"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/I/I%20ll%20Always%20Know%20What%20You%20Did%20Last%20Summer/I%20ll%20Always%20Know%20What%20You%20Did%20Last%20Summer%20(2006)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/I/I%20ll%20Always%20Know%20What%20You%20Did%20Last%20Summer/I%20ll%20Always%20Know%20What%20You%20Did%20Last%20Summer%20(2006)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "i'll always know what you did last summer",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Netflix",
+"overview": "Several teenagers in a small-town in Colorado concoct a July 4th prank based on a frightening legend that goes awry when their friend ends up accidentally killed; however, the teens agree to keep their involvement a secret from the authorities, who continue to search for the man who apparently killed their friend. A year later, with the July 4th celebration coming up again, the teenagers realize that they're being stalked by someone who clearly intends on keeping the horrible legend alive by killing them off.",
+"theMovieDB": "3602",
+"rating": "R",
+"runtime": "92",
+"genres": [
+"Horror"
+],
+"altTitle": "",
+"collection": {
+"id": "3601",
+"name": "I Know What You Did Last Summer Collection"
+},
+"underlying": "I'll Always Know What You Did Last Summer (2006) (Netflix) BEQ DD+",
+"digest": "4eff8c7ae25279f3b7e51817652c9805a0d5ce53740067b2d09668dafc8cbd33",
+"created_at": 1796790385,
+"updated_at": 1796790385,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "IF",
 "year": "2024",
 "audioTypes": [
@@ -2173566,6 +2174103,150 @@
 ],
 "audioChannelCounts": [
 "5.1"
+],
+"filterAuthor": "human"
+},
+{
+"title": "In a Holidaze",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/in-a-holidaze/#dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002027506418185",
+"-1.9993065836021406",
+"0.9991045116430174"
+],
+"a": [
+"1.9993067878492643",
+"-0.9993070580377119"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002027506418185",
+"-1.9993065836021406",
+"0.9991045116430174"
+],
+"a": [
+"1.9993067878492643",
+"-0.9993070580377119"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005069959941155",
+"-1.9982655815500239",
+"0.9977628251195103"
+],
+"a": [
+"1.9982668574314897",
+"-0.9982685452321594"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 36.0,
+"gain": -1.2,
+"q": 2.6,
+"biquads": {
+"96000": {
+"b": [
+"0.9999373806067916",
+"-1.999023881680317",
+"0.9990920500293018"
+],
+"a": [
+"1.999023881680317",
+"-0.9990294306360933"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 80.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000030062545675",
+"-1.9947802614526042",
+"0.9947775432360203"
+],
+"a": [
+"1.9947802614526042",
+"-0.9948076057816954"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/I/In%20a%20Holidaze/In%20a%20Holidaze%20(2026)%204K%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/I/In%20a%20Holidaze/In%20a%20Holidaze%20(2026)%204K%20DD%2B%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "in a holidaze",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
+"theMovieDB": "1588626",
+"rating": "PG-13",
+"runtime": "107",
+"genres": [
+"Romance",
+"Comedy",
+"Fantasy"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "In a Holidaze (2026) BEQ DD+ Atmos",
+"digest": "25b0c22d165f231d396edfa68bbc428fd54ed3bd0c7c3c4f416fb3433422c93b",
+"created_at": 1796790385,
+"updated_at": 1796790385,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
 ],
 "filterAuthor": "human"
 },
