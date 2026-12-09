@@ -1883677,6 +1883677,191 @@
 "filterAuthor": "human"
 },
 {
+"title": "How to Rob a Bank",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/how-to-rob-a-bank/#dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 26.14,
+"gain": 6.34,
+"q": 0.85,
+"biquads": {
+"96000": {
+"b": [
+"1.0003695688376462",
+"-1.9983212367520613",
+"0.9979558806520724"
+],
+"a": [
+"1.998322327961072",
+"-0.998324358280708"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.14,
+"gain": 6.34,
+"q": 0.85,
+"biquads": {
+"96000": {
+"b": [
+"1.0003695688376462",
+"-1.9983212367520613",
+"0.9979558806520724"
+],
+"a": [
+"1.998322327961072",
+"-0.998324358280708"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.14,
+"gain": 6.34,
+"q": 0.85,
+"biquads": {
+"96000": {
+"b": [
+"1.0003695688376462",
+"-1.9983212367520613",
+"0.9979558806520724"
+],
+"a": [
+"1.998322327961072",
+"-0.998324358280708"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.14,
+"gain": 6.34,
+"q": 0.85,
+"biquads": {
+"96000": {
+"b": [
+"1.0003695688376462",
+"-1.9983212367520613",
+"0.9979558806520724"
+],
+"a": [
+"1.998322327961072",
+"-0.998324358280708"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.14,
+"gain": 4.44,
+"q": 0.7,
+"biquads": {
+"96000": {
+"b": [
+"1.0003132300347728",
+"-1.9978484114477146",
+"0.9975389568009874"
+],
+"a": [
+"1.997849166919708",
+"-0.9978514313637671"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 60.0,
+"gain": 0.37,
+"q": 0.9,
+"biquads": {
+"96000": {
+"b": [
+"1.0000927427547401",
+"-1.9957223536249957",
+"0.9956449992426689"
+],
+"a": [
+"1.9957223536249957",
+"-0.995737741997409"
+]
+}
+}
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 0.58,
+"q": 0.85,
+"biquads": {
+"96000": {
+"b": [
+"1.000012857031793",
+"-1.9992426074668241",
+"0.9992301931792033"
+],
+"a": [
+"1.9992426217662047",
+"-0.9992430359116151"
+]
+}
+},
+"count": 1
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/How%20to%20Rob%20a%20Bank%20%282026%29%20%28%2B3.0%20gain%29%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/How%20to%20Rob%20a%20Bank%20%282026%29%20%28%2B3.0%20gain%29%20DD%2B%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "3.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1814#post-65085641",
+"sortTitle": "how to rob a bank",
+"edition": "",
+"note": "Dialnorm Compensation: 6dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+"theMovieDB": "1437511",
+"rating": "R",
+"runtime": "122",
+"genres": [
+"Action",
+"Crime",
+"Thriller"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "How to Rob a Bank (2026) (+3.0 gain) BEQ DD+ Atmos remixmark",
+"digest": "e5135100ef32bf41c835bc092c2869aeb0f2badc2e99a484af75327d8b6d1862",
+"created_at": 1796783808,
+"updated_at": 1796783808,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
 "title": "How to Train Your Dragon",
 "year": "2025",
 "audioTypes": [
