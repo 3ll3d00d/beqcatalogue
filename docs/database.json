@@ -2097343,6 +2097343,146 @@
 "filterAuthor": "human"
 },
 {
+"title": "Bad Day",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/bad-day/#dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 18.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003649970184785",
+"-1.998751513437105",
+"0.9983887147412537"
+],
+"a": [
+"1.9987521750144182",
+"-0.9987530501824189"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 18.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003649970184785",
+"-1.998751513437105",
+"0.9983887147412537"
+],
+"a": [
+"1.9987521750144182",
+"-0.9987530501824189"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 18.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003649970184785",
+"-1.998751513437105",
+"0.9983887147412537"
+],
+"a": [
+"1.9987521750144182",
+"-0.9987530501824189"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 30.0,
+"gain": -2.0,
+"q": 2.6,
+"biquads": {
+"96000": {
+"b": [
+"0.9999129002346505",
+"-1.9991491679779478",
+"0.9992401214235946"
+],
+"a": [
+"1.9991491679779478",
+"-0.9991530216582452"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 60.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000225615978298",
+"-1.9960877761400253",
+"0.9960806057322641"
+],
+"a": [
+"1.9960877761400253",
+"-0.996103167330094"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/B/Bad%20Day/Bad%20Day%20(2026)%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/B/Bad%20Day/Bad%20Day%20(2026)%20DD%2B%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "bad day",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Netflix",
+"overview": "",
+"theMovieDB": "",
+"rating": "",
+"runtime": "0",
+"genres": [],
+"altTitle": "",
+"collection": {},
+"underlying": "Bad Day (2026) (Netflix) BEQ DD+ Atmos",
+"digest": "0c465e3aed0e0343c5d51329c6c0a34cffd01841e1bf3244d94bfb0250de353c",
+"created_at": 1796996900,
+"updated_at": 1796996900,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Bad Santa",
 "year": "2003",
 "audioTypes": [
