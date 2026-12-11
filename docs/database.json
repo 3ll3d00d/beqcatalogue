@@ -1916804,6 +1916804,213 @@
 "filterAuthor": "human"
 },
 {
+"title": "PAW Patrol: The Mighty Movie",
+"year": "2023",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/paw-patrol-the-mighty-movie/#dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 17.35,
+"gain": 5.64,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001852714085662",
+"-1.9990337066848687",
+"0.9988502185033277"
+],
+"a": [
+"1.99903413252288",
+"-0.9990350640738821"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 17.35,
+"gain": 5.64,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001852714085662",
+"-1.9990337066848687",
+"0.9988502185033277"
+],
+"a": [
+"1.99903413252288",
+"-0.9990350640738821"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 17.35,
+"gain": 5.64,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001852714085662",
+"-1.9990337066848687",
+"0.9988502185033277"
+],
+"a": [
+"1.99903413252288",
+"-0.9990350640738821"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 17.35,
+"gain": 5.64,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001852714085662",
+"-1.9990337066848687",
+"0.9988502185033277"
+],
+"a": [
+"1.99903413252288",
+"-0.9990350640738821"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 19.78,
+"gain": 8.5,
+"q": 0.7,
+"biquads": {
+"96000": {
+"b": [
+"1.0004570840545728",
+"-1.9985511074812496",
+"0.9980967552683532"
+],
+"a": [
+"1.9985519600379456",
+"-0.99855298676623"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 40.0,
+"gain": 1.2,
+"q": 0.9,
+"biquads": {
+"96000": {
+"b": [
+"1.0002008254747672",
+"-1.9972821116529997",
+"0.9970881307756679"
+],
+"a": [
+"1.9972821116529997",
+"-0.9972889562504352"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 20.51,
+"gain": -0.04,
+"q": 6.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999994849014874",
+"-1.9997739782924442",
+"0.9997762951629613"
+],
+"a": [
+"1.9997739782924442",
+"-0.9997757800644486"
+]
+}
+}
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 0.43,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000008103220783",
+"-1.999353332505161",
+"0.9993456682463561"
+],
+"a": [
+"1.9993533431061261",
+"-0.9993537608661744"
+]
+}
+},
+"count": 1
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/PAW%20Patrol%20-%20The%20Mighty%20Movie%20%282023%29%20%28%2B5.5%20gain%29%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/PAW%20Patrol%20-%20The%20Mighty%20Movie%20%282023%29%20%28%2B5.5%20gain%29%20DD%2B%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "5.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1814#post-65094125",
+"sortTitle": "paw patrol: the mighty movie",
+"edition": "",
+"note": "Dialnorm Compensation: 4dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "A magical meteor crash lands in Adventure City and gives the PAW Patrol pups superpowers, transforming them into The Mighty Pups.",
+"theMovieDB": "893723",
+"rating": "PG",
+"runtime": "88",
+"genres": [
+"Adventure",
+"Animation",
+"Comedy",
+"Science Fiction",
+"Family",
+"Action"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "PAW Patrol - The Mighty Movie (2023) (+5.5 gain) BEQ DD+ Atmos remixmark",
+"digest": "6a7ce6201f47e6d15789970b816f5e5fa655005088b409ba649a26dcc706a890",
+"created_at": 1797020203,
+"updated_at": 1797020203,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
 "title": "Paddington",
 "year": "2014",
 "audioTypes": [
