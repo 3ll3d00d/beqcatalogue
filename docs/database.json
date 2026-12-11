@@ -2100345,6 +2100345,152 @@
 "filterAuthor": "human"
 },
 {
+"title": "Batman: Knightfall Part 2: Knightquest",
+"year": "2026",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/batman-knightfall-part-2-knightquest/#dts-hd-ma-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 7.4,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000468366042065",
+"-1.9982354896493657",
+"0.9977712191796212"
+],
+"a": [
+"1.998236663891891",
+"-0.9982384109791607"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 7.4,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000468366042065",
+"-1.9982354896493657",
+"0.9977712191796212"
+],
+"a": [
+"1.998236663891891",
+"-0.9982384109791607"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 27.0,
+"gain": 2.2,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000747785230308",
+"-1.999478032286859",
+"0.9994063757574064"
+],
+"a": [
+"1.999478032286859",
+"-0.9994811542804374"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 33.0,
+"gain": -3.5,
+"q": 2.2,
+"biquads": {
+"96000": {
+"b": [
+"0.9998009799467766",
+"-1.9987951786471745",
+"0.9989988608294611"
+],
+"a": [
+"1.9987951786471745",
+"-0.9987998407762377"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.2,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000067620955594",
+"-1.9941592828797094",
+"0.9941262589221723"
+],
+"a": [
+"1.9941592828797094",
+"-0.9941938798777665"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/B/Batman%20-%20Knightfall/Batman%20-%20Knightfall%20-%20Part%201%20-%20Knightfall%20(2026)%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/B/Batman%20-%20Knightfall/Batman%20-%20Knightfall%20-%20Part%201%20-%20Knightfall%20(2026)%20DTS-HD%20MA%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "batman: knightfall part 2: knightquest",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
+"theMovieDB": "1389765",
+"rating": "R",
+"runtime": "76",
+"genres": [
+"Animation",
+"Action",
+"Adventure"
+],
+"altTitle": "",
+"collection": {
+"id": "1560779",
+"name": "Batman: Knightfall Collection"
+},
+"underlying": "Batman- Knightfall Part 2- Knightquest (2026) BEQ DTS-HD MA 5.1",
+"digest": "192410d852b1108d6edc89215c48ff16d73b2da33f221c222dfbf7ee8b33dbf5",
+"created_at": 1797030162,
+"updated_at": 1797030162,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "human"
+},
+{
 "title": "Batman: Soul of the Dragon",
 "year": "2021",
 "audioTypes": [
