@@ -24,7 +24,7 @@ Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wa
 [TMDB](https://www.themoviedb.org/movie/1389765)  [Compare across authors](../compare/index.md?t=film-batman-knightfall-part-2-knightquest_1389765)
 { data-search-exclude }
 
-![img 2](https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/B/Batman%20-%20Knightfall/Batman%20-%20Knightfall%20-%20Part%201%20-%20Knightfall%20(2026)%20DTS-HD%20MA%205.1.jpg)
+![img 2](https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/B/Batman%20-%20Knightfall/Batman%20-%20Knightfall%2C%20Part%202%20-%20Knightquest%20(2026)%202K%20DTS-HD%20MA%205.1.jpg)
 
-![img 3](https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/B/Batman%20-%20Knightfall/Batman%20-%20Knightfall%20-%20Part%201%20-%20Knightfall%20(2026)%20DTS-HD%20MA%205.1hm.jpg)
+![img 3](https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/B/Batman%20-%20Knightfall/Batman%20-%20Knightfall%2C%20Part%202%20-%20Knightquest%20(2026)%202K%20DTS-HD%20MA%205.1hm.jpg)
 
