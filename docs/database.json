@@ -1842863,6 +1842863,250 @@
 "filterAuthor": "model"
 },
 {
+"title": "Batman: Knightfall Part 2: Knightquest",
+"year": "2026",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/batman-knightfall-part-2-knightquest/#dts-hd-ma-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 17.38,
+"gain": 2.71,
+"q": 0.76,
+"biquads": {
+"96000": {
+"b": [
+"1.0001168842335586",
+"-1.9986152228524028",
+"0.9984998499730818"
+],
+"a": [
+"1.9986154253879844",
+"-0.9986165316710593"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 17.38,
+"gain": 2.71,
+"q": 0.76,
+"biquads": {
+"96000": {
+"b": [
+"1.0001168842335586",
+"-1.9986152228524028",
+"0.9984998499730818"
+],
+"a": [
+"1.9986154253879844",
+"-0.9986165316710593"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 17.38,
+"gain": 2.71,
+"q": 0.76,
+"biquads": {
+"96000": {
+"b": [
+"1.0001168842335586",
+"-1.9986152228524028",
+"0.9984998499730818"
+],
+"a": [
+"1.9986154253879844",
+"-0.9986165316710593"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 17.38,
+"gain": 2.71,
+"q": 0.76,
+"biquads": {
+"96000": {
+"b": [
+"1.0001168842335586",
+"-1.9986152228524028",
+"0.9984998499730818"
+],
+"a": [
+"1.9986154253879844",
+"-0.9986165316710593"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 27.93,
+"gain": 2.16,
+"q": 1.02,
+"biquads": {
+"96000": {
+"b": [
+"1.0001116049380032",
+"-1.9983139083979689",
+"0.9982060843453332"
+],
+"a": [
+"1.9983143246165256",
+"-0.9983172730647797"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 27.93,
+"gain": 2.16,
+"q": 1.02,
+"biquads": {
+"96000": {
+"b": [
+"1.0001116049380032",
+"-1.9983139083979689",
+"0.9982060843453332"
+],
+"a": [
+"1.9983143246165256",
+"-0.9983172730647797"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 27.93,
+"gain": 2.16,
+"q": 1.02,
+"biquads": {
+"96000": {
+"b": [
+"1.0001116049380032",
+"-1.9983139083979689",
+"0.9982060843453332"
+],
+"a": [
+"1.9983143246165256",
+"-0.9983172730647797"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 23.81,
+"gain": -4.3,
+"q": 0.98,
+"biquads": {
+"96000": {
+"b": [
+"0.9998025663277682",
+"-1.9981994517832864",
+"0.9983987797403552"
+],
+"a": [
+"1.9981988450535393",
+"-0.9982019527978704"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 29.99,
+"gain": 8.0,
+"q": 8.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000117017386458",
+"-1.9998413510252828",
+"0.9997281860838303"
+],
+"a": [
+"1.9998413510252828",
+"-0.9998452034702883"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 49.57,
+"gain": 0.05,
+"q": 1.55,
+"biquads": {
+"96000": {
+"b": [
+"1.00000601822502",
+"-1.9979045520994856",
+"0.9979090486923191"
+],
+"a": [
+"1.9979045520994856",
+"-0.9979150669173394"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Batman%20-%20Knightfall%20Part%202%20-%20Knightquest%20%282026%29%20%28%2B3.0%20gain%29%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Batman%20-%20Knightfall%20Part%202%20-%20Knightquest%20%282026%29%20%28%2B3.0%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "3.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1815#post-65094623",
+"sortTitle": "batman: knightfall part 2: knightquest",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
+"theMovieDB": "1389765",
+"rating": "R",
+"runtime": "76",
+"genres": [
+"Animation",
+"Action",
+"Adventure"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Batman - Knightfall Part 2 - Knightquest (2026) (+3.0 gain) BEQ DTS-HD MA 5.1 remixmark",
+"digest": "35b2f6a06db1b709185c8415d459e1aaf50d54d5cc29a5a5d068e6efc4a4967d",
+"created_at": 1797029233,
+"updated_at": 1797029233,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
 "title": "Beastly",
 "year": "2011",
 "audioTypes": [
