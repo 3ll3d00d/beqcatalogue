@@ -2099974,6 +2099974,133 @@
 "filterAuthor": "human"
 },
 {
+"title": "Batman: Knightfall Part 2: Knightquest",
+"year": "2026",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/batman-knightfall-part-2-knightquest/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 27.0,
+"gain": 4.2,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001437733079466",
+"-1.9995344431378281",
+"0.99939379191154"
+],
+"a": [
+"1.9995344431378281",
+"-0.9995375652194866"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 38.0,
+"gain": -1.3,
+"q": 2.6,
+"biquads": {
+"96000": {
+"b": [
+"0.9999283858303416",
+"-1.9989634441586936",
+"0.9990412407758876"
+],
+"a": [
+"1.9989634441586936",
+"-0.9989696266062292"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/B/Batman%20-%20Knightfall/Batman%20-%20Knightfall%2C%20Part%202%20-%20Knightquest%20(2026)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/B/Batman%20-%20Knightfall/Batman%20-%20Knightfall%2C%20Part%202%20-%20Knightquest%20(2026)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "batman: knightfall part 2: knightquest",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
+"theMovieDB": "1389765",
+"rating": "R",
+"runtime": "76",
+"genres": [
+"Animation",
+"Action",
+"Adventure"
+],
+"altTitle": "",
+"collection": {
+"id": "1560779",
+"name": "Batman: Knightfall Collection"
+},
+"underlying": "Batman- Knightfall Part 2- Knightquest (2026) BEQ DD+",
+"digest": "b78cc57260e6ccdccc85368078c73a3a5e16cea3ea8ad600b02f26571ade15f8",
+"created_at": 1797028804,
+"updated_at": 1797028804,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Batman: Soul of the Dragon",
 "year": "2021",
 "audioTypes": [
