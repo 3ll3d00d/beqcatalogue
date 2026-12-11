@@ -2222891,6 +2222891,149 @@
 "filterAuthor": "human"
 },
 {
+"title": "Permafrost",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/permafrost/#dd-atmos",
+"filters": [
+{
+"type": "PeakingEQ",
+"freq": 19.0,
+"gain": 1.0,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000023869945402",
+"-1.999607202495536",
+"0.9995848786567875"
+],
+"a": [
+"1.999607202495536",
+"-0.9996087486021897"
+]
+}
+}
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0004747942464156",
+"-1.9982405413540658",
+"0.9977698663344062"
+],
+"a": [
+"1.9982417324356838",
+"-0.9982434694992033"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0004747942464156",
+"-1.9982405413540658",
+"0.9977698663344062"
+],
+"a": [
+"1.9982417324356838",
+"-0.9982434694992033"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 32.0,
+"gain": -3.4,
+"q": 2.2,
+"biquads": {
+"96000": {
+"b": [
+"0.9998125920316423",
+"-1.9988384803989512",
+"0.9990302723186686"
+],
+"a": [
+"1.9988384803989512",
+"-0.9988428643503111"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/P/Permafrost/Permafrost%20(2026)%20(swe)%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/P/Permafrost/Permafrost%20(2026)%20(swe)%20DD%2B%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "permafrost",
+"edition": "",
+"note": "Language = Swedish",
+"language": "Norwegian",
+"source": "Netflix",
+"overview": "Follows Marcus Tell and Ann Wilding, the Swedish police's most unlikely duo, forced to unite when their seemingly vastly different investigations lead to the same dramatic conclusion: an attack during Stockholm's Nobel Week.",
+"theMovieDB": "1625106",
+"rating": "",
+"runtime": "105",
+"genres": [
+"Drama",
+"Comedy",
+"Action"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Permafrost (2026) (Netflix) BEQ DD+ Atmos",
+"digest": "ae22e308c94b20d76715ff5a3d267181b183c4a9ac84b21b61b4de89e70881f2",
+"created_at": 1796992778,
+"updated_at": 1796992778,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Perpetrator",
 "year": "2023",
 "audioTypes": [
@@ -2290903,6 +2291046,150 @@
 ],
 "audioChannelCounts": [
 ""
+],
+"filterAuthor": "human"
+},
+{
+"title": "The Plague",
+"year": "2025",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/the-plague/#dts-hd-ma-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002027506418185",
+"-1.9993065836021406",
+"0.9991045116430174"
+],
+"a": [
+"1.9993067878492643",
+"-0.9993070580377119"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005069959941155",
+"-1.9982655815500239",
+"0.9977628251195103"
+],
+"a": [
+"1.9982668574314897",
+"-0.9982685452321594"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005069959941155",
+"-1.9982655815500239",
+"0.9977628251195103"
+],
+"a": [
+"1.9982668574314897",
+"-0.9982685452321594"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 33.0,
+"gain": -3.1,
+"q": 2.2,
+"biquads": {
+"96000": {
+"b": [
+"0.999823978899238",
+"-1.998822481522113",
+"0.9990031648156215"
+],
+"a": [
+"1.998822481522113",
+"-0.9988271437148595"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 100.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000375537116137",
+"-1.9934710360146628",
+"0.9934761800497618"
+],
+"a": [
+"1.9934710360146628",
+"-0.9935137337613755"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Plague/The%20Plague%20(2025)%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Plague/The%20Plague%20(2025)%20DTS-HD%20MA%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "plague",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "A socially awkward tween endures the ruthless hierarchy at a water polo camp, his anxiety spiraling into psychological turmoil over the summer.",
+"theMovieDB": "1370814",
+"rating": "R",
+"runtime": "98",
+"genres": [
+"Drama",
+"Thriller",
+"Horror"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "The Plague (2025) BEQ DTS-HD MA 5.1",
+"digest": "79aab396a8e348a4b6718a48f9f5217b222a4ab3328af66ee36128232d26d5a0",
+"created_at": 1796992778,
+"updated_at": 1796992778,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
 ],
 "filterAuthor": "human"
 },
