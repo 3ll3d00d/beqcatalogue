@@ -1863808,6 +1863808,208 @@
 "filterAuthor": "human"
 },
 {
+"title": "Donnie Brasco",
+"year": "1997",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/donnie-brasco/#dts-hd-ma-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 2.62,
+"q": 1.1,
+"biquads": {
+"96000": {
+"b": [
+"1.0001349136422186",
+"-1.9983421337795089",
+"0.9982116993366819"
+],
+"a": [
+"1.9983427169594556",
+"-0.998346029798954"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 2.62,
+"q": 1.1,
+"biquads": {
+"96000": {
+"b": [
+"1.0001349136422186",
+"-1.9983421337795089",
+"0.9982116993366819"
+],
+"a": [
+"1.9983427169594556",
+"-0.998346029798954"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 2.62,
+"q": 1.1,
+"biquads": {
+"96000": {
+"b": [
+"1.0001349136422186",
+"-1.9983421337795089",
+"0.9982116993366819"
+],
+"a": [
+"1.9983427169594556",
+"-0.998346029798954"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 2.62,
+"q": 1.1,
+"biquads": {
+"96000": {
+"b": [
+"1.0001349136422186",
+"-1.9983421337795089",
+"0.9982116993366819"
+],
+"a": [
+"1.9983427169594556",
+"-0.998346029798954"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 39.0,
+"gain": -1.25,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999387517854265",
+"-1.9990795783659048",
+"0.9991473390806941"
+],
+"a": [
+"1.9990795783659048",
+"-0.9990860908661207"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 43.0,
+"gain": 0.86,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000464400806957",
+"-1.999099679157736",
+"0.9990611560665388"
+],
+"a": [
+"1.999099679157736",
+"-0.9991075961472343"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 47.0,
+"gain": 0.25,
+"q": 2.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000221185889964",
+"-1.9984756000232413",
+"0.9984629369136575"
+],
+"a": [
+"1.9984756000232413",
+"-0.998485055502654"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 61.0,
+"gain": 0.98,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000224921411277",
+"-1.9962177576179816",
+"0.9960087457511408"
+],
+"a": [
+"1.9962177576179816",
+"-0.9962336671624177"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Donnie%20Brasco%20%281997%29%20%28%2B8.5%20gain%29%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Donnie%20Brasco%20%281997%29%20%28%2B8.5%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "8.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1815#post-65095629",
+"sortTitle": "donnie brasco",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "An FBI undercover agent infiltrates the mob and identifies more with the mafia life at the expense of his regular one.",
+"theMovieDB": "9366",
+"rating": "R",
+"runtime": "127",
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Donnie Brasco (1997) (+8.5 gain) BEQ DTS-HD MA 5.1 remixmark",
+"digest": "78ae34b09c13485b1b981be9df972fe319d6e830ddddcda45a7bedba238b1ee1",
+"created_at": 1797058696,
+"updated_at": 1797058696,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
 "title": "Downfall",
 "year": "2004",
 "audioTypes": [
