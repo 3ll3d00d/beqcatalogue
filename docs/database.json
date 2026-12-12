@@ -1886425,6 +1886425,190 @@
 "filterAuthor": "human"
 },
 {
+"title": "Ice Cream Man",
+"year": "2026",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/ice-cream-man/#dts-hd-ma-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 13.62,
+"gain": 7.18,
+"q": 0.8,
+"biquads": {
+"96000": {
+"b": [
+"1.0002319808954976",
+"-1.9990933021405777",
+"0.9988625220563137"
+],
+"a": [
+"1.9990936398554653",
+"-0.9990941652369241"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 13.62,
+"gain": 7.18,
+"q": 0.8,
+"biquads": {
+"96000": {
+"b": [
+"1.0002319808954976",
+"-1.9990933021405777",
+"0.9988625220563137"
+],
+"a": [
+"1.9990936398554653",
+"-0.9990941652369241"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 13.62,
+"gain": 7.18,
+"q": 0.8,
+"biquads": {
+"96000": {
+"b": [
+"1.0002319808954976",
+"-1.9990933021405777",
+"0.9988625220563137"
+],
+"a": [
+"1.9990936398554653",
+"-0.9990941652369241"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 13.62,
+"gain": 7.18,
+"q": 0.8,
+"biquads": {
+"96000": {
+"b": [
+"1.0002319808954976",
+"-1.9990933021405777",
+"0.9988625220563137"
+],
+"a": [
+"1.9990936398554653",
+"-0.9990941652369241"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 8.39,
+"q": 0.7,
+"biquads": {
+"96000": {
+"b": [
+"1.0006841762004222",
+"-1.997794901142439",
+"0.9971169670552464"
+],
+"a": [
+"1.9977968342395216",
+"-0.9977992101585862"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 60.0,
+"gain": -0.1,
+"q": 0.9,
+"biquads": {
+"96000": {
+"b": [
+"0.9999749376120161",
+"-1.995605719326878",
+"0.9956461691879459"
+],
+"a": [
+"1.995605719326878",
+"-0.9956211067999619"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 10.74,
+"gain": -0.31,
+"q": 6.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999979093748331",
+"-1.9998802484081086",
+"0.9998828331162833"
+],
+"a": [
+"1.9998802484081086",
+"-0.9998807424911165"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Ice%20Cream%20Man%20%282026%29%20%28%2B5.0%20gain%29%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Ice%20Cream%20Man%20%282026%29%20%28%2B5.0%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "5.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1815#post-65096273",
+"sortTitle": "ice cream man",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "An idyllic summer town descends into madness when an ice cream man serves kids sweet delights with horrifying results.",
+"theMovieDB": "1477712",
+"rating": "NR",
+"runtime": "86",
+"genres": [
+"Horror",
+"Comedy",
+"Thriller"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Ice Cream Man (2026) (+5.0 gain) BEQ DTS-HD MA 5.1 remixmark",
+"digest": "f40adde1bf4d628b2a47390f7229876212067808e75acb7892dabc01bbb559e0",
+"created_at": 1797088757,
+"updated_at": 1797088757,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
 "title": "Idiots",
 "year": "2026",
 "audioTypes": [
