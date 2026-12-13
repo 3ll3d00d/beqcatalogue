@@ -2,7 +2,7 @@
 
 ## DD+ Atmos
 
-**20254 • R • 1h 32m • Mystery, Drama, Thriller • remixmark**
+**2025 • R • 1h 32m • Mystery, Drama, Thriller • remixmark**
 
 On a lavish yacht for an assignment, a journalist sees a passenger go overboard. But when no one believes her, she risks her life to uncover the truth.
 { data-search-exclude }
