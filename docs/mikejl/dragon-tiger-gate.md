@@ -2,7 +2,7 @@
 
 ## DD+
 
-**2006 • 1h 34m • Action, Thriller • mikejl**
+**2006 • 1h 34m • Mandarin • Action, Thriller • mikejl**
 
 Three young martial arts masters emerge from the back streets of Hong Kong to help the powerless fight injustice.
 { data-search-exclude }
