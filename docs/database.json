@@ -2138915,6 +2138915,168 @@
 "filterAuthor": "human"
 },
 {
+"title": "Dragon Tiger Gate",
+"year": "2006",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/dragon-tiger-gate/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 7.1,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003592577538543",
+"-1.998576408336949",
+"0.9982197273102059"
+],
+"a": [
+"1.998577127797233",
+"-0.9985782656037759"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 7.1,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003592577538543",
+"-1.998576408336949",
+"0.9982197273102059"
+],
+"a": [
+"1.998577127797233",
+"-0.9985782656037759"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 7.1,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003592577538543",
+"-1.998576408336949",
+"0.9982197273102059"
+],
+"a": [
+"1.998577127797233",
+"-0.9985782656037759"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 27.0,
+"gain": 2.4,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000816182239491",
+"-1.9994839699323015",
+"0.9994054737112018"
+],
+"a": [
+"1.9994839699323015",
+"-0.9994870919351508"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 37.0,
+"gain": -1.5,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999302435901393",
+"-1.9991145130871792",
+"0.9991901312762511"
+],
+"a": [
+"1.9991145130871792",
+"-0.9991203748663904"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/D/Dragon%20Tiger%20Gate/Dragon%20Tiger%20Gate%20(2006)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/D/Dragon%20Tiger%20Gate/Dragon%20Tiger%20Gate%20(2006)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "dragon tiger gate",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Three young martial arts masters emerge from the back streets of Hong Kong to help the powerless fight injustice.",
+"theMovieDB": "15860",
+"rating": "",
+"runtime": "94",
+"genres": [
+"Action",
+"Thriller"
+],
+"altTitle": "\u9f8d\u864e\u9580",
+"collection": {},
+"underlying": "Dragon Tiger Gate (2006) BEQ DD+",
+"digest": "31ea241955cbf0bb97857f99c34d680ae379e6ce4c57d47f2d9a948975e7f9e1",
+"created_at": 1797199888,
+"updated_at": 1797199888,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Dragonheart: Battle for the Heartfire",
 "year": "2017",
 "audioTypes": [
