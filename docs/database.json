@@ -1850718,6 +1850718,229 @@
 "filterAuthor": "model"
 },
 {
+"title": "By Any Means",
+"year": "2026",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/by-any-means/#dts-hd-ma-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 12.1,
+"gain": 6.5,
+"q": 0.77,
+"biquads": {
+"96000": {
+"b": [
+"1.0001935784533238",
+"-1.999146684052352",
+"0.9989540169860094"
+],
+"a": [
+"1.9991469241338935",
+"-0.9991473553577916"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 12.1,
+"gain": 6.5,
+"q": 0.77,
+"biquads": {
+"96000": {
+"b": [
+"1.0001935784533238",
+"-1.999146684052352",
+"0.9989540169860094"
+],
+"a": [
+"1.9991469241338935",
+"-0.9991473553577916"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 12.1,
+"gain": 6.5,
+"q": 0.77,
+"biquads": {
+"96000": {
+"b": [
+"1.0001935784533238",
+"-1.999146684052352",
+"0.9989540169860094"
+],
+"a": [
+"1.9991469241338935",
+"-0.9991473553577916"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 28.62,
+"gain": 6.5,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.000271656248885",
+"-1.9988019121766731",
+"0.9985353538957041"
+],
+"a": [
+"1.9988032551056618",
+"-0.9988056672155994"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 28.62,
+"gain": 6.5,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.000271656248885",
+"-1.9988019121766731",
+"0.9985353538957041"
+],
+"a": [
+"1.9988032551056618",
+"-0.9988056672155994"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 17.03,
+"gain": -1.07,
+"q": 0.5,
+"biquads": {
+"96000": {
+"b": [
+"0.9999313762464683",
+"-1.9977024533715733",
+"0.9977722439282488"
+],
+"a": [
+"1.9977023768891502",
+"-0.9977036966571401"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 25.85,
+"gain": -6.53,
+"q": 8.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999186306621078",
+"-1.99968920081734",
+"0.9997734321668278"
+],
+"a": [
+"1.99968920081734",
+"-0.9996920628289356"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 51.15,
+"gain": 2.74,
+"q": 1.29,
+"biquads": {
+"96000": {
+"b": [
+"1.0004105709359181",
+"-1.9977747789261975",
+"0.997375403067799"
+],
+"a": [
+"1.9977747789261975",
+"-0.9977859740037173"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 15.62,
+"gain": -0.38,
+"q": 5.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999955275228091",
+"-1.9997899896424443",
+"0.9997955071620404"
+],
+"a": [
+"1.9997899896424443",
+"-0.9997910346848493"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/By%20Any%20Means%20%282026%29%20%28%2B7.0%20gain%29%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/By%20Any%20Means%20%282026%29%20%28%2B7.0%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "7.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1815#post-65098381",
+"sortTitle": "by any means",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "In 1960s Mississippi, a young Black FBI agent is forced to partner with a notorious mafia hitman to investigate a wave of brutal civil rights murders.",
+"theMovieDB": "1380417",
+"rating": "R",
+"runtime": "107",
+"genres": [
+"Crime",
+"History",
+"Thriller"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "By Any Means (2026) (+7.0 gain) BEQ DTS-HD MA 5.1 remixmark",
+"digest": "e7455869eb647727e32f60813c9357d02a7b8dfb77fb48d30336f42d898af252",
+"created_at": 1797134650,
+"updated_at": 1797134650,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
 "title": "Caddo Lake",
 "year": "2024",
 "audioTypes": [
