@@ -1852388,6 +1852388,149 @@
 "filterAuthor": "human"
 },
 {
+"title": "Casino",
+"year": "1995",
+"audioTypes": [
+"DTS-HD MA 7.1"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/casino/#dts-hd-ma-71",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 14.56,
+"gain": 7.39,
+"q": 0.8,
+"biquads": {
+"96000": {
+"b": [
+"1.0002553579267137",
+"-1.999036519582718",
+"0.9987825505879591"
+],
+"a": [
+"1.9990369174624718",
+"-0.9990375106349186"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 14.56,
+"gain": 7.39,
+"q": 0.8,
+"biquads": {
+"96000": {
+"b": [
+"1.0002553579267137",
+"-1.999036519582718",
+"0.9987825505879591"
+],
+"a": [
+"1.9990369174624718",
+"-0.9990375106349186"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 14.56,
+"gain": 7.39,
+"q": 0.8,
+"biquads": {
+"96000": {
+"b": [
+"1.0002553579267137",
+"-1.999036519582718",
+"0.9987825505879591"
+],
+"a": [
+"1.9990369174624718",
+"-0.9990375106349186"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 40.0,
+"gain": 0.49,
+"q": 0.9,
+"biquads": {
+"96000": {
+"b": [
+"1.0000819447872995",
+"-1.9971691735060855",
+"0.9970940729291874"
+],
+"a": [
+"1.9971691735060855",
+"-0.9971760177164867"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 36.0,
+"gain": -0.52,
+"q": 2.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999647514610643",
+"-1.9987812941132392",
+"0.9988220909345689"
+],
+"a": [
+"1.9987812941132392",
+"-0.9987868423956333"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Casino%20%281995%29%20%28%2B7.0%20gain%29%20DTS-HD%20MA%207.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Casino%20%281995%29%20%28%2B7.0%20gain%29%20DTS-HD%20MA%207.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "7.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1815#post-65101837",
+"sortTitle": "casino",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "In Las Vegas, two best friends\u2014a casino executive and a Mafia enforcer\u2014compete for a gambling empire and a fast-living, fast-loving socialite.",
+"theMovieDB": "524",
+"rating": "R",
+"runtime": "179",
+"genres": [
+"Crime",
+"Drama"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Casino (1995) (+7.0 gain) BEQ DTS-HD MA 7.1 remixmark",
+"digest": "3c2e99b2889793cf214510126a96f1ed08b8af7f3ce88bbe13defa2011feadfe",
+"created_at": 1797221633,
+"updated_at": 1797221633,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"7.1"
+],
+"filterAuthor": "model"
+},
+{
 "title": "Casper",
 "year": "1995",
 "audioTypes": [
