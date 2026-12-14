@@ -2361243,6 +2361243,189 @@
 "filterAuthor": "human"
 },
 {
+"title": "Percy Jackson and the Olympians",
+"year": "2023",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "TV",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/percy-jackson-and-the-olympians/#season-03",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002027506418185",
+"-1.9993065836021406",
+"0.9991045116430174"
+],
+"a": [
+"1.9993067878492643",
+"-0.9993070580377119"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 21.0,
+"gain": -3.6,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999044025271089",
+"-1.9994346240904721",
+"0.9995321101347903"
+],
+"a": [
+"1.9994346240904721",
+"-0.999436512661899"
+]
+}
+}
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005069959941155",
+"-1.9982655815500239",
+"0.9977628251195103"
+],
+"a": [
+"1.9982668574314897",
+"-0.9982685452321594"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005069959941155",
+"-1.9982655815500239",
+"0.9977628251195103"
+],
+"a": [
+"1.9982668574314897",
+"-0.9982685452321594"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005069959941155",
+"-1.9982655815500239",
+"0.9977628251195103"
+],
+"a": [
+"1.9982668574314897",
+"-0.9982685452321594"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 38.0,
+"gain": -2.7,
+"q": 2.6,
+"biquads": {
+"96000": {
+"b": [
+"0.9998508090637127",
+"-1.9988770166550518",
+"0.9990323897715694"
+],
+"a": [
+"1.9988770166550518",
+"-0.9988831988352822"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.2,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000067620955594",
+"-1.9941592828797094",
+"0.9941262589221723"
+],
+"a": [
+"1.9941592828797094",
+"-0.9941938798777665"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/P/Percy%20Jackson%20and%20the%20Olympians/Percy%20Jackson%20and%20the%20Olympians%20S03E0-08%20(2023)%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/P/Percy%20Jackson%20and%20the%20Olympians/Percy%20Jackson%20and%20the%20Olympians%20S03E0-08%20(2023)%20DD%2B%20Atmoshm.jpg"
+],
+"warning": "",
+"season": "03",
+"episode": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "percy jackson and the olympians",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disney+",
+"overview": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be.",
+"theMovieDB": "103540",
+"rating": "TV-PG",
+"genres": [
+"Action & Adventure",
+"Sci-Fi & Fantasy",
+"Drama",
+"Family"
+],
+"underlying": "Percy Jackson and the Olympians (2023) (Season 03) (Disney+) BEQ DD+ Atmos",
+"digest": "51d5e420613f647e0ac2e8245da2d943078abbc8fbd0f73f8723fa0017950042",
+"created_at": 1797208261,
+"updated_at": 1797208261,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Pluribus",
 "year": "2025",
 "audioTypes": [
