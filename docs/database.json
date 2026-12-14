@@ -1941679,6 +1941679,190 @@
 "filterAuthor": "human"
 },
 {
+"title": "Teenage Sex and Death at Camp Miasma",
+"year": "2026",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/teenage-sex-and-death-at-camp-miasma/#dts-hd-ma-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 4.44,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000083899650824",
+"-1.9994237419144514",
+"0.9993403952217103"
+],
+"a": [
+"1.9994238525638306",
+"-0.9994241842231545"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 4.44,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000083899650824",
+"-1.9994237419144514",
+"0.9993403952217103"
+],
+"a": [
+"1.9994238525638306",
+"-0.9994241842231545"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 4.44,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000083899650824",
+"-1.9994237419144514",
+"0.9993403952217103"
+],
+"a": [
+"1.9994238525638306",
+"-0.9994241842231545"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 4.44,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000083899650824",
+"-1.9994237419144514",
+"0.9993403952217103"
+],
+"a": [
+"1.9994238525638306",
+"-0.9994241842231545"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 27.5,
+"gain": 5.28,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.000211590609223",
+"-1.9988080009388078",
+"0.998600797903572"
+],
+"a": [
+"1.9988090002029637",
+"-0.998811389248639"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 30.0,
+"gain": 3.56,
+"q": 0.95,
+"biquads": {
+"96000": {
+"b": [
+"1.000426168907645",
+"-1.9983137043320298",
+"0.9978913874941922"
+],
+"a": [
+"1.9983137043320298",
+"-0.9983175564018372"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 10.74,
+"gain": -2.18,
+"q": 6.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999852604488384",
+"-1.9998666953046231",
+"0.9998819289354441"
+],
+"a": [
+"1.9998666953046231",
+"-0.9998671893842824"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Teenage%20Sex%20and%20Death%20at%20Camp%20Miasma%20%282026%29%20%28%2B9.0%20gain%29%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Teenage%20Sex%20and%20Death%20at%20Camp%20Miasma%20%282026%29%20%28%2B9.0%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "9.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1815#post-65103177",
+"sortTitle": "teenage sex and death at camp miasma",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "An ambitious director sets out to revive a faded slasher franchise, but her meeting with the film\u2019s reclusive original star spirals into a terrifying maze of obsession, fear, and blood-soaked delusion.",
+"theMovieDB": "1240889",
+"rating": "R",
+"runtime": "112",
+"genres": [
+"Comedy",
+"Horror",
+"Romance"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Teenage Sex and Death at Camp Miasma (2026) (+9.0 gain) BEQ DTS-HD MA 5.1 remixmark",
+"digest": "f8b506eab254ac658d4950c5d6440329583385ba471d3e11dfad5aa70805a91b",
+"created_at": 1797266923,
+"updated_at": 1797266923,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
 "title": "Tenet",
 "year": "2020",
 "audioTypes": [
