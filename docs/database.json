@@ -1860811,6 +1860811,230 @@
 "filterAuthor": "human"
 },
 {
+"title": "Detroit Rock City",
+"year": "1999",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/detroit-rock-city/#dts-hd-ma-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 32.59,
+"gain": 4.08,
+"q": 0.73,
+"biquads": {
+"96000": {
+"b": [
+"1.0003440091851117",
+"-1.9974005171381628",
+"0.9970622547004505"
+],
+"a": [
+"1.997401594157089",
+"-0.9974051868666357"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 32.59,
+"gain": 4.08,
+"q": 0.73,
+"biquads": {
+"96000": {
+"b": [
+"1.0003440091851117",
+"-1.9974005171381628",
+"0.9970622547004505"
+],
+"a": [
+"1.997401594157089",
+"-0.9974051868666357"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 32.59,
+"gain": 4.08,
+"q": 0.73,
+"biquads": {
+"96000": {
+"b": [
+"1.0003440091851117",
+"-1.9974005171381628",
+"0.9970622547004505"
+],
+"a": [
+"1.997401594157089",
+"-0.9974051868666357"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 32.59,
+"gain": 4.08,
+"q": 0.73,
+"biquads": {
+"96000": {
+"b": [
+"1.0003440091851117",
+"-1.9974005171381628",
+"0.9970622547004505"
+],
+"a": [
+"1.997401594157089",
+"-0.9974051868666357"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": -0.33,
+"q": 0.56,
+"biquads": {
+"96000": {
+"b": [
+"0.9999889013599526",
+"-1.9988203664603035",
+"0.9988318851601471"
+],
+"a": [
+"1.998820358327189",
+"-0.998820794653214"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": -0.33,
+"q": 0.56,
+"biquads": {
+"96000": {
+"b": [
+"0.9999889013599526",
+"-1.9988203664603035",
+"0.9988318851601471"
+],
+"a": [
+"1.998820358327189",
+"-0.998820794653214"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": -0.33,
+"q": 0.56,
+"biquads": {
+"96000": {
+"b": [
+"0.9999889013599526",
+"-1.9988203664603035",
+"0.9988318851601471"
+],
+"a": [
+"1.998820358327189",
+"-0.998820794653214"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 45.01,
+"gain": -3.1,
+"q": 2.61,
+"biquads": {
+"96000": {
+"b": [
+"0.9997976498319456",
+"-1.9986430365415142",
+"0.9988540591655869"
+],
+"a": [
+"1.9986430365415142",
+"-0.9986517089975325"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 60.93,
+"gain": -0.17,
+"q": 5.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999921980106984",
+"-1.999179014574135",
+"0.9992027131614941"
+],
+"a": [
+"1.999179014574135",
+"-0.9991949111721925"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Detroit%20Rock%20City%20%281999%29%20%28%2B1.5%20gain%29%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Detroit%20Rock%20City%20%281999%29%20%28%2B1.5%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "1.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1816#post-65103981",
+"sortTitle": "detroit rock city",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "In 1978, a Kiss concert was an epoch-making event. For the four teen fans in Detroit Rock City getting tickets to the sold-out show becomes the focal point of their existence. They'll do anything for tickets -- compete in a strip club's amateur-night contest, take on religious protesters, even rob a convenience store!",
+"theMovieDB": "9781",
+"rating": "R",
+"runtime": "95",
+"genres": [
+"Comedy",
+"Music",
+"Adventure"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Detroit Rock City (1999) (+1.5 gain) BEQ DTS-HD MA 5.1 remixmark",
+"digest": "9aec2bdfd18b8e3056fd43e085f6c45c693b90efd95c09a1eff09a135e5eead7",
+"created_at": 1797277874,
+"updated_at": 1797277874,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
 "title": "Devil",
 "year": "2010",
 "audioTypes": [
