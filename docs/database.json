@@ -1918704,6 +1918704,132 @@
 "filterAuthor": "model"
 },
 {
+"title": "Paper Tiger",
+"year": "2026",
+"audioTypes": [
+"DD+ 5.1"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/paper-tiger/#dd-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 17.5,
+"gain": 1.01,
+"q": 1.03,
+"biquads": {
+"96000": {
+"b": [
+"1.0000323515722838",
+"-1.9989191189095976",
+"0.99888815699822"
+],
+"a": [
+"1.9989191951843062",
+"-0.9989204322957952"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 21.39,
+"gain": 0.29,
+"q": 2.99,
+"biquads": {
+"96000": {
+"b": [
+"1.0000039236495468",
+"-1.9995338219375332",
+"0.9995318907403958"
+],
+"a": [
+"1.9995338546498889",
+"-0.9995357816775862"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 27.19,
+"gain": 2.62,
+"q": 0.76,
+"biquads": {
+"96000": {
+"b": [
+"1.0001767909256711",
+"-1.9978276843857905",
+"0.9976545719057907"
+],
+"a": [
+"1.9978281633097148",
+"-0.9978308839075375"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 69.22,
+"gain": -0.14,
+"q": 1.12,
+"biquads": {
+"96000": {
+"b": [
+"0.999983650943351",
+"-1.995926393997137",
+"0.9959630618831142"
+],
+"a": [
+"1.9959262289199282",
+"-0.9959468779036735"
+]
+}
+},
+"count": 1
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Paper%20Tiger%20%282026%29%20%28%2B8.0%20gain%29%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Paper%20Tiger%20%282026%29%20%28%2B8.0%20gain%29%20DD%2B%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "8.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1816#post-65105913",
+"sortTitle": "paper tiger",
+"edition": "",
+"note": "Dialnorm Compensation: 4dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
+"theMovieDB": "1381273",
+"rating": "R",
+"runtime": "115",
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Paper Tiger (2026) (+8.0 gain) BEQ DD+ 5.1 remixmark",
+"digest": "1b580c7af836a90c6626df23ebb1f7fbc109ec1be6be609578ae7dde4a6448b1",
+"created_at": 1797334513,
+"updated_at": 1797334513,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
 "title": "ParaNorman",
 "year": "2012",
 "audioTypes": [
