@@ -2224557,6 +2224557,130 @@
 "filterAuthor": "human"
 },
 {
+"title": "Paper Tiger",
+"year": "2026",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/paper-tiger/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 6.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002272256809936",
+"-1.9988982012948295",
+"0.9986723363085198"
+],
+"a": [
+"1.9988985406607693",
+"-0.9988992226235734"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 6.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002272256809936",
+"-1.9988982012948295",
+"0.9986723363085198"
+],
+"a": [
+"1.9988985406607693",
+"-0.9988992226235734"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 23.0,
+"gain": -1.3,
+"q": 2.6,
+"biquads": {
+"96000": {
+"b": [
+"0.9999566457365551",
+"-1.9993739603250367",
+"0.999419579949321"
+],
+"a": [
+"1.9993739603250367",
+"-0.9993762256858758"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 45.0,
+"gain": 0.1,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000056486602533",
+"-1.999015694811084",
+"0.9990187163700046"
+],
+"a": [
+"1.999015694811084",
+"-0.9990243650302578"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/P/Paper%20Tiger/Paper%20Tiger%20(2026)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/P/Paper%20Tiger/Paper%20Tiger%20(2026)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "paper tiger",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
+"theMovieDB": "1381273",
+"rating": "R",
+"runtime": "115",
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Paper Tiger (2026) BEQ DD+",
+"digest": "52e1af14d357265341d3b166819e58b227fbc0cabc65c947fc8e1b49c9ffe669",
+"created_at": 1797427891,
+"updated_at": 1797427891,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Paradise",
 "year": "2023",
 "audioTypes": [
