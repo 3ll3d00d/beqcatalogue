@@ -2174430,6 +2174430,169 @@
 "filterAuthor": "human"
 },
 {
+"title": "I Play Rocky",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/i-play-rocky/#dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002848337203765",
+"-1.9989446566761233",
+"0.9986613063985105"
+],
+"a": [
+"1.9989450856161919",
+"-0.998945711178818"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002848337203765",
+"-1.9989446566761233",
+"0.9986613063985105"
+],
+"a": [
+"1.9989450856161919",
+"-0.998945711178818"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002848337203765",
+"-1.9989446566761233",
+"0.9986613063985105"
+],
+"a": [
+"1.9989450856161919",
+"-0.998945711178818"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002848337203765",
+"-1.9989446566761233",
+"0.9986613063985105"
+],
+"a": [
+"1.9989450856161919",
+"-0.998945711178818"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 23.0,
+"gain": -3.2,
+"q": 2.4,
+"biquads": {
+"96000": {
+"b": [
+"0.999883849698464",
+"-1.999243925736426",
+"0.9993623412514675"
+],
+"a": [
+"1.999243925736426",
+"-0.9992461909499314"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 50.0,
+"gain": 0.2,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000037615881358",
+"-1.996759505682902",
+"0.9967325817038565"
+],
+"a": [
+"1.996759505682902",
+"-0.9967701975852145"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/I/I%20Play%20Rocky/I%20Play%20Rocky%20(2026)%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/I/I%20Play%20Rocky/I%20Play%20Rocky%20(2026)%20DD%2B%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "i play rocky",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+"theMovieDB": "1286656",
+"rating": "PG-13",
+"runtime": "129",
+"genres": [
+"Drama",
+"History"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "I Play Rocky (2026) BEQ DD+ Atmos",
+"digest": "8fcfaccf8f9b082d8972670ef5b7d9242a1d31534f4d23a895ceb40885226dab",
+"created_at": 1797429806,
+"updated_at": 1797429806,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "I Saw the TV Glow",
 "year": "2024",
 "audioTypes": [
