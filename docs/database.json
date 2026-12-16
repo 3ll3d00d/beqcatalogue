@@ -2267602,6 +2267602,129 @@
 "filterAuthor": "human"
 },
 {
+"title": "The Dead Thing",
+"year": "2025",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/the-dead-thing/#dts-hd-ma-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 7.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003541280953918",
+"-1.9985723174002294",
+"0.9982207512364719"
+],
+"a": [
+"1.9985730261796337",
+"-0.9985741705524592"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 7.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003541280953918",
+"-1.9985723174002294",
+"0.9982207512364719"
+],
+"a": [
+"1.9985730261796337",
+"-0.9985741705524592"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 32.0,
+"gain": -1.5,
+"q": 2.7,
+"biquads": {
+"96000": {
+"b": [
+"0.9999329656458725",
+"-1.999150315229229",
+"0.9992217342186479"
+],
+"a": [
+"1.999150315229229",
+"-0.9991546998645203"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Dead%20Thing/The%20Dead%20Thing%20(2024)%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Dead%20Thing/The%20Dead%20Thing%20(2024)%20DTS-HD%20MA%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "dead thing",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "A young woman lost in a series of meaningless connections falls in love with a charismatic and sensitive man, who hides a dark secret that turns her affair into a dangerous obsession.",
+"theMovieDB": "1287842",
+"rating": "R",
+"runtime": "94",
+"genres": [
+"Thriller",
+"Horror"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "The Dead Thing (2025) BEQ DTS-HD MA 5.1",
+"digest": "dfe82cca2826add78adba775f0ccb8a944a3fe2872d44a34a72a30e7a82c85f5",
+"created_at": 1797441624,
+"updated_at": 1797441624,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "human"
+},
+{
 "title": "The Death That Awaits",
 "year": "2024",
 "audioTypes": [
