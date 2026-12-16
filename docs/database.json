@@ -1828800,6 +1828800,151 @@
 "filterAuthor": "human"
 },
 {
+"title": "A Christmas Story Christmas",
+"year": "2022",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/a-christmas-story-christmas/#dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 4.42,
+"q": 0.82,
+"biquads": {
+"96000": {
+"b": [
+"1.0001018347223216",
+"-1.9992969836852685",
+"0.9991957012497639"
+],
+"a": [
+"1.9992970938185122",
+"-0.9992974258388422"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.6,
+"gain": 5.89,
+"q": 2.13,
+"biquads": {
+"96000": {
+"b": [
+"1.000081816713802",
+"-1.999594376560344",
+"0.9995140227936095"
+],
+"a": [
+"1.9995947367563898",
+"-0.9995954793113657"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 23.84,
+"gain": 15.79,
+"q": 1.08,
+"biquads": {
+"96000": {
+"b": [
+"1.000680387760353",
+"-1.9990798116724535",
+"0.9984054631305993"
+],
+"a": [
+"1.9990823409942862",
+"-0.9990833215691192"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.68,
+"gain": 10.41,
+"q": 0.53,
+"biquads": {
+"96000": {
+"b": [
+"1.0011519052805156",
+"-1.9971913853582526",
+"0.9960468111712388"
+],
+"a": [
+"1.9971939452013034",
+"-0.9971961566087035"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 14.13,
+"gain": 0.01,
+"q": 0.97,
+"biquads": {
+"96000": {
+"b": [
+"1.0000002745283516",
+"-1.9990464650705324",
+"0.9990470458937225"
+],
+"a": [
+"1.9990464655626292",
+"-0.9990473199299772"
+]
+}
+},
+"count": 1
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/A%20Christmas%20Story%20Christmas%20%282022%29%20%28%2B6.0%20gain%29%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/A%20Christmas%20Story%20Christmas%20%282022%29%20%28%2B6.0%20gain%29%20DD%2B%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "6.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1816#post-65108195",
+"sortTitle": "a christmas story christmas",
+"edition": "",
+"note": "Dialnorm Compensation: 5dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "Follows Ralphie, now adult, who returns to the house on Cleveland Street to give his kids a magical Christmas like the one he had as a child, reconnecting with childhood friends, and reconciling the passing of his Old Man.",
+"theMovieDB": "929340",
+"rating": "PG",
+"runtime": "102",
+"genres": [
+"Comedy",
+"Family"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "A Christmas Story Christmas (2022) (+6.0 gain) BEQ DD+ Atmos remixmark",
+"digest": "9c3713740fd6c020aeeeef773d173b39ad73f703fd4efb273825d1aac12c5c39",
+"created_at": 1797379954,
+"updated_at": 1797379954,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
 "title": "A Complete Unknown",
 "year": "2024",
 "audioTypes": [
