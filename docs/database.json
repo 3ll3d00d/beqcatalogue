@@ -2127095,6 +2127095,134 @@
 "title": "Coyote vs. Acme",
 "year": "2026",
 "audioTypes": [
+"Atmos",
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/coyote-vs-acme/#atmos-dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 6.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003029873811276",
+"-1.9985307507915822",
+"0.9982301819794888"
+],
+"a": [
+"1.9985313539981375",
+"-0.9985325661540613"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 6.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003029873811276",
+"-1.9985307507915822",
+"0.9982301819794888"
+],
+"a": [
+"1.9985313539981375",
+"-0.9985325661540613"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 30.0,
+"gain": -1.4,
+"q": 2.4,
+"biquads": {
+"96000": {
+"b": [
+"0.9999340249707471",
+"-1.999109754352254",
+"0.9991795829858282"
+],
+"a": [
+"1.999109754352254",
+"-0.9991136079565752"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/C/Coyote%20vs%20ACME/Coyote%20vs%20Acme%20(2026)%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/C/Coyote%20vs%20ACME/Coyote%20vs%20Acme%20(2026)%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "coyote vs. acme",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.",
+"theMovieDB": "1204680",
+"rating": "PG",
+"runtime": "103",
+"genres": [
+"Comedy",
+"Adventure",
+"Family",
+"Animation"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Coyote vs. Acme (2026) BEQ Atmos",
+"digest": "f8f3af49d327d661643f913dde948b4877657243cad36e397a862880a544362d",
+"created_at": 1797481305,
+"updated_at": 1797481305,
+"audioCodecs": [
+"Atmos",
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+"",
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "Coyote vs. Acme",
+"year": "2026",
+"audioTypes": [
 "DD+"
 ],
 "content_type": "film",
@@ -2127209,130 +2127337,6 @@
 "updated_at": 1790861324,
 "audioCodecs": [
 "DD+"
-],
-"audioChannelCounts": [
-""
-],
-"filterAuthor": "human"
-},
-{
-"title": "Coyote vs. Acme",
-"year": "2026",
-"audioTypes": [
-"DD+ Atmos"
-],
-"content_type": "film",
-"author": "mikejl",
-"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/coyote-vs-acme/#dd-atmos",
-"filters": [
-{
-"type": "LowShelf",
-"freq": 20.0,
-"gain": 6.0,
-"q": 0.75,
-"biquads": {
-"96000": {
-"b": [
-"1.0003029873811276",
-"-1.9985307507915822",
-"0.9982301819794888"
-],
-"a": [
-"1.9985313539981375",
-"-0.9985325661540613"
-]
-}
-},
-"count": 1
-},
-{
-"type": "LowShelf",
-"freq": 20.0,
-"gain": 6.0,
-"q": 0.75,
-"biquads": {
-"96000": {
-"b": [
-"1.0003029873811276",
-"-1.9985307507915822",
-"0.9982301819794888"
-],
-"a": [
-"1.9985313539981375",
-"-0.9985325661540613"
-]
-}
-},
-"count": 1
-},
-{
-"type": "PeakingEQ",
-"freq": 30.0,
-"gain": -1.4,
-"q": 2.4,
-"biquads": {
-"96000": {
-"b": [
-"0.9999340249707471",
-"-1.999109754352254",
-"0.9991795829858282"
-],
-"a": [
-"1.999109754352254",
-"-0.9991136079565752"
-]
-}
-}
-},
-{
-"type": "PeakingEQ",
-"freq": 90.0,
-"gain": 0.1,
-"q": 1.0,
-"biquads": {
-"96000": {
-"b": [
-"1.000033809350989",
-"-1.994125862230346",
-"0.9941266492975938"
-],
-"a": [
-"1.994125862230346",
-"-0.9941604586485825"
-]
-}
-}
-}
-],
-"images": [
-"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/C/Coyote%20vs%20ACME/Coyote%20vs%20Acme%20(2026)%20DD%2B%20Atmos.jpg",
-"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/C/Coyote%20vs%20ACME/Coyote%20vs%20Acme%20(2026)%20DD%2B%20Atmoshm.jpg"
-],
-"warning": "",
-"mv": "0",
-"avs": "",
-"sortTitle": "coyote vs. acme",
-"edition": "",
-"note": "",
-"language": "English",
-"source": "Disc",
-"overview": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.",
-"theMovieDB": "1204680",
-"rating": "PG",
-"runtime": "103",
-"genres": [
-"Comedy",
-"Adventure",
-"Family"
-],
-"altTitle": "",
-"collection": {},
-"underlying": "Coyote vs. Acme (2026) BEQ DD+ Atmos",
-"digest": "f8f3af49d327d661643f913dde948b4877657243cad36e397a862880a544362d",
-"created_at": 1790856543,
-"updated_at": 1790856543,
-"audioCodecs": [
-"DD+ Atmos"
 ],
 "audioChannelCounts": [
 ""
