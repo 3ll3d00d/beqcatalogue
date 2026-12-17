@@ -1911594,6 +1911594,233 @@
 "filterAuthor": "model"
 },
 {
+"title": "Next Gen",
+"year": "2018",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/next-gen/#dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 13.98,
+"gain": 6.5,
+"q": 0.81,
+"biquads": {
+"96000": {
+"b": [
+"1.0002126298905443",
+"-1.999062669512398",
+"0.9988512561669701"
+],
+"a": [
+"1.9990629899800292",
+"-0.999063565589883"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 13.98,
+"gain": 6.5,
+"q": 0.81,
+"biquads": {
+"96000": {
+"b": [
+"1.0002126298905443",
+"-1.999062669512398",
+"0.9988512561669701"
+],
+"a": [
+"1.9990629899800292",
+"-0.999063565589883"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 13.98,
+"gain": 6.5,
+"q": 0.81,
+"biquads": {
+"96000": {
+"b": [
+"1.0002126298905443",
+"-1.999062669512398",
+"0.9988512561669701"
+],
+"a": [
+"1.9990629899800292",
+"-0.999063565589883"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.0,
+"gain": 1.12,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0000422709905814",
+"-1.9987304305871807",
+"0.9986912462562191"
+],
+"a": [
+"1.998730617295337",
+"-0.9987333305386445"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.0,
+"gain": 1.12,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0000422709905814",
+"-1.9987304305871807",
+"0.9986912462562191"
+],
+"a": [
+"1.998730617295337",
+"-0.9987333305386445"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.0,
+"gain": 1.12,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0000422709905814",
+"-1.9987304305871807",
+"0.9986912462562191"
+],
+"a": [
+"1.998730617295337",
+"-0.9987333305386445"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 22.25,
+"gain": -10.37,
+"q": 0.55,
+"biquads": {
+"96000": {
+"b": [
+"0.9991986940546586",
+"-1.9964352281876239",
+"0.9972376994733858"
+],
+"a": [
+"1.9964338881078572",
+"-0.9964377336078111"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 29.88,
+"gain": 6.53,
+"q": 8.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000940613444793",
+"-1.9998283292014176",
+"0.9997380920681428"
+],
+"a": [
+"1.9998283292014176",
+"-0.999832153412622"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 44.0,
+"gain": 3.64,
+"q": 1.61,
+"biquads": {
+"96000": {
+"b": [
+"1.0003772683384673",
+"-1.9985422069812369",
+"0.9981732258357686"
+],
+"a": [
+"1.9985422069812369",
+"-0.9985504941742359"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Next%20Gen%20%282018%29%20%28%2B4.0%20gain%29%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Next%20Gen%20%282018%29%20%28%2B4.0%20gain%29%20DD%2B%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "4.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1816#post-65111947",
+"sortTitle": "next gen",
+"edition": "",
+"note": "Dialnorm Compensation: 5dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "A friendship with a top-secret robot turns a lonely girl's life into a thrilling adventure as they take on bullies, evil bots and a scheming madman.",
+"theMovieDB": "523777",
+"rating": "PG",
+"runtime": "105",
+"genres": [
+"Animation",
+"Action",
+"Adventure",
+"Comedy",
+"Family",
+"Science Fiction"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Next Gen (2018) (+4.0 gain) BEQ DD+ Atmos remixmark",
+"digest": "6e3d0096de14f0ef737d550bb3cf9d7071967deccdf5e04e73619a6e234e8295",
+"created_at": 1797473365,
+"updated_at": 1797473365,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
 "title": "Night Always Comes",
 "year": "2025",
 "audioTypes": [
