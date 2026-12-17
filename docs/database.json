@@ -2396481,6 +2396481,112 @@
 "filterAuthor": "human"
 },
 {
+"title": "The Fantastic 4: First Steps",
+"year": "2025",
+"audioTypes": [
+"DTS-HD MA 7.1"
+],
+"content_type": "film",
+"author": "bombaycat007",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/bombaycat007/the-fantastic-4-first-steps/#dts-hd-ma-71",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 18.0,
+"gain": 12.3,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005680066171292",
+"-1.9988963799662314",
+"0.9983311892863534"
+],
+"a": [
+"1.9988974462757692",
+"-0.9988981295939454"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 18.0,
+"gain": 12.3,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005680066171292",
+"-1.9988963799662314",
+"0.9983311892863534"
+],
+"a": [
+"1.9988974462757692",
+"-0.9988981295939454"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 18.0,
+"gain": 12.3,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005680066171292",
+"-1.9988963799662314",
+"0.9983311892863534"
+],
+"a": [
+"1.9988974462757692",
+"-0.9988981295939454"
+]
+}
+},
+"count": 1
+}
+],
+"images": [
+"https://raw.githubusercontent.com/BombayCat007/Images/refs/heads/main/Images/The%20Fantastic%204%20-%20First%20Steps%20(2025)%20DTS-HD%20MA%207.1.png",
+"https://raw.githubusercontent.com/BombayCat007/Images/refs/heads/main/Images/The%20Fantastic%204%20-%20First%20Steps%20(2025)%20DTS-HD%20MA%207.1%20peak%20spectrum.png"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "fantastic 4: first steps",
+"edition": "3D Blu-ray",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Against the vibrant backdrop of a 1960s-inspired, retro-futuristic world, Marvel's First Family is forced to balance their roles as heroes with the strength of their family bond, while defending Earth from a ravenous space god called Galactus and his enigmatic Herald, Silver Surfer.",
+"theMovieDB": "617126",
+"rating": "PG-13",
+"runtime": "115",
+"genres": [
+"Science Fiction",
+"Adventure",
+"Action"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "The Fantastic 4- First Steps (2025) (3D Blu-ray) BEQ DTS-HD MA 7.1",
+"digest": "9b50e49a717654c782e705d06b89fdc109b2a36ef8a45bd9dc7686feb5bbec0b",
+"created_at": 1797542507,
+"updated_at": 1797542507,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"7.1"
+],
+"filterAuthor": "human"
+},
+{
 "title": "The Hunchback of Notre Dame",
 "year": "1996",
 "audioTypes": [
