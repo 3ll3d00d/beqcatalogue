@@ -2192134,6 +2192134,148 @@
 "filterAuthor": "human"
 },
 {
+"title": "Kung Fu",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/kung-fu/#dd-atmos",
+"filters": [
+{
+"type": "PeakingEQ",
+"freq": 24.0,
+"gain": 6.7,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0002069501441901",
+"-1.999641556695261",
+"0.9994370735124956"
+],
+"a": [
+"1.999641556695261",
+"-0.9996440236566857"
+]
+}
+}
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 6.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0004106823840329",
+"-1.9981893599685532",
+"0.9977825662855115"
+],
+"a": [
+"1.9981903843471638",
+"-0.9981922242909338"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 6.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0004106823840329",
+"-1.9981893599685532",
+"0.9977825662855115"
+],
+"a": [
+"1.9981903843471638",
+"-0.9981922242909338"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 37.0,
+"gain": -2.4,
+"q": 2.4,
+"biquads": {
+"96000": {
+"b": [
+"0.99986023616409",
+"-1.9988363026348468",
+"0.9989819274342024"
+],
+"a": [
+"1.9988363026348468",
+"-0.9988421635982926"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/K/Kung%20Fu/Kung%20Fu%20(2026)%20(ma)%20(International%20Cut)%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/K/Kung%20Fu/Kung%20Fu%20(2026)%20(ma)%20(International%20Cut)%20DD%2B%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "kung fu",
+"edition": "International Cut",
+"note": "",
+"language": "Mandarin",
+"source": "Netflix",
+"overview": "Two loser high school students meet a wandering old man with unparalleled martial arts skills. Together, they not only strive to restore justice to their city but also unravel the mystery of the old man's identity.",
+"theMovieDB": "1272405",
+"rating": "",
+"runtime": "127",
+"genres": [
+"Action",
+"Drama"
+],
+"altTitle": "\u529f\u592b",
+"collection": {},
+"underlying": "Kung Fu (2026) (International Cut) (Netflix) BEQ DD+ Atmos",
+"digest": "0228a0d293c836b05a1b0f8bd6345b4473c01a195c328f3698ac219a4e06bcbe",
+"created_at": 1797550562,
+"updated_at": 1797550562,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Kung Fu Panda 2",
 "year": "2011",
 "audioTypes": [
