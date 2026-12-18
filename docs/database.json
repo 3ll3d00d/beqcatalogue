@@ -1854430,6 +1854430,92 @@
 "filterAuthor": "human"
 },
 {
+"title": "Clifford the Big Red Dog",
+"year": "2021",
+"audioTypes": [
+"Atmos"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/clifford-the-big-red-dog/#atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 16.17,
+"gain": 6.75,
+"q": 0.85,
+"biquads": {
+"96000": {
+"b": [
+"1.00024351915508",
+"-1.9989740822504325",
+"0.9987322141625093"
+],
+"a": [
+"1.9989745282639448",
+"-0.9989752873040766"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 18.08,
+"gain": -2.84,
+"q": 3.29,
+"biquads": {
+"96000": {
+"b": [
+"0.9999409491749467",
+"-1.9995751334816751",
+"0.9996355842876196"
+],
+"a": [
+"1.9995751334816751",
+"-0.9995765334625663"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Clifford%20the%20Big%20Red%20Dog%20%282021%29%20%28%2B6.0%20gain%29%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Clifford%20the%20Big%20Red%20Dog%20%282021%29%20%28%2B6.0%20gain%29%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "6.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1817#post-65115093",
+"sortTitle": "clifford the big red dog",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "As Emily struggles to fit in at home and at school, she discovers a small red puppy who is destined to become her best friend. When Clifford magically undergoes one heck of a growth spurt, becomes a gigantic dog and attracts the attention of a genetics company, Emily and her Uncle Casey have to fight the forces of greed as they go on the run across New York City. Along the way, Clifford affects the lives of everyone around him and teaches Emily and her uncle the true meaning of acceptance and unconditional love.",
+"theMovieDB": "585245",
+"rating": "PG",
+"runtime": "96",
+"genres": [
+"Family",
+"Adventure",
+"Comedy",
+"Fantasy"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Clifford the Big Red Dog (2021) (+6.0 gain) BEQ Atmos remixmark",
+"digest": "818732f581be37c9b897c64cac38c204f2bb29612d7bd3d0613f87d6027e9385",
+"created_at": 1797560241,
+"updated_at": 1797560241,
+"audioCodecs": [
+"Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
 "title": "Cloudy with a Chance of Meatballs 2",
 "year": "2013",
 "audioTypes": [
