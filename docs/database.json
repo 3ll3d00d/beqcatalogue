@@ -2391815,6 +2391815,290 @@
 "filterAuthor": "human"
 },
 {
+"title": "Tulsa King",
+"year": "2022",
+"audioTypes": [
+"DD+"
+],
+"content_type": "TV",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/tulsa-king/#season-04",
+"filters": [
+{
+"type": "PeakingEQ",
+"freq": 17.0,
+"gain": 2.8,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000600288768782",
+"-1.9996831399184167",
+"0.9996243488302755"
+],
+"a": [
+"1.9996831399184167",
+"-0.9996843777071539"
+]
+}
+}
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000379806853703",
+"-1.998592654274975",
+"0.9982154841895409"
+],
+"a": [
+"1.9985934167011294",
+"-0.998594528617089"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000379806853703",
+"-1.998592654274975",
+"0.9982154841895409"
+],
+"a": [
+"1.9985934167011294",
+"-0.998594528617089"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 37.0,
+"gain": -0.9,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999581787908964",
+"-1.9991443628115506",
+"0.9991920458873903"
+],
+"a": [
+"1.9991443628115506",
+"-0.999150224678287"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000112917632358",
+"-1.9980150260187424",
+"0.998038398147487"
+],
+"a": [
+"1.9980150260187424",
+"-0.9980496899107226"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/Tulsa%20King/Tulsa%20King%20S04E01-10%20(2022)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/Tulsa%20King/Tulsa%20King%20S04E01-10%20(2022)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"season": "04",
+"episode": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "tulsa king",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Paramount+",
+"overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
+"theMovieDB": "153312",
+"rating": "TV-MA",
+"genres": [
+"Crime",
+"Drama",
+"Comedy"
+],
+"underlying": "Tulsa King (2022) (Season 04) (Paramount+) BEQ DD+",
+"digest": "8af8a969b9bb0920fd444a9a7c5c0abe388f6e6623591560764103666f335a19",
+"created_at": 1797615098,
+"updated_at": 1797615098,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "Tulsa King",
+"year": "2022",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "TV",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/tulsa-king/#season-04",
+"filters": [
+{
+"type": "PeakingEQ",
+"freq": 17.0,
+"gain": 5.6,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001216234983603",
+"-1.9997301177320221",
+"0.9996097320514777"
+],
+"a": [
+"1.9997301177320221",
+"-0.999731355549838"
+]
+}
+}
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 6.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003029873811276",
+"-1.9985307507915822",
+"0.9982301819794888"
+],
+"a": [
+"1.9985313539981375",
+"-0.9985325661540613"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 6.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003029873811276",
+"-1.9985307507915822",
+"0.9982301819794888"
+],
+"a": [
+"1.9985313539981375",
+"-0.9985325661540613"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 37.0,
+"gain": -0.8,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999628289907546",
+"-1.9991492383841964",
+"0.9991922712744743"
+],
+"a": [
+"1.9991492383841964",
+"-0.9991551002652288"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000112917632358",
+"-1.9980150260187424",
+"0.998038398147487"
+],
+"a": [
+"1.9980150260187424",
+"-0.9980496899107226"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/Tulsa%20King/Tulsa%20King%20S04E01-10%20(2022)%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/Tulsa%20King/Tulsa%20King%20S04E01-10%20(2022)%20DD%2B%20Atmoshm.jpg"
+],
+"warning": "",
+"season": "04",
+"episode": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "tulsa king",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
+"theMovieDB": "153312",
+"rating": "TV-MA",
+"genres": [
+"Crime",
+"Drama",
+"Comedy"
+],
+"underlying": "Tulsa King (2022) (Season 04) BEQ DD+ Atmos",
+"digest": "cf2d398cfa4f1a4497d4a276b5102a4f0275b7a6f6701684eba1a2b23c64a98b",
+"created_at": 1797615098,
+"updated_at": 1797615098,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "UNTAMED",
 "year": "2025",
 "audioTypes": [
