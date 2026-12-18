@@ -2078631,6 +2078631,245 @@
 "filterAuthor": "model"
 },
 {
+"title": "ted: the animated series",
+"year": "2026",
+"audioTypes": [
+"DD+ 5.1"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/ted-the-animated-series/#season-01e01",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 8.5,
+"q": 0.9,
+"biquads": {
+"96000": {
+"b": [
+"1.0004495973029255",
+"-1.9985745149956589",
+"0.9981292817285414"
+],
+"a": [
+"1.9985758769296178",
+"-0.9985775170975083"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 8.5,
+"q": 0.9,
+"biquads": {
+"96000": {
+"b": [
+"1.0004495973029255",
+"-1.9985745149956589",
+"0.9981292817285414"
+],
+"a": [
+"1.9985758769296178",
+"-0.9985775170975083"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 8.5,
+"q": 0.9,
+"biquads": {
+"96000": {
+"b": [
+"1.0004495973029255",
+"-1.9985745149956589",
+"0.9981292817285414"
+],
+"a": [
+"1.9985758769296178",
+"-0.9985775170975083"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 39.0,
+"gain": 6.6,
+"q": 0.7,
+"biquads": {
+"96000": {
+"b": [
+"1.0006970893200704",
+"-1.9969819507579896",
+"0.9962943738823908"
+],
+"a": [
+"1.9969844823279461",
+"-0.9969889316325052"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 39.0,
+"gain": 6.6,
+"q": 0.7,
+"biquads": {
+"96000": {
+"b": [
+"1.0006970893200704",
+"-1.9969819507579896",
+"0.9962943738823908"
+],
+"a": [
+"1.9969844823279461",
+"-0.9969889316325052"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 24.0,
+"gain": 0.26,
+"q": 1.6,
+"biquads": {
+"96000": {
+"b": [
+"1.0000146870647324",
+"-1.999030838174488",
+"0.9990186173177359"
+],
+"a": [
+"1.999030838174488",
+"-0.9990333043824682"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 34.0,
+"gain": -11.15,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9994908912480215",
+"-1.998586703450943",
+"0.9991007606507846"
+],
+"a": [
+"1.998586703450943",
+"-0.9985916518988059"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 38.0,
+"gain": 3.07,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001472217603928",
+"-1.9992993205989034",
+"0.9991582823248539"
+],
+"a": [
+"1.9992993205989034",
+"-0.9993055040852464"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 42.0,
+"gain": -4.92,
+"q": 2.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9996058670745093",
+"-1.9981696824842528",
+"0.9985713649340627"
+],
+"a": [
+"1.9981696824842528",
+"-0.9981772320085719"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 56.0,
+"gain": 1.2,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000252950672347",
+"-1.9965718814028153",
+"0.9963323414077098"
+],
+"a": [
+"1.9965718814028153",
+"-0.9965852920800565"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/ted%20-%20the%20animated%20series%20%282026%29%20%28Season%20S01E01%29%20%28%2B5.0%20gain%29%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/ted%20-%20the%20animated%20series%20%282026%29%20%28Season%20S01E01%29%20%28%2B5.0%20gain%29%20DD%2B%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "01E01",
+"episode": "",
+"mv": "5.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1817#post-65115373",
+"sortTitle": "ted: the animated series",
+"edition": "",
+"note": "Dialnorm Compensation: 7dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "Now with families of their own, lovable stoners John and Ted continue enabling each other's bad ideas about marriage, parenting and adulthood.",
+"theMovieDB": "291074",
+"rating": "TV-MA",
+"genres": [
+"Animation",
+"Comedy"
+],
+"underlying": "ted - the animated series (2026) (Season S01E01) (+5.0 gain) BEQ DD+ 5.1 remixmark",
+"digest": "aa4b5e6a0c95bb56070d2bc76dc346bf35f733d3c0fa24bc29df8b9b45e43552",
+"created_at": 1797567831,
+"updated_at": 1797567831,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
 "title": "11 Rebels",
 "year": "2024",
 "audioTypes": [
