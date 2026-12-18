@@ -2078429,6 +2078429,208 @@
 "filterAuthor": "human"
 },
 {
+"title": "ted: the animated series",
+"year": "2026",
+"audioTypes": [
+"DD+ 5.1"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/ted-the-animated-series/#season-01",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 27.52,
+"gain": 2.43,
+"q": 2.9,
+"biquads": {
+"96000": {
+"b": [
+"1.0000436905239607",
+"-1.9994177521398164",
+"0.9993777918691086"
+],
+"a": [
+"1.9994182073014757",
+"-0.9994210272314101"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 14.04,
+"gain": 4.68,
+"q": 1.76,
+"biquads": {
+"96000": {
+"b": [
+"1.0000706409031979",
+"-1.9995429158481208",
+"0.9994733801742531"
+],
+"a": [
+"1.9995431460424646",
+"-0.9995437908831064"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 27.63,
+"gain": 2.29,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000039964645755",
+"-1.9994325185277106",
+"0.999396283861394"
+],
+"a": [
+"1.9994329507475532",
+"-0.9994358162873068"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 35.31,
+"gain": 0.93,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000207579334148",
+"-1.9992449372433163",
+"0.9992298117906153"
+],
+"a": [
+"1.9992452231970608",
+"-0.999250283770286"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 35.96,
+"gain": 11.85,
+"q": 0.53,
+"biquads": {
+"96000": {
+"b": [
+"1.0015437332584105",
+"-1.9968407251005362",
+"0.9953079319513304"
+],
+"a": [
+"1.9968447972050642",
+"-0.996847593105213"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 37.49,
+"gain": 8.71,
+"q": 1.05,
+"biquads": {
+"96000": {
+"b": [
+"1.000593029093599",
+"-1.998176171164018",
+"0.9975930733097148"
+],
+"a": [
+"1.9981793150979594",
+"-0.9981829584693725"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 16.54,
+"gain": 5.62,
+"q": 1.94,
+"biquads": {
+"96000": {
+"b": [
+"1.0001836521489875",
+"-1.9995951321483612",
+"0.9994126516565809"
+],
+"a": [
+"1.9995951321483612",
+"-0.9995963038055682"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 24.66,
+"gain": -9.82,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9996795723596147",
+"-1.9990509963116059",
+"0.9993740276928852"
+],
+"a": [
+"1.9990509963116059",
+"-0.9990536000524997"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/ted%20-%20the%20animated%20series%20%282026%29%20%28Season%20S01%29%20%28%2B5.5%20gain%29%20DD%2B%205.1%20%28Revision%20ca10f02dc3a0%29.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/ted%20-%20the%20animated%20series%20%282026%29%20%28Season%20S01%29%20%28%2B5.5%20gain%29%20DD%2B%205.1%20Peak%20Spectrum%20%28Revision%20ca10f02dc3a0%29.jpg"
+],
+"warning": "",
+"season": "01",
+"episode": "",
+"mv": "5.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1817#post-65115281",
+"sortTitle": "ted: the animated series",
+"edition": "",
+"note": "Dialnorm Compensation: 5 dB \u2014 S01E02; 6 dB \u2014 S01E03\u2013S01E04, S01E06\u2013S01E08; 7 dB \u2014 S01E01, S01E05 AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "Now with families of their own, lovable stoners John and Ted continue enabling each other's bad ideas about marriage, parenting and adulthood.",
+"theMovieDB": "291074",
+"rating": "TV-MA",
+"genres": [
+"Animation",
+"Comedy"
+],
+"underlying": "ted - the animated series (2026) (Season S01) BEQ DD+ 5.1 remixmark",
+"digest": "2b358f92c721fd5dd4f6bea0d31a8b7e3bb6af9b8eb5968422a4c1b047295f36",
+"created_at": 1797565205,
+"updated_at": 1797565205,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
 "title": "11 Rebels",
 "year": "2024",
 "audioTypes": [
