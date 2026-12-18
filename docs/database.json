@@ -1864629,6 +1864629,248 @@
 "filterAuthor": "human"
 },
 {
+"title": "Don't Move",
+"year": "2026",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/dont-move_1375161/#dts-hd-ma-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 13.63,
+"gain": 6.92,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001377056718816",
+"-1.999437007523796",
+"0.9993004867661012"
+],
+"a": [
+"1.999437332891335",
+"-0.9994378670704438"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 13.63,
+"gain": 6.92,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001377056718816",
+"-1.999437007523796",
+"0.9993004867661012"
+],
+"a": [
+"1.999437332891335",
+"-0.9994378670704438"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 13.63,
+"gain": 6.92,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001377056718816",
+"-1.999437007523796",
+"0.9993004867661012"
+],
+"a": [
+"1.999437332891335",
+"-0.9994378670704438"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.97,
+"gain": 4.32,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001947543007093",
+"-1.998619801522497",
+"0.9984303122504654"
+],
+"a": [
+"1.9986208331127249",
+"-0.9986240349609464"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.97,
+"gain": 4.32,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001947543007093",
+"-1.998619801522497",
+"0.9984303122504654"
+],
+"a": [
+"1.9986208331127249",
+"-0.9986240349609464"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.97,
+"gain": 4.32,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001947543007093",
+"-1.998619801522497",
+"0.9984303122504654"
+],
+"a": [
+"1.9986208331127249",
+"-0.9986240349609464"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.85,
+"gain": -9.67,
+"q": 1.2,
+"biquads": {
+"96000": {
+"b": [
+"0.9996790848382923",
+"-1.9984968384970383",
+"0.9988188201397145"
+],
+"a": [
+"1.9984957483465964",
+"-0.9984989951284485"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 28.02,
+"gain": -8.0,
+"q": 8.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9998906807047229",
+"-1.9996333857102149",
+"0.999746067600195"
+],
+"a": [
+"1.9996333857102149",
+"-0.9996367483049179"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 51.47,
+"gain": 2.82,
+"q": 1.28,
+"biquads": {
+"96000": {
+"b": [
+"1.0004286244752532",
+"-1.9977537216405314",
+"0.9973364326374055"
+],
+"a": [
+"1.9977537216405314",
+"-0.9977650571126586"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 19.53,
+"gain": -0.05,
+"q": 6.0,
+"biquads": {
+"96000": {
+"b": [
+"0.99999938688856",
+"-1.999784735856967",
+"0.9997869826796818"
+],
+"a": [
+"1.999784735856967",
+"-0.999786369568242"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Don%27t%20Move%20%282026%29%20%28%2B2.0%20gain%29%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Don%27t%20Move%20%282026%29%20%28%2B2.0%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "2.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1818#post-65116705",
+"sortTitle": "don't move",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "Follows a prehistoric arachnid that terrifies a stranded group of campers who hike into the wrong woods. Based on the spine-tingling horror novel from the actor best known as \"Murr\" on TV's Impractical Jokers.",
+"theMovieDB": "1375161",
+"rating": "",
+"runtime": "94",
+"genres": [
+"Horror",
+"Thriller"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Don't Move (2026) (+2.0 gain) BEQ DTS-HD MA 5.1 remixmark",
+"digest": "c812d899097b42308caeba97808a45b951876e1136f4b460361859da046e6124",
+"created_at": 1797613181,
+"updated_at": 1797613181,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
 "title": "Donnie Brasco",
 "year": "1997",
 "audioTypes": [
