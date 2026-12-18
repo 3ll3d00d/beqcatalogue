@@ -1925436,6 +1925436,209 @@
 "filterAuthor": "human"
 },
 {
+"title": "Ray Gunn",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/ray-gunn/#dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 3.89,
+"q": 0.55,
+"biquads": {
+"96000": {
+"b": [
+"1.000133491782373",
+"-1.9989361774956598",
+"0.9988032213080131"
+],
+"a": [
+"1.9989362741708459",
+"-0.9989366164152"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 3.89,
+"q": 0.55,
+"biquads": {
+"96000": {
+"b": [
+"1.000133491782373",
+"-1.9989361774956598",
+"0.9988032213080131"
+],
+"a": [
+"1.9989362741708459",
+"-0.9989366164152"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.38,
+"gain": 4.3,
+"q": 0.54,
+"biquads": {
+"96000": {
+"b": [
+"1.0003063816139766",
+"-1.997817973272357",
+"0.9975138680759379"
+],
+"a": [
+"1.9978184177008884",
+"-0.997819805261383"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 35.0,
+"gain": -0.91,
+"q": 0.7,
+"biquads": {
+"96000": {
+"b": [
+"0.9999142839398726",
+"-1.9966410528654512",
+"0.9967317402748981"
+],
+"a": [
+"1.9966407783163833",
+"-0.9966462987638386"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 24.31,
+"gain": -3.72,
+"q": 9.5,
+"biquads": {
+"96000": {
+"b": [
+"0.9999638642136501",
+"-1.999790013303884",
+"0.9998286803810649"
+],
+"a": [
+"1.999790013303884",
+"-0.9997925445947148"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 43.3,
+"gain": -0.88,
+"q": 1.13,
+"biquads": {
+"96000": {
+"b": [
+"0.999873068594461",
+"-1.9973571952972797",
+"0.9974921475503231"
+],
+"a": [
+"1.9973571952972797",
+"-0.997365216144784"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 21.0,
+"gain": 1.94,
+"q": 5.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000307584304056",
+"-1.9997522983769898",
+"0.9997234288180713"
+],
+"a": [
+"1.9997522983769898",
+"-0.9997541872484769"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 18.0,
+"gain": 7.8,
+"q": 5.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001093766167444",
+"-1.9998482362425514",
+"0.9997402474344107"
+],
+"a": [
+"1.9998482362425514",
+"-0.9998496240511553"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Ray%20Gunn%20%282026%29%20%28%2B3.5%20gain%29%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Ray%20Gunn%20%282026%29%20%28%2B3.5%20gain%29%20DD%2B%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "3.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1817#post-65116353",
+"sortTitle": "ray gunn",
+"edition": "",
+"note": "Dialnorm Compensation: 2dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+"theMovieDB": "940009",
+"rating": "PG",
+"runtime": "120",
+"genres": [
+"Animation",
+"Science Fiction",
+"Crime",
+"Mystery"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Ray Gunn (2026) (+3.5 gain) BEQ DD+ Atmos remixmark",
+"digest": "cd98091d02a5e50b034a6f51843c637b7afac50be40c1e83b9e98ab252f3f4ea",
+"created_at": 1797607455,
+"updated_at": 1797607455,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
 "title": "Ready or Not: Here I Come",
 "year": "2026",
 "audioTypes": [
