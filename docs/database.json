@@ -1927498,6 +1927498,152 @@
 "title": "Resident Evil",
 "year": "2026",
 "audioTypes": [
+"Atmos"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/resident-evil/#atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 5.44,
+"q": 0.93,
+"biquads": {
+"96000": {
+"b": [
+"1.000110677721111",
+"-1.9993979683368837",
+"0.9992878763311361"
+],
+"a": [
+"1.9993981046432863",
+"-0.9993984177458447"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 17.94,
+"gain": 3.78,
+"q": 1.91,
+"biquads": {
+"96000": {
+"b": [
+"1.000067147602086",
+"-1.9994473651938187",
+"0.9993819309272356"
+],
+"a": [
+"1.9994476674753607",
+"-0.9994487762477796"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 28.13,
+"gain": 9.4,
+"q": 0.99,
+"biquads": {
+"96000": {
+"b": [
+"1.0005099106446462",
+"-1.9985782389617557",
+"0.9980741473226575"
+],
+"a": [
+"1.9985801625965174",
+"-0.9985821343325421"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.55,
+"gain": 4.52,
+"q": 0.47,
+"biquads": {
+"96000": {
+"b": [
+"1.0004819665510785",
+"-1.9967559439098654",
+"0.9962778879458167"
+],
+"a": [
+"1.9967567371877766",
+"-0.9967590612189842"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 11.94,
+"gain": 4.6,
+"q": 1.1,
+"biquads": {
+"96000": {
+"b": [
+"1.000094387218154",
+"-1.9993772322509744",
+"0.9992836406255423"
+],
+"a": [
+"1.9993773958074719",
+"-0.9993778642871984"
+]
+}
+},
+"count": 1
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Resident%20Evil%20%282026%29%20%28%2B1.5%20gain%29%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Resident%20Evil%20%282026%29%20%28%2B1.5%20gain%29%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "1.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1817#post-65115075",
+"sortTitle": "resident evil",
+"edition": "",
+"note": "Dialnorm Compensation: 4dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
+"theMovieDB": "1423191",
+"rating": "R",
+"runtime": "94",
+"genres": [
+"Horror",
+"Science Fiction",
+"Adventure"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Resident Evil (2026) (+1.5 gain) BEQ Atmos remixmark",
+"digest": "d993c07da056d2962231a4a34f2523836428a1d647f65fd2aaf86a8b64342bca",
+"created_at": 1797560036,
+"updated_at": 1797560036,
+"audioCodecs": [
+"Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
+"title": "Resident Evil",
+"year": "2026",
+"audioTypes": [
 "DD+ Atmos"
 ],
 "content_type": "film",
