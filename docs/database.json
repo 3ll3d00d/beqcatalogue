@@ -1884148,6 +1884148,230 @@
 "filterAuthor": "human"
 },
 {
+"title": "Home for the Holidays",
+"year": "1995",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/home-for-the-holidays/#dts-hd-ma-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 3.05,
+"q": 0.88,
+"biquads": {
+"96000": {
+"b": [
+"1.0001962633904946",
+"-1.9979544525022175",
+"0.9977627796767714"
+],
+"a": [
+"1.9979551321761648",
+"-0.9979583633933187"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 3.05,
+"q": 0.88,
+"biquads": {
+"96000": {
+"b": [
+"1.0001962633904946",
+"-1.9979544525022175",
+"0.9977627796767714"
+],
+"a": [
+"1.9979551321761648",
+"-0.9979583633933187"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 3.05,
+"q": 0.88,
+"biquads": {
+"96000": {
+"b": [
+"1.0001962633904946",
+"-1.9979544525022175",
+"0.9977627796767714"
+],
+"a": [
+"1.9979551321761648",
+"-0.9979583633933187"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 3.05,
+"q": 0.88,
+"biquads": {
+"96000": {
+"b": [
+"1.0001962633904946",
+"-1.9979544525022175",
+"0.9977627796767714"
+],
+"a": [
+"1.9979551321761648",
+"-0.9979583633933187"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 12.54,
+"gain": -4.1,
+"q": 1.5,
+"biquads": {
+"96000": {
+"b": [
+"0.9999352206927833",
+"-1.9993838033388536",
+"0.9994491144831636"
+],
+"a": [
+"1.9993836429247163",
+"-0.9993844955900842"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 12.54,
+"gain": -4.1,
+"q": 1.5,
+"biquads": {
+"96000": {
+"b": [
+"0.9999352206927833",
+"-1.9993838033388536",
+"0.9994491144831636"
+],
+"a": [
+"1.9993836429247163",
+"-0.9993844955900842"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 12.54,
+"gain": -4.1,
+"q": 1.5,
+"biquads": {
+"96000": {
+"b": [
+"0.9999352206927833",
+"-1.9993838033388536",
+"0.9994491144831636"
+],
+"a": [
+"1.9993836429247163",
+"-0.9993844955900842"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 50.0,
+"gain": -0.69,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999566859107174",
+"-1.9988549125664112",
+"0.9989089297781285"
+],
+"a": [
+"1.9988549125664112",
+"-0.9988656156888458"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 54.0,
+"gain": 0.56,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000037962214745",
+"-1.9988474430689815",
+"0.9988219649388623"
+],
+"a": [
+"1.9988474430689815",
+"-0.9988599271536072"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Home%20for%20the%20Holidays%20%281995%29%20%28%2B9.0%20gain%29%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Home%20for%20the%20Holidays%20%281995%29%20%28%2B9.0%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "9.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1817#post-65116495",
+"sortTitle": "home for the holidays",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "After losing her job, making out with her soon-to-be former boss, and finding out that her daughter plans to spend Thanksgiving with her boyfriend, Claudia Larson faces spending the holiday with her unhinged family.",
+"theMovieDB": "9089",
+"rating": "PG-13",
+"runtime": "103",
+"genres": [
+"Comedy",
+"Drama",
+"Romance"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Home for the Holidays (1995) (+9.0 gain) BEQ DTS-HD MA 5.1 remixmark",
+"digest": "f0c61ad25190ee92812d133934eaffbec8672421881123c9a82f687c50122242",
+"created_at": 1797609614,
+"updated_at": 1797609614,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
 "title": "Hope",
 "year": "2026",
 "audioTypes": [
