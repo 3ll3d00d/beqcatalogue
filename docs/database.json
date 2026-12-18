@@ -2088009,6 +2088009,172 @@
 "filterAuthor": "human"
 },
 {
+"title": "Abominable",
+"year": "2019",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/abominable/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002027506418185",
+"-1.9993065836021406",
+"0.9991045116430174"
+],
+"a": [
+"1.9993067878492643",
+"-0.9993070580377119"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002027506418185",
+"-1.9993065836021406",
+"0.9991045116430174"
+],
+"a": [
+"1.9993067878492643",
+"-0.9993070580377119"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 10.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005094982327147",
+"-1.9986900397795948",
+"0.9981835865880542"
+],
+"a": [
+"1.9986910808368978",
+"-0.9986920437634659"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 10.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005094982327147",
+"-1.9986900397795948",
+"0.9981835865880542"
+],
+"a": [
+"1.9986910808368978",
+"-0.9986920437634659"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 29.0,
+"gain": -3.0,
+"q": 2.4,
+"biquads": {
+"96000": {
+"b": [
+"0.9998628093355896",
+"-1.9990569114660073",
+"0.9991977030140019"
+],
+"a": [
+"1.9990569114660073",
+"-0.9990605123495915"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.2,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000067620955594",
+"-1.9941592828797094",
+"0.9941262589221723"
+],
+"a": [
+"1.9941592828797094",
+"-0.9941938798777665"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/A/Abominable/Abominable%20(2019)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/A/Abominable/Abominable%20(2019)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "abominable",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "A group of misfits encounter a young Yeti named Everest, and they set off to reunite the magical creature with his family on the mountain of his namesake.",
+"theMovieDB": "431580",
+"rating": "PG",
+"runtime": "97",
+"genres": [
+"Family",
+"Animation",
+"Adventure",
+"Comedy",
+"Fantasy"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Abominable (2019) BEQ DD+",
+"digest": "9ba43bbdeab3661e2352c3e09b46142f28e99b6af10394a1b37e28d00097cfc1",
+"created_at": 1797573070,
+"updated_at": 1797573070,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Abraham Lincoln: Vampire Hunter",
 "year": "2012",
 "audioTypes": [
@@ -2093083,6 +2093249,129 @@
 ],
 "audioChannelCounts": [
 ""
+],
+"filterAuthor": "human"
+},
+{
+"title": "An Interview with God",
+"year": "2018",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/an-interview-with-god/#dts-hd-ma-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003041498537468",
+"-1.9989596998348271",
+"0.9986570767526609"
+],
+"a": [
+"1.99896015931126",
+"-0.9989607671299741"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005069959941155",
+"-1.9982655815500239",
+"0.9977628251195103"
+],
+"a": [
+"1.9982668574314897",
+"-0.9982685452321594"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 27.0,
+"gain": -3.4,
+"q": 2.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9998260547093153",
+"-1.998922867460025",
+"0.9990999338774514"
+],
+"a": [
+"1.998922867460025",
+"-0.9989259885867665"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/A/An%20Interview%20with%20God/An%20Interview%20with%20God%20(2018)%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/A/An%20Interview%20with%20God/An%20Interview%20with%20God%20(2018)%20DTS-HD%20MA%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "an interview with god",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "An up-and-coming journalist finds his world and faith increasingly challenged when he's granted the interview of a lifetime \u2013 with someone who claims to be God.",
+"theMovieDB": "534338",
+"rating": "",
+"runtime": "97",
+"genres": [
+"Drama",
+"Mystery"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "An Interview with God (2018) BEQ DTS-HD MA 5.1",
+"digest": "e318b993d1208c700b462873740c6a18c9507f00bca4b4c3296f333835f02721",
+"created_at": 1797573070,
+"updated_at": 1797573070,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
 ],
 "filterAuthor": "human"
 },
@@ -2164282,6 +2164571,211 @@
 "filterAuthor": "human"
 },
 {
+"title": "Guardians of the Galaxy",
+"year": "2014",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/guardians-of-the-galaxy/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002027506418185",
+"-1.9993065836021406",
+"0.9991045116430174"
+],
+"a": [
+"1.9993067878492643",
+"-0.9993070580377119"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002027506418185",
+"-1.9993065836021406",
+"0.9991045116430174"
+],
+"a": [
+"1.9993067878492643",
+"-0.9993070580377119"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 13.0,
+"gain": 4.0,
+"q": 2.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000988086889815",
+"-1.9996614070091725",
+"0.9995633221401852"
+],
+"a": [
+"1.9996614070091725",
+"-0.9996621308291667"
+]
+}
+}
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 27.0,
+"gain": -3.5,
+"q": 2.4,
+"biquads": {
+"96000": {
+"b": [
+"0.9998507125256431",
+"-1.9990966238967636",
+"0.9992490327691662"
+],
+"a": [
+"1.9990966238967636",
+"-0.9990997452948093"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 55.0,
+"gain": 0.1,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000006903164831",
+"-1.9987947369609627",
+"0.9988007841965291"
+],
+"a": [
+"1.9987947369609627",
+"-0.9988076873613604"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/G/Guardians%20of%20the%20Galaxy/Guardians%20of%20the%20Galaxy%20(2014)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/G/Guardians%20of%20the%20Galaxy/Guardians%20of%20the%20Galaxy%20(2014)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "guardians of the galaxy",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Light years from Earth, 26 years after being abducted, Peter Quill finds himself the prime target of a manhunt after discovering an orb wanted by Ronan the Accuser.",
+"theMovieDB": "118340",
+"rating": "PG-13",
+"runtime": "121",
+"genres": [
+"Action",
+"Science Fiction",
+"Adventure"
+],
+"altTitle": "",
+"collection": {
+"id": "284433",
+"name": "Guardians of the Galaxy Collection"
+},
+"underlying": "Guardians of the Galaxy (2014) BEQ DD+",
+"digest": "99d8ac03382f73b4a622f03b6fd516add5774f55093cf59b23fa84a6551fe501",
+"created_at": 1797573070,
+"updated_at": 1797573070,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Guardians of the Galaxy Vol. 2",
 "year": "2017",
 "audioTypes": [
@@ -2164460,6 +2164954,153 @@
 "updated_at": 1743698321,
 "audioCodecs": [
 "Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "Guardians of the Galaxy Vol. 2",
+"year": "2017",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/guardians-of-the-galaxy-vol-2/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002027506418185",
+"-1.9993065836021406",
+"0.9991045116430174"
+],
+"a": [
+"1.9993067878492643",
+"-0.9993070580377119"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000379806853703",
+"-1.998592654274975",
+"0.9982154841895409"
+],
+"a": [
+"1.9985934167011294",
+"-0.998594528617089"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000379806853703",
+"-1.998592654274975",
+"0.9982154841895409"
+],
+"a": [
+"1.9985934167011294",
+"-0.998594528617089"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 31.0,
+"gain": -1.7,
+"q": 2.8,
+"biquads": {
+"96000": {
+"b": [
+"0.9999290036405644",
+"-1.9991970841961184",
+"0.9992721955288127"
+],
+"a": [
+"1.9991970841961184",
+"-0.999201199169377"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/G/Guardians%20of%20the%20Galaxy/Guardians%20of%20the%20Galaxy%20Vol.%202%20(2017)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/G/Guardians%20of%20the%20Galaxy/Guardians%20of%20the%20Galaxy%20Vol.%202%20(2017)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "guardians of the galaxy vol. 2",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "The Guardians must fight to keep their newfound family together as they unravel the mysteries of Peter Quill's true parentage.",
+"theMovieDB": "283995",
+"rating": "PG-13",
+"runtime": "137",
+"genres": [
+"Science Fiction",
+"Adventure",
+"Action"
+],
+"altTitle": "",
+"collection": {
+"id": "284433",
+"name": "Guardians of the Galaxy Collection"
+},
+"underlying": "Guardians of the Galaxy Vol. 2 (2017) BEQ DD+",
+"digest": "91e39dff4b1bc7771667f4846657f58ea1b7c7cda895a844c2b5d65cd4bf3041",
+"created_at": 1797573070,
+"updated_at": 1797573070,
+"audioCodecs": [
+"DD+"
 ],
 "audioChannelCounts": [
 ""
@@ -2164703,6 +2165344,192 @@
 "updated_at": 1745674099,
 "audioCodecs": [
 "Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "Guardians of the Galaxy Vol. 3",
+"year": "2023",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/guardians-of-the-galaxy-vol-3/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 7.1,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003592577538543",
+"-1.998576408336949",
+"0.9982197273102059"
+],
+"a": [
+"1.998577127797233",
+"-0.9985782656037759"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 7.1,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003592577538543",
+"-1.998576408336949",
+"0.9982197273102059"
+],
+"a": [
+"1.998577127797233",
+"-0.9985782656037759"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 7.1,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003592577538543",
+"-1.998576408336949",
+"0.9982197273102059"
+],
+"a": [
+"1.998577127797233",
+"-0.9985782656037759"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 7.1,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003592577538543",
+"-1.998576408336949",
+"0.9982197273102059"
+],
+"a": [
+"1.998577127797233",
+"-0.9985782656037759"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 37.0,
+"gain": -1.4,
+"q": 2.8,
+"biquads": {
+"96000": {
+"b": [
+"0.9999302567586995",
+"-1.9990571194158184",
+"0.9991327242680411"
+],
+"a": [
+"1.9990571194158184",
+"-0.9990629810267406"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 65.0,
+"gain": 0.1,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000081573945283",
+"-1.998572971388609",
+"0.9985828997753039"
+],
+"a": [
+"1.998572971388609",
+"-0.9985910571698323"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 100.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000375537116137",
+"-1.9934710360146628",
+"0.9934761800497618"
+],
+"a": [
+"1.9934710360146628",
+"-0.9935137337613755"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/G/Guardians%20of%20the%20Galaxy/Guardians%20of%20the%20Galaxy%20Vol.%203%20(2023)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/G/Guardians%20of%20the%20Galaxy/Guardians%20of%20the%20Galaxy%20Vol.%203%20(2023)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "guardians of the galaxy vol. 3",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Peter Quill, still reeling from the loss of Gamora, must rally his team around him to defend the universe along with protecting one of their own. A mission that, if not completed successfully, could quite possibly lead to the end of the Guardians as we know them.",
+"theMovieDB": "447365",
+"rating": "PG-13",
+"runtime": "150",
+"genres": [
+"Science Fiction",
+"Adventure",
+"Action"
+],
+"altTitle": "",
+"collection": {
+"id": "284433",
+"name": "Guardians of the Galaxy Collection"
+},
+"underlying": "Guardians of the Galaxy Vol. 3 (2023) BEQ DD+",
+"digest": "fdb9d466eee1caeaa084a14ccbd514281e527b740d82f582cfde491a630d37a3",
+"created_at": 1797573070,
+"updated_at": 1797573070,
+"audioCodecs": [
+"DD+"
 ],
 "audioChannelCounts": [
 ""
@@ -2175557,6 +2176384,170 @@
 "digest": "9a05dd4eddd08339cbc5a5c235c039515c39991b8b136557c950afefe76c869d",
 "created_at": 1774746388,
 "updated_at": 1774746388,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "How to Rob a Bank",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/how-to-rob-a-bank/#dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000379806853703",
+"-1.998592654274975",
+"0.9982154841895409"
+],
+"a": [
+"1.9985934167011294",
+"-0.998594528617089"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000379806853703",
+"-1.998592654274975",
+"0.9982154841895409"
+],
+"a": [
+"1.9985934167011294",
+"-0.998594528617089"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000379806853703",
+"-1.998592654274975",
+"0.9982154841895409"
+],
+"a": [
+"1.9985934167011294",
+"-0.998594528617089"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000379806853703",
+"-1.998592654274975",
+"0.9982154841895409"
+],
+"a": [
+"1.9985934167011294",
+"-0.998594528617089"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 25.0,
+"gain": 6.5,
+"q": 2.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0003132219739672",
+"-1.999434727929882",
+"0.9991241825037401"
+],
+"a": [
+"1.999434727929882",
+"-0.9994374044777072"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 47.0,
+"gain": -1.2,
+"q": 2.8,
+"biquads": {
+"96000": {
+"b": [
+"0.9999240942799879",
+"-1.998814042116367",
+"0.9988994049170781"
+],
+"a": [
+"1.998814042116367",
+"-0.9988234991970659"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/H/How%20to%20Rob%20a%20Bank/How%20to%20Rob%20a%20Bank%20(2026)%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/H/How%20to%20Rob%20a%20Bank/How%20to%20Rob%20a%20Bank%20(2026)%20DD%2B%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "how to rob a bank",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+"theMovieDB": "1437511",
+"rating": "R",
+"runtime": "126",
+"genres": [
+"Action",
+"Crime",
+"Thriller"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "How to Rob a Bank (2026) BEQ DD+ Atmos",
+"digest": "8764fa29960f0b3690077b2e05efae82340615e175ff2e0d1aa224bf4a2db5ea",
+"created_at": 1797573070,
+"updated_at": 1797573070,
 "audioCodecs": [
 "DD+ Atmos"
 ],
@@ -2316371,6 +2317362,168 @@
 "filterAuthor": "human"
 },
 {
+"title": "Twisted",
+"year": "2026",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/twisted/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003041498537468",
+"-1.9989596998348271",
+"0.9986570767526609"
+],
+"a": [
+"1.99896015931126",
+"-0.9989607671299741"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003041498537468",
+"-1.9989596998348271",
+"0.9986570767526609"
+],
+"a": [
+"1.99896015931126",
+"-0.9989607671299741"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 16.0,
+"gain": -2.4,
+"q": 5.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999709762227356",
+"-1.9997584637301289",
+"0.9997885839981684"
+],
+"a": [
+"1.9997584637301289",
+"-0.999759560220904"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 28.0,
+"gain": 6.0,
+"q": 2.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0003227031124469",
+"-1.9993481641709814",
+"0.9990288183757206"
+],
+"a": [
+"1.9993481641709814",
+"-0.9993515214881675"
+]
+}
+}
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005697958862028",
+"-1.9978883179893954",
+"0.997324452748015"
+],
+"a": [
+"1.997890032845714",
+"-0.997892533777899"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 44.0,
+"gain": -2.2,
+"q": 2.2,
+"biquads": {
+"96000": {
+"b": [
+"0.9998339059119176",
+"-1.998507092190812",
+"0.9986814733262855"
+],
+"a": [
+"1.998507092190812",
+"-0.9985153792382031"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/Twisted/Twisted%20(2026)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/Twisted/Twisted%20(2026)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "twisted",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Two millennial scammers hit the jackpot by sub-leasing luxury New York apartments they don't own, but their lucrative scheme spirals out of control when they target a mysterious landlord who turns the scam back on them.",
+"theMovieDB": "1373198",
+"rating": "R",
+"runtime": "93",
+"genres": [
+"Horror",
+"Thriller"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Twisted (2026) BEQ DD+",
+"digest": "bc08097e1f84db6d4221568b1df23c81be741e9905ac85cd541ec4bbdc055bce",
+"created_at": 1797573070,
+"updated_at": 1797573070,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Twisters",
 "year": "2024",
 "audioTypes": [
@@ -2325631,6 +2326784,111 @@
 "updated_at": 1771203606,
 "audioCodecs": [
 "DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "Wildwood",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/wildwood/#dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003041498537468",
+"-1.9989596998348271",
+"0.9986570767526609"
+],
+"a": [
+"1.99896015931126",
+"-0.9989607671299741"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003041498537468",
+"-1.9989596998348271",
+"0.9986570767526609"
+],
+"a": [
+"1.99896015931126",
+"-0.9989607671299741"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 30.0,
+"gain": -0.5,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999811657742518",
+"-1.9993227630466972",
+"0.999345451287375"
+],
+"a": [
+"1.9993227630466972",
+"-0.9993266170616266"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/W/Wildwood/Wildwood%20(2026)%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/W/Wildwood/Wildwood%20(2026)%20DD%2B%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "wildwood",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+"theMovieDB": "791523",
+"rating": "PG-13",
+"runtime": "132",
+"genres": [
+"Animation",
+"Fantasy",
+"Adventure"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Wildwood (2026) BEQ DD+ Atmos",
+"digest": "9566955ada70ff2c42c1cdcc804d76387d625c30417364798fd0a8a2d82c2a23",
+"created_at": 1797573070,
+"updated_at": 1797573070,
+"audioCodecs": [
+"DD+ Atmos"
 ],
 "audioChannelCounts": [
 ""
@@ -2376060,6 +2377318,309 @@
 "digest": "e88dce08d353a152ee1da755e6ea72bfc5433250777fd8ea8ad1afcb93163697",
 "created_at": 1794363620,
 "updated_at": 1794363620,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "Nine Perfect Strangers",
+"year": "2021",
+"audioTypes": [
+"DD+"
+],
+"content_type": "TV",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/nine-perfect-strangers/#season-01",
+"filters": [
+{
+"type": "PeakingEQ",
+"freq": 20.0,
+"gain": 4.8,
+"q": 2.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001831090699618",
+"-1.9995019224518857",
+"0.9993205264294122"
+],
+"a": [
+"1.9995019224518857",
+"-0.999503635499374"
+]
+}
+}
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 7.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0004426919299572",
+"-1.9982151358979345",
+"0.9977764462728287"
+],
+"a": [
+"1.9982162431684063",
+"-0.9982180309323144"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 7.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0004426919299572",
+"-1.9982151358979345",
+"0.9977764462728287"
+],
+"a": [
+"1.9982162431684063",
+"-0.9982180309323144"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 7.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0004426919299572",
+"-1.9982151358979345",
+"0.9977764462728287"
+],
+"a": [
+"1.9982162431684063",
+"-0.9982180309323144"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 31.0,
+"gain": -6.0,
+"q": 2.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9996428616040035",
+"-1.9985639326187823",
+"0.9989251846848134"
+],
+"a": [
+"1.9985639326187823",
+"-0.9985680462888169"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.2,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000067620955594",
+"-1.9941592828797094",
+"0.9941262589221723"
+],
+"a": [
+"1.9941592828797094",
+"-0.9941938798777665"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/N/Nine%20Perfect%20Strangers/Nine%20Perfect%20Strangers%20S01E01-08%20(2021)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/N/Nine%20Perfect%20Strangers/Nine%20Perfect%20Strangers%20S01E01-08%20(2021)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"season": "01",
+"episode": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "nine perfect strangers",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Hulu",
+"overview": "At a boutique health-and-wellness resort that promises healing and transformation, nine stressed city dwellers try to get on a path to a better way of living. Watching over them during this 10-day retreat is the resort's director, Masha, a woman on a mission to reinvigorate their tired minds and bodies. However, these nine \"perfect\" strangers have no idea what is about to hit them.",
+"theMovieDB": "88989",
+"rating": "TV-MA",
+"genres": [
+"Drama",
+"Mystery"
+],
+"underlying": "Nine Perfect Strangers (2021) (Season 01) (Hulu) BEQ DD+",
+"digest": "4c0a3edcd53ad81974df796bd02c14304dbb880f662e782248ffb91b0e50ab60",
+"created_at": 1797573070,
+"updated_at": 1797573070,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "Nine Perfect Strangers",
+"year": "2021",
+"audioTypes": [
+"DD+"
+],
+"content_type": "TV",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/nine-perfect-strangers/#season-02",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": -4.1,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"0.9998967795287121",
+"-1.999018073771142",
+"0.9991216323882814"
+],
+"a": [
+"1.9990179717786787",
+"-0.9990185139094565"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0004747942464156",
+"-1.9982405413540658",
+"0.9977698663344062"
+],
+"a": [
+"1.9982417324356838",
+"-0.9982434694992033"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0004747942464156",
+"-1.9982405413540658",
+"0.9977698663344062"
+],
+"a": [
+"1.9982417324356838",
+"-0.9982434694992033"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 37.0,
+"gain": -2.0,
+"q": 2.6,
+"biquads": {
+"96000": {
+"b": [
+"0.9998925876058831",
+"-1.9989496356440088",
+"0.9990629093338853"
+],
+"a": [
+"1.9989496356440088",
+"-0.9989554969397684"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/N/Nine%20Perfect%20Strangers/Nine%20Perfect%20Strangers%20S02E01-08%20(2021)%20DD%2B5.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/N/Nine%20Perfect%20Strangers/Nine%20Perfect%20Strangers%20S02E01-08%20(2021)%20DD%2B5.1hm.jpg"
+],
+"warning": "",
+"season": "02",
+"episode": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "nine perfect strangers",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Hulu",
+"overview": "At a boutique health-and-wellness resort that promises healing and transformation, nine stressed city dwellers try to get on a path to a better way of living. Watching over them during this 10-day retreat is the resort's director, Masha, a woman on a mission to reinvigorate their tired minds and bodies. However, these nine \"perfect\" strangers have no idea what is about to hit them.",
+"theMovieDB": "88989",
+"rating": "TV-MA",
+"genres": [
+"Drama",
+"Mystery"
+],
+"underlying": "Nine Perfect Strangers (2021) (Season 02) (Hulu) BEQ DD+",
+"digest": "8bd63de328b938ee2fe7916f8d974934f9068f0e05ecb3aa0f073e9fb83e1911",
+"created_at": 1797573070,
+"updated_at": 1797573070,
 "audioCodecs": [
 "DD+"
 ],

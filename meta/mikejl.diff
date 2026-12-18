@@ -42,6 +42,7 @@
 "Movies/A/A Writer's Odyssey (2021) BEQ Atmos.xml",1749594764
 "Movies/A/Abigail (2024) BEQ Atmos.xml",1744325127
 "Movies/A/Abigail (2024) BEQ DD+ Atmos.xml",1741446662
+"Movies/A/Abominable (2019) BEQ DD+.xml",1797573070
 "Movies/A/Abraham Lincoln- Vampire Hunter (2012) BEQ DTS-HD MA 7.1.xml",1745681962
 "Movies/A/Abraham's Boys- A Dracula Story (2025) BEQ DD+.xml",1754618536
 "Movies/A/Abraham's Boys- A Dracula Story (2025) BEQ DTS-HD MA 5.1.xml",1794696693
@@ -70,6 +71,7 @@
 "Movies/A/Altered (2025) BEQ DD+ Atmos.xml",1782094366
 "Movies/A/Altered States (1980) BEQ DTS-HD MA 5.1.xml",1762792130
 "Movies/A/American Sniper (2014) (UHD) BEQ DD+ Atmos.xml",1759337415
+"Movies/A/An Interview with God (2018) BEQ DTS-HD MA 5.1.xml",1797573070
 "Movies/A/Anaconda (2025) BEQ Atmos.xml",1773272529
 "Movies/A/Anaconda (2025) BEQ DD+ Atmos.xml",1769881905
 "Movies/A/Anemone (2025) BEQ Atmos.xml",1768403751
@@ -483,8 +485,11 @@
 "Movies/G/Greenland 2- Migration (2026) BEQ DD+ Atmos.xml",1769524044
 "Movies/G/Grizzly Night (2026) (Paramount+) BEQ DD+.xml",1791170053
 "Movies/G/Guardians of the Galaxy (2014) BEQ Atmos.xml",1743654456
+"Movies/G/Guardians of the Galaxy (2014) BEQ DD+.xml",1797573070
 "Movies/G/Guardians of the Galaxy Vol. 2 (2017) BEQ Atmos.xml",1743698321
+"Movies/G/Guardians of the Galaxy Vol. 2 (2017) BEQ DD+.xml",1797573070
 "Movies/G/Guardians of the Galaxy Vol. 3 (2023) BEQ Atmos.xml",1745674099
+"Movies/G/Guardians of the Galaxy Vol. 3 (2023) BEQ DD+.xml",1797573070
 "Movies/G/Guarding Stars (2026) BEQ DD+ Atmos.xml",1795404465
 "Movies/G/Guarding Stars (2026) BEQ DD+.xml",1795022781
 "Movies/G/Guns & Moses (2025) BEQ DD+.xml",1765420931
@@ -547,6 +552,7 @@
 "Movies/H/How the Grinch Stole Christmas (2000) BEQ Atmos.xml",1763062356
 "Movies/H/How to Make a Killing (2026) BEQ Atmos.xml",1780757966
 "Movies/H/How to Make a Killing (2026) BEQ DD+ Atmos.xml",1774746388
+"Movies/H/How to Rob a Bank (2026) BEQ DD+ Atmos.xml",1797573070
 "Movies/H/How to Train Your Dragon (2025) (IMAX) BEQ Atmos.xml",1754616974
 "Movies/H/How to Train Your Dragon (2025) BEQ Atmos.xml",1756223309
 "Movies/H/Hungry (2026) BEQ DTS-HD MA 5.1.xml",1788563746
@@ -1396,6 +1402,7 @@
 "Movies/T/Truth & Treason (2025) BEQ DD+.xml",1766376198
 "Movies/T/Turbulence (2025) BEQ DD+.xml",1765640315
 "Movies/T/Twilight of the Warriors- Walled In (2024) BEQ Atmos.xml",1743360189
+"Movies/T/Twisted (2026) BEQ DD+.xml",1797573070
 "Movies/T/Twisters (2024) BEQ Atmos.xml",1745203380
 "Movies/T/Two Witches (2022) BEQ DTS-HD MA 5.1.xml",1755278446
 "Movies/U/UNABOMBER (2026) (Netflix) BEQ DD+ Atmos.xml",1790856448
@@ -1450,6 +1457,7 @@
 "Movies/W/Wicked- For Good (2025) BEQ DD+ Atmos.xml",1767136414
 "Movies/W/Wicker (2026) BEQ DD+.xml",1795625127
 "Movies/W/Wildcat (2025) BEQ DD+.xml",1771203606
+"Movies/W/Wildwood (2026) BEQ DD+ Atmos.xml",1797573070
 "Movies/W/Winnie-the-Pooh- Blood and Honey 2 (2024) BEQ DTS-HD MA 5.1.xml",1742909142
 "Movies/W/Wish Upon (2017) (Unrated) BEQ DTS-HD MA 5.1.xml",1762998246
 "Movies/W/Witchboard (2025) BEQ DD+.xml",1758331057
@@ -1763,6 +1771,8 @@
 "TV/S/SurrealEstate (2017) (Season 01) (Disney+) BEQ DD+.xml",1794363620
 "TV/S/SurrealEstate (2017) (Season 02) (Disney+) BEQ DD+.xml",1794363620
 "TV/S/SurrealEstate (2017) (Season 03) (Disney+) BEQ DD+.xml",1794363620
+"TV/T/Nine Perfect Strangers (2021) (Season 01) (Hulu) BEQ DD+.xml",1797573070
+"TV/T/Nine Perfect Strangers (2021) (Season 02) (Hulu) BEQ DD+.xml",1797573070
 "TV/T/Talamasca- The Secret Order (2025) (Season 01) BEQ DD+.xml",1763913792
 "TV/T/Teach You a Lesson (2026) (Season 01) (Netflix) BEQ DD+ Atmos.xml",1796495682
 "TV/T/Terminator- The Sarah Connor Chronicles (2008) (Season 01) BEQ DD+.xml",1795016504
