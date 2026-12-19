@@ -1972287,6 +1972287,303 @@
 "filterAuthor": "model"
 },
 {
+"title": "The SpongeBob Movie: Sponge on the Run",
+"year": "2020",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/the-spongebob-movie-sponge-on-the-run/#dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.01,
+"gain": 4.31,
+"q": 0.97,
+"biquads": {
+"96000": {
+"b": [
+"1.0000840302656564",
+"-1.999403118092761",
+"0.9993196377551723"
+],
+"a": [
+"1.9994032256489171",
+"-0.9994035604646722"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 16.9,
+"gain": 2.86,
+"q": 1.27,
+"biquads": {
+"96000": {
+"b": [
+"1.0000718474266352",
+"-1.9991969579156295",
+"0.9991265523271414"
+],
+"a": [
+"1.999197160170212",
+"-0.9991981974991937"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 35.57,
+"gain": 7.64,
+"q": 1.18,
+"biquads": {
+"96000": {
+"b": [
+"1.0004382282367545",
+"-1.9984118332211187",
+"0.9979820119893266"
+],
+"a": [
+"1.9984142924632522",
+"-0.998417780983948"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.28,
+"gain": 6.82,
+"q": 0.46,
+"biquads": {
+"96000": {
+"b": [
+"1.0007381676032159",
+"-1.9969287874082091",
+"0.9961949940314629"
+],
+"a": [
+"1.9969299771170694",
+"-0.9969319719258184"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 14.55,
+"gain": 2.44,
+"q": 1.85,
+"biquads": {
+"96000": {
+"b": [
+"1.0000362355165795",
+"-1.999519355735052",
+"0.9994841635901726"
+],
+"a": [
+"1.9995194834999714",
+"-0.9995202713418325"
+]
+}
+},
+"count": 1
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/The%20SpongeBob%20Movie%20-%20Sponge%20on%20the%20Run%20%282020%29%20%28%2B6.0%20gain%29%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/The%20SpongeBob%20Movie%20-%20Sponge%20on%20the%20Run%20%282020%29%20%28%2B6.0%20gain%29%20DD%2B%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "6.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1818#post-65118649",
+"sortTitle": "the spongebob movie: sponge on the run",
+"edition": "",
+"note": "Dialnorm Compensation: 5dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "When his best friend Gary is suddenly snatched away, SpongeBob takes Patrick on a madcap mission far beyond Bikini Bottom to save their pink-shelled pal.",
+"theMovieDB": "400160",
+"rating": "PG",
+"runtime": "95",
+"genres": [
+"Adventure",
+"Animation",
+"Comedy",
+"Family",
+"Fantasy"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "The SpongeBob Movie - Sponge on the Run (2020) (+6.0 gain) BEQ DD+ Atmos remixmark",
+"digest": "b90868332ea51d0dfac7806f494e368ac36a182692915f239418ef19c0548ebc",
+"created_at": 1797683143,
+"updated_at": 1797683143,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
+"title": "The SpongeBob Movie: Sponge on the Run",
+"year": "2020",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/the-spongebob-movie-sponge-on-the-run/#dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 11.0,
+"gain": 5.6,
+"q": 0.9,
+"biquads": {
+"96000": {
+"b": [
+"1.0001295354048567",
+"-1.999318824883427",
+"0.9991900047235456"
+],
+"a": [
+"1.9993189948229653",
+"-0.9993193701888644"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 11.0,
+"gain": 5.6,
+"q": 0.9,
+"biquads": {
+"96000": {
+"b": [
+"1.0001295354048567",
+"-1.999318824883427",
+"0.9991900047235456"
+],
+"a": [
+"1.9993189948229653",
+"-0.9993193701888644"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 31.0,
+"gain": 6.4,
+"q": 0.7,
+"biquads": {
+"96000": {
+"b": [
+"1.0005370748066154",
+"-1.99758764799459",
+"0.9970565163483606"
+],
+"a": [
+"1.997589197287081",
+"-0.9975920418624854"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 31.0,
+"gain": 6.4,
+"q": 0.7,
+"biquads": {
+"96000": {
+"b": [
+"1.0005370748066154",
+"-1.99758764799459",
+"0.9970565163483606"
+],
+"a": [
+"1.997589197287081",
+"-0.9975920418624854"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 60.0,
+"gain": -0.8,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999397386085357",
+"-1.9986148435280415",
+"0.9986905155949776"
+],
+"a": [
+"1.9986148435280415",
+"-0.9986302542035133"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/The%20SpongeBob%20Movie%20Sponge%20on%20the%20Run%20(2020)%20(%2B7.5%20gain)%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/The%20SpongeBob%20Movie%20Sponge%20on%20the%20Run%20(2020)%20(%2B7.5%20gain)%20DD%2B%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "7.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1661?post_id=64238864#post-64238864",
+"sortTitle": "spongebob movie: sponge on the run",
+"edition": "",
+"note": "Dialnorm Compenstion: 5dB",
+"language": "English",
+"source": "Disc",
+"overview": "When his best friend Gary is suddenly snatched away, SpongeBob takes Patrick on a madcap mission far beyond Bikini Bottom to save their pink-shelled pal.",
+"theMovieDB": "400160",
+"rating": "PG",
+"runtime": "95",
+"genres": [
+"Family",
+"Comedy",
+"Adventure",
+"Animation"
+],
+"altTitle": "",
+"collection": {
+"id": "275402",
+"name": "SpongeBob Collection"
+},
+"underlying": "The SpongeBob Movie- Sponge on the Run (2020) (+7.5 gain) BEQ DD+ Atmos remixmark",
+"digest": "0ba803875b373550c0959b12f379be3c17e7e6493c36a1d40013d45497572d2b",
+"created_at": 1759758435,
+"updated_at": 1759758435,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "The SpongeBob Movie: Search for SquarePants",
 "year": "2025",
 "audioTypes": [
@@ -1972468,155 +1972765,6 @@
 "digest": "974e8ba5a7cd729525325928e4bed8e93fe682bd69d046e5aac9533495412509",
 "created_at": 1768922222,
 "updated_at": 1768922222,
-"audioCodecs": [
-"DD+ Atmos"
-],
-"audioChannelCounts": [
-""
-],
-"filterAuthor": "human"
-},
-{
-"title": "The SpongeBob Movie: Sponge on the Run",
-"year": "2020",
-"audioTypes": [
-"DD+ Atmos"
-],
-"content_type": "film",
-"author": "remixmark",
-"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/the-spongebob-movie-sponge-on-the-run/#dd-atmos",
-"filters": [
-{
-"type": "LowShelf",
-"freq": 11.0,
-"gain": 5.6,
-"q": 0.9,
-"biquads": {
-"96000": {
-"b": [
-"1.0001295354048567",
-"-1.999318824883427",
-"0.9991900047235456"
-],
-"a": [
-"1.9993189948229653",
-"-0.9993193701888644"
-]
-}
-},
-"count": 1
-},
-{
-"type": "LowShelf",
-"freq": 11.0,
-"gain": 5.6,
-"q": 0.9,
-"biquads": {
-"96000": {
-"b": [
-"1.0001295354048567",
-"-1.999318824883427",
-"0.9991900047235456"
-],
-"a": [
-"1.9993189948229653",
-"-0.9993193701888644"
-]
-}
-},
-"count": 1
-},
-{
-"type": "LowShelf",
-"freq": 31.0,
-"gain": 6.4,
-"q": 0.7,
-"biquads": {
-"96000": {
-"b": [
-"1.0005370748066154",
-"-1.99758764799459",
-"0.9970565163483606"
-],
-"a": [
-"1.997589197287081",
-"-0.9975920418624854"
-]
-}
-},
-"count": 1
-},
-{
-"type": "LowShelf",
-"freq": 31.0,
-"gain": 6.4,
-"q": 0.7,
-"biquads": {
-"96000": {
-"b": [
-"1.0005370748066154",
-"-1.99758764799459",
-"0.9970565163483606"
-],
-"a": [
-"1.997589197287081",
-"-0.9975920418624854"
-]
-}
-},
-"count": 1
-},
-{
-"type": "PeakingEQ",
-"freq": 60.0,
-"gain": -0.8,
-"q": 3.0,
-"biquads": {
-"96000": {
-"b": [
-"0.9999397386085357",
-"-1.9986148435280415",
-"0.9986905155949776"
-],
-"a": [
-"1.9986148435280415",
-"-0.9986302542035133"
-]
-}
-}
-}
-],
-"images": [
-"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/The%20SpongeBob%20Movie%20Sponge%20on%20the%20Run%20(2020)%20(%2B7.5%20gain)%20DD%2B%20Atmos.jpg",
-"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/The%20SpongeBob%20Movie%20Sponge%20on%20the%20Run%20(2020)%20(%2B7.5%20gain)%20DD%2B%20Atmos%20Peak%20Spectrum.jpg"
-],
-"warning": "",
-"mv": "7.5",
-"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1661?post_id=64238864#post-64238864",
-"sortTitle": "spongebob movie: sponge on the run",
-"edition": "",
-"note": "Dialnorm Compenstion: 5dB",
-"language": "English",
-"source": "Disc",
-"overview": "When his best friend Gary is suddenly snatched away, SpongeBob takes Patrick on a madcap mission far beyond Bikini Bottom to save their pink-shelled pal.",
-"theMovieDB": "400160",
-"rating": "PG",
-"runtime": "95",
-"genres": [
-"Family",
-"Comedy",
-"Adventure",
-"Animation"
-],
-"altTitle": "",
-"collection": {
-"id": "275402",
-"name": "SpongeBob Collection"
-},
-"underlying": "The SpongeBob Movie- Sponge on the Run (2020) (+7.5 gain) BEQ DD+ Atmos remixmark",
-"digest": "0ba803875b373550c0959b12f379be3c17e7e6493c36a1d40013d45497572d2b",
-"created_at": 1759758435,
-"updated_at": 1759758435,
 "audioCodecs": [
 "DD+ Atmos"
 ],
