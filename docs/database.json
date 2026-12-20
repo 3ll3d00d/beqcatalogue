@@ -1983028,6 +1983028,213 @@
 "filterAuthor": "human"
 },
 {
+"title": "Trolls Band Together",
+"year": "2023",
+"audioTypes": [
+"Atmos"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/trolls-band-together/#atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 15.9,
+"gain": 8.5,
+"q": 1.28,
+"biquads": {
+"96000": {
+"b": [
+"1.0002011043156007",
+"-1.9993624183315999",
+"0.9991630799453233"
+],
+"a": [
+"1.9993629694451152",
+"-0.9993636331474087"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.9,
+"gain": 8.5,
+"q": 1.28,
+"biquads": {
+"96000": {
+"b": [
+"1.0002011043156007",
+"-1.9993624183315999",
+"0.9991630799453233"
+],
+"a": [
+"1.9993629694451152",
+"-0.9993636331474087"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.0,
+"gain": 4.63,
+"q": 0.96,
+"biquads": {
+"96000": {
+"b": [
+"1.000237126671858",
+"-1.9984467633986172",
+"0.9982134139893244"
+],
+"a": [
+"1.998447543755813",
+"-0.9984497603039866"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.0,
+"gain": 4.63,
+"q": 0.96,
+"biquads": {
+"96000": {
+"b": [
+"1.000237126671858",
+"-1.9984467633986172",
+"0.9982134139893244"
+],
+"a": [
+"1.998447543755813",
+"-0.9984497603039866"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.0,
+"gain": 4.63,
+"q": 0.96,
+"biquads": {
+"96000": {
+"b": [
+"1.000237126671858",
+"-1.9984467633986172",
+"0.9982134139893244"
+],
+"a": [
+"1.998447543755813",
+"-0.9984497603039866"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 17.96,
+"gain": -0.02,
+"q": 0.53,
+"biquads": {
+"96000": {
+"b": [
+"0.9999987239033034",
+"-1.9977819174372782",
+"0.9977845721656973"
+],
+"a": [
+"1.997781915848241",
+"-0.9977832976580375"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 30.06,
+"gain": 7.82,
+"q": 8.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001144736405503",
+"-1.999839355820599",
+"0.9997287526262817"
+],
+"a": [
+"1.999839355820599",
+"-0.9998432262668318"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 53.06,
+"gain": 1.95,
+"q": 1.33,
+"biquads": {
+"96000": {
+"b": [
+"1.000293372119502",
+"-1.9976568219084874",
+"0.9973754958436968"
+],
+"a": [
+"1.9976568219084874",
+"-0.9976688679631988"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Trolls%20Band%20Together%20%282023%29%20%28%2B6.5%20gain%29%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Trolls%20Band%20Together%20%282023%29%20%28%2B6.5%20gain%29%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "6.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1818#post-65121587",
+"sortTitle": "trolls band together",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "When Branch's brother, Floyd, is kidnapped for his musical talents by a pair of nefarious pop-star villains, Branch and Poppy embark on a harrowing and emotional journey to reunite the other brothers and rescue Floyd from a fate even worse than pop-culture obscurity.",
+"theMovieDB": "901362",
+"rating": "PG",
+"runtime": "91",
+"genres": [
+"Animation",
+"Family",
+"Music",
+"Fantasy",
+"Comedy",
+"Adventure"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Trolls Band Together (2023) (+6.5 gain) BEQ Atmos remixmark",
+"digest": "30589401aebd14b9bb39a17b88e717a71de70ba491d4a14494ee79bfbc8a2133",
+"created_at": 1797773264,
+"updated_at": 1797773264,
+"audioCodecs": [
+"Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
 "title": "Troy",
 "year": "2004",
 "audioTypes": [
