@@ -2002983,6 +2002983,226 @@
 "filterAuthor": "model"
 },
 {
+"title": "Blue Planet III",
+"year": "2026",
+"audioTypes": [
+"Atmos"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/blue-planet-iii/#season-01e03",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 14.02,
+"gain": 7.32,
+"q": 1.04,
+"biquads": {
+"96000": {
+"b": [
+"1.0001873857679282",
+"-1.999284638594242",
+"0.999098535623893"
+],
+"a": [
+"1.9992850038537844",
+"-0.9992855561322781"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 14.02,
+"gain": 7.32,
+"q": 1.04,
+"biquads": {
+"96000": {
+"b": [
+"1.0001873857679282",
+"-1.999284638594242",
+"0.999098535623893"
+],
+"a": [
+"1.9992850038537844",
+"-0.9992855561322781"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 32.98,
+"gain": 1.66,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0000795223878423",
+"-1.9984136306666742",
+"0.9983392306949425"
+],
+"a": [
+"1.9984140762196791",
+"-0.9984183075297794"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 32.98,
+"gain": 1.66,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0000795223878423",
+"-1.9984136306666742",
+"0.9983392306949425"
+],
+"a": [
+"1.9984140762196791",
+"-0.9984183075297794"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 32.98,
+"gain": 1.66,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0000795223878423",
+"-1.9984136306666742",
+"0.9983392306949425"
+],
+"a": [
+"1.9984140762196791",
+"-0.9984183075297794"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.8,
+"gain": -6.59,
+"q": 1.2,
+"biquads": {
+"96000": {
+"b": [
+"0.999731165757988",
+"-1.9982973208793027",
+"0.9985681046840336"
+],
+"a": [
+"1.9982962140130358",
+"-0.9983003773082882"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 30.01,
+"gain": 8.0,
+"q": 8.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001170954179173",
+"-1.9998412426614949",
+"0.9997280048284019"
+],
+"a": [
+"1.9998412426614949",
+"-0.9998451002463191"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 49.68,
+"gain": 0.37,
+"q": 0.96,
+"biquads": {
+"96000": {
+"b": [
+"1.0000720259663185",
+"-1.9966792860804343",
+"0.9966178151733527"
+],
+"a": [
+"1.9966792860804343",
+"-0.996689841139671"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 17.58,
+"gain": -0.13,
+"q": 6.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999985650482099",
+"-1.9998054864221844",
+"0.9998082451454279"
+],
+"a": [
+"1.9998054864221844",
+"-0.9998068101936378"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Blue%20Planet%20III%20%282026%29%20%28Season%20S01E03%29%20%28%2B5.5%20gain%29%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Blue%20Planet%20III%20%282026%29%20%28Season%20S01E03%29%20%28%2B5.5%20gain%29%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "01E03",
+"episode": "",
+"mv": "5.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1818#post-65120583",
+"sortTitle": "blue planet iii",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "The third series of this nature documentary uses the very latest in underwater filming techniques to reveal brand new and untold stories from magical underwater worlds focusing on five major underwater habitats: the tropical seas, temperate seas, polar seas, high seas and deep seas. Venture deeper beneath the waves. David Attenborough reveals ocean life more surprising, more intelligent and more precious than we ever realised.",
+"theMovieDB": "208929",
+"rating": "",
+"genres": [
+"Documentary"
+],
+"underlying": "Blue Planet III (2026) (Season S01E03) (+5.5 gain) BEQ Atmos remixmark",
+"digest": "b6aeb792fb19007dcd2efff34b01bbc634d86572905371d4061b16ce44769fc2",
+"created_at": 1797730716,
+"updated_at": 1797730716,
+"audioCodecs": [
+"Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
 "title": "Cape Fear",
 "year": "2026",
 "audioTypes": [
