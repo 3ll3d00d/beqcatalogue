@@ -2,6 +2,28 @@
 
 * Author: remixmark
 
+## Season 01
+
+* Atmos
+
+
+**MV Adjustment:** +5.0 dB
+
+AI Created
+{ data-search-exclude }
+
+* [Forum Post](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1818#post-65120835)
+
+* [Compare across authors](../compare/index.md?t=TV-blue-planet-iii_208929)
+
+* Production Year: 2026
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Blue%20Planet%20III%20%282026%29%20%28Season%20S01%29%20%28%2B0.0%20gain%29%20Atmos%20%28Revision%20801b3cd8140b%29.jpg)
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Blue%20Planet%20III%20%282026%29%20%28Season%20S01%29%20%28%2B0.0%20gain%29%20Atmos%20Peak%20Spectrum%20%28Revision%20801b3cd8140b%29.jpg)
+
 ## Season 01E01
 
 * AAC 2.0
