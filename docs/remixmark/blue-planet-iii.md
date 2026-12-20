@@ -156,3 +156,69 @@ AI Created
 
 ![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Blue%20Planet%20III%20%282026%29%20%28Season%20S01E03%29%20%28%2B5.5%20gain%29%20Atmos%20Peak%20Spectrum.jpg)
 
+## Season 01E04
+
+* Atmos
+
+
+**MV Adjustment:** +5.0 dB
+
+AI Created
+{ data-search-exclude }
+
+* [Forum Post](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1818#post-65120583)
+
+* [Compare across authors](../compare/index.md?t=TV-blue-planet-iii_208929)
+
+* Production Year: 2026
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Blue%20Planet%20III%20%282026%29%20%28Season%20S01E04%29%20%28%2B5.0%20gain%29%20Atmos.jpg)
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Blue%20Planet%20III%20%282026%29%20%28Season%20S01E04%29%20%28%2B5.0%20gain%29%20Atmos%20Peak%20Spectrum.jpg)
+
+## Season 01E05
+
+* Atmos
+
+
+**MV Adjustment:** +5.0 dB
+
+AI Created
+{ data-search-exclude }
+
+* [Forum Post](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1818#post-65120583)
+
+* [Compare across authors](../compare/index.md?t=TV-blue-planet-iii_208929)
+
+* Production Year: 2026
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Blue%20Planet%20III%20%282026%29%20%28Season%20S01E05%29%20%28%2B5.0%20gain%29%20Atmos.jpg)
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Blue%20Planet%20III%20%282026%29%20%28Season%20S01E05%29%20%28%2B5.0%20gain%29%20Atmos%20Peak%20Spectrum.jpg)
+
+## Season 01E06
+
+* Atmos
+
+
+**MV Adjustment:** +5.0 dB
+
+AI Created
+{ data-search-exclude }
+
+* [Forum Post](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1818#post-65120583)
+
+* [Compare across authors](../compare/index.md?t=TV-blue-planet-iii_208929)
+
+* Production Year: 2026
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Blue%20Planet%20III%20%282026%29%20%28Season%20S01E06%29%20%28%2B5.0%20gain%29%20Atmos.jpg)
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Blue%20Planet%20III%20%282026%29%20%28Season%20S01E06%29%20%28%2B5.0%20gain%29%20Atmos%20Peak%20Spectrum.jpg)
+

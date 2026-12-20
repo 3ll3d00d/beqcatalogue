@@ -2003203,6 +2003203,431 @@
 "filterAuthor": "model"
 },
 {
+"title": "Blue Planet III",
+"year": "2026",
+"audioTypes": [
+"Atmos"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/blue-planet-iii/#season-01e04",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 5.65,
+"q": 0.8,
+"biquads": {
+"96000": {
+"b": [
+"1.0001336548287207",
+"-1.9993044563290276",
+"0.9991713943113762"
+],
+"a": [
+"1.9993045980716053",
+"-0.9993049073975192"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.17,
+"gain": 5.65,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0002155714121914",
+"-1.9988777292479936",
+"0.998666216953113"
+],
+"a": [
+"1.9988786997928787",
+"-0.9988808178204189"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 47.22,
+"gain": 1.31,
+"q": 1.99,
+"biquads": {
+"96000": {
+"b": [
+"1.0001171404121423",
+"-1.9985512651377881",
+"0.9984436692933233"
+],
+"a": [
+"1.9985512651377881",
+"-0.9985608097054657"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Blue%20Planet%20III%20%282026%29%20%28Season%20S01E04%29%20%28%2B5.0%20gain%29%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Blue%20Planet%20III%20%282026%29%20%28Season%20S01E04%29%20%28%2B5.0%20gain%29%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "01E04",
+"episode": "",
+"mv": "5.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1818#post-65120583",
+"sortTitle": "blue planet iii",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "The third series of this nature documentary uses the very latest in underwater filming techniques to reveal brand new and untold stories from magical underwater worlds focusing on five major underwater habitats: the tropical seas, temperate seas, polar seas, high seas and deep seas. Venture deeper beneath the waves. David Attenborough reveals ocean life more surprising, more intelligent and more precious than we ever realised.",
+"theMovieDB": "208929",
+"rating": "",
+"genres": [
+"Documentary"
+],
+"underlying": "Blue Planet III (2026) (Season S01E04) (+5.0 gain) BEQ Atmos remixmark",
+"digest": "3352c1fcb1736d2dd87a908a9d4c60cbcfcf53bfb608473781b0c08160a1a840",
+"created_at": 1797731442,
+"updated_at": 1797731442,
+"audioCodecs": [
+"Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
+"title": "Blue Planet III",
+"year": "2026",
+"audioTypes": [
+"Atmos"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/blue-planet-iii/#season-01e05",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 16.55,
+"gain": 4.51,
+"q": 1.29,
+"biquads": {
+"96000": {
+"b": [
+"1.0001094181864407",
+"-1.999261593429372",
+"0.9991536958014705"
+],
+"a": [
+"1.9992619013601478",
+"-0.999262806057136"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 16.55,
+"gain": 4.51,
+"q": 1.29,
+"biquads": {
+"96000": {
+"b": [
+"1.0001094181864407",
+"-1.999261593429372",
+"0.9991536958014705"
+],
+"a": [
+"1.9992619013601478",
+"-0.999262806057136"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 31.72,
+"gain": 2.11,
+"q": 1.29,
+"biquads": {
+"96000": {
+"b": [
+"1.0000979855112306",
+"-1.998482281028387",
+"0.9983891585228126"
+],
+"a": [
+"1.99848280542545",
+"-0.9984866196369803"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 31.72,
+"gain": 2.11,
+"q": 1.29,
+"biquads": {
+"96000": {
+"b": [
+"1.0000979855112306",
+"-1.998482281028387",
+"0.9983891585228126"
+],
+"a": [
+"1.99848280542545",
+"-0.9984866196369803"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 18.73,
+"gain": -8.05,
+"q": 0.68,
+"biquads": {
+"96000": {
+"b": [
+"0.9995786761110491",
+"-1.9977281091334977",
+"0.9981503774081905"
+],
+"a": [
+"1.9977273883841025",
+"-0.9977297742686345"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 27.65,
+"gain": -1.35,
+"q": 6.03,
+"biquads": {
+"96000": {
+"b": [
+"0.9999766577722881",
+"-1.9996724114890598",
+"0.9996990281564464"
+],
+"a": [
+"1.9996724114890598",
+"-0.9996756859287345"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 47.53,
+"gain": 1.92,
+"q": 1.22,
+"biquads": {
+"96000": {
+"b": [
+"1.0002820727948405",
+"-1.9977098843587948",
+"0.9974374777928094"
+],
+"a": [
+"1.9977098843587948",
+"-0.9977195505876496"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 20.51,
+"gain": -0.28,
+"q": 6.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999963941630969",
+"-1.9997708594397992",
+"0.9997762670458966"
+],
+"a": [
+"1.9997708594397992",
+"-0.9997726612089938"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Blue%20Planet%20III%20%282026%29%20%28Season%20S01E05%29%20%28%2B5.0%20gain%29%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Blue%20Planet%20III%20%282026%29%20%28Season%20S01E05%29%20%28%2B5.0%20gain%29%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "01E05",
+"episode": "",
+"mv": "5.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1818#post-65120583",
+"sortTitle": "blue planet iii",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "The third series of this nature documentary uses the very latest in underwater filming techniques to reveal brand new and untold stories from magical underwater worlds focusing on five major underwater habitats: the tropical seas, temperate seas, polar seas, high seas and deep seas. Venture deeper beneath the waves. David Attenborough reveals ocean life more surprising, more intelligent and more precious than we ever realised.",
+"theMovieDB": "208929",
+"rating": "",
+"genres": [
+"Documentary"
+],
+"underlying": "Blue Planet III (2026) (Season S01E05) (+5.0 gain) BEQ Atmos remixmark",
+"digest": "742135c3a7b8b3d91dc4ad622e8e51747bf3742ce97162d4ecf45d5deca25ac7",
+"created_at": 1797731503,
+"updated_at": 1797731503,
+"audioCodecs": [
+"Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
+"title": "Blue Planet III",
+"year": "2026",
+"audioTypes": [
+"Atmos"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/blue-planet-iii/#season-01e06",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 11.86,
+"gain": 8.66,
+"q": 0.88,
+"biquads": {
+"96000": {
+"b": [
+"1.000222227848606",
+"-1.9993120765974097",
+"0.9990908403508029"
+],
+"a": [
+"1.999312389458947",
+"-0.9993127553378713"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 16.29,
+"gain": 6.23,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001480087237193",
+"-1.9993135185736635",
+"0.999167136374428"
+],
+"a": [
+"1.999313934890655",
+"-0.9993147287811552"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 41.02,
+"gain": 1.67,
+"q": 1.29,
+"biquads": {
+"96000": {
+"b": [
+"1.0001003220174212",
+"-1.998011199564926",
+"0.9979188048948665"
+],
+"a": [
+"1.9980118928610557",
+"-0.9980184336161572"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 86.27,
+"gain": 0.82,
+"q": 0.55,
+"biquads": {
+"96000": {
+"b": [
+"1.0002418569925393",
+"-1.9899916601513115",
+"0.9897830587033356"
+],
+"a": [
+"1.9899931580928998",
+"-0.9900234177542867"
+]
+}
+},
+"count": 1
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Blue%20Planet%20III%20%282026%29%20%28Season%20S01E06%29%20%28%2B5.0%20gain%29%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Blue%20Planet%20III%20%282026%29%20%28Season%20S01E06%29%20%28%2B5.0%20gain%29%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "01E06",
+"episode": "",
+"mv": "5.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1818#post-65120583",
+"sortTitle": "blue planet iii",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "The third series of this nature documentary uses the very latest in underwater filming techniques to reveal brand new and untold stories from magical underwater worlds focusing on five major underwater habitats: the tropical seas, temperate seas, polar seas, high seas and deep seas. Venture deeper beneath the waves. David Attenborough reveals ocean life more surprising, more intelligent and more precious than we ever realised.",
+"theMovieDB": "208929",
+"rating": "",
+"genres": [
+"Documentary"
+],
+"underlying": "Blue Planet III (2026) (Season S01E06) (+5.0 gain) BEQ Atmos remixmark",
+"digest": "457108fda959a951f7b1fa36dc2bc5befe9ec10205f2afc9dc1ff386f3f28030",
+"created_at": 1797731564,
+"updated_at": 1797731564,
+"audioCodecs": [
+"Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
 "title": "Cape Fear",
 "year": "2026",
 "audioTypes": [
