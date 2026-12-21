@@ -23,14 +23,14 @@
     200.0
    ],
    "description": "Custom biquads stored as float32 at a 96 kHz internal DSP rate (e.g. miniDSP 2x4 HD)",
-   "entries": 13308,
+   "entries": 13309,
    "file": "float32-96k.json",
    "id": "float32-96k",
    "label": "float32 @ 96 kHz",
    "margin_db": 0.5,
    "rate": 96000,
    "revision": 2,
-   "sha256": "bd4fb9b432dc0396467b8386cea9a6b5da6bb7a51897cd3fe997e7009c192510",
+   "sha256": "69f544d96d6b4c90fb93c2aab21dc778a0fbd4145fa2b8da0801a022d8e7a198",
    "storage": "float32",
    "transport": "float32"
   }
