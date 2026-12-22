@@ -1892166,6 +1892166,150 @@
 "filterAuthor": "model"
 },
 {
+"title": "Jackass Presents: Bad Grandpa",
+"year": "2013",
+"audioTypes": [
+"DD+ 5.1"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/jackass-presents-bad-grandpa/#dd-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 5.53,
+"q": 0.76,
+"biquads": {
+"96000": {
+"b": [
+"1.000137669360448",
+"-1.9992653563544636",
+"0.9991282757126876"
+],
+"a": [
+"1.999265494981816",
+"-0.9992658064457831"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 41.95,
+"gain": 10.62,
+"q": 1.22,
+"biquads": {
+"96000": {
+"b": [
+"1.0007005409310894",
+"-1.9983345947783258",
+"0.9976479348699925"
+],
+"a": [
+"1.9983394917105186",
+"-0.9983435788688888"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.41,
+"gain": 4.8,
+"q": 1.9,
+"biquads": {
+"96000": {
+"b": [
+"1.0001264551293725",
+"-1.9992048510456635",
+"0.9990823330668088"
+],
+"a": [
+"1.9992056868240988",
+"-0.999207952417746"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 92.3,
+"gain": 2.9,
+"q": 0.61,
+"biquads": {
+"96000": {
+"b": [
+"1.0008268668527214",
+"-1.9908942623375938",
+"0.9901103240325195"
+],
+"a": [
+"1.9909003551131634",
+"-0.9909310981096712"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.24,
+"gain": 0.01,
+"q": 0.99,
+"biquads": {
+"96000": {
+"b": [
+"1.0000001949127268",
+"-1.9993229985915169",
+"0.9993232529620439"
+],
+"a": [
+"1.9993229988499968",
+"-0.9993234476162911"
+]
+}
+},
+"count": 1
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Jackass%20Presents%20-%20Bad%20Grandpa%20%282013%29%20%28%2B6.5%20gain%29%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Jackass%20Presents%20-%20Bad%20Grandpa%20%282013%29%20%28%2B6.5%20gain%29%20DD%2B%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "6.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1818#post-65127819",
+"sortTitle": "jackass presents: bad grandpa",
+"edition": "",
+"note": "Dialnorm Compensation: 4dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "86-year-old Irving Zisman is on a journey across America with the most unlikely companion: his 8 year-old grandson, Billy.",
+"theMovieDB": "208134",
+"rating": "R",
+"runtime": "92",
+"genres": [
+"Comedy"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Jackass Presents - Bad Grandpa (2013) (+6.5 gain) BEQ DD+ 5.1 remixmark",
+"digest": "590efbc2ac486ff0e757c06f6af579c03a910050204abe1942bced60264d7540",
+"created_at": 1797946678,
+"updated_at": 1797946678,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
 "title": "Jackpot!",
 "year": "2024",
 "audioTypes": [
