@@ -1828897,6 +1828897,207 @@
 "filterAuthor": "model"
 },
 {
+"title": "A Bad Moms Christmas",
+"year": "2017",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/a-bad-moms-christmas/#dts-hd-ma-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 17.22,
+"gain": 5.57,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001397403151755",
+"-1.9992603981219157",
+"0.9991224075455094"
+],
+"a": [
+"1.9992608122647724",
+"-0.9992617337178281"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 17.22,
+"gain": 5.57,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001397403151755",
+"-1.9992603981219157",
+"0.9991224075455094"
+],
+"a": [
+"1.9992608122647724",
+"-0.9992617337178281"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 38.72,
+"gain": 5.75,
+"q": 0.72,
+"biquads": {
+"96000": {
+"b": [
+"1.0005853839534091",
+"-1.9970147919703214",
+"0.9964383367674581"
+],
+"a": [
+"1.9970169535218751",
+"-0.9970215591693135"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 38.72,
+"gain": 5.75,
+"q": 0.72,
+"biquads": {
+"96000": {
+"b": [
+"1.0005853839534091",
+"-1.9970147919703214",
+"0.9964383367674581"
+],
+"a": [
+"1.9970169535218751",
+"-0.9970215591693135"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 18.53,
+"gain": -9.13,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9996774704634063",
+"-1.9984222853935092",
+"0.9987456838416702"
+],
+"a": [
+"1.9984214769224053",
+"-0.99842396277618"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 28.13,
+"gain": -6.48,
+"q": 8.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999121642164449",
+"-1.999662480823386",
+"0.9997537057043451"
+],
+"a": [
+"1.999662480823386",
+"-0.99966586992079"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 46.66,
+"gain": -3.12,
+"q": 1.92,
+"biquads": {
+"96000": {
+"b": [
+"0.999713066714299",
+"-1.998088998755967",
+"0.9983852494099124"
+],
+"a": [
+"1.998088998755967",
+"-0.9980983161242114"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 15.62,
+"gain": -0.31,
+"q": 6.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999969595272471",
+"-1.999825514375854",
+"0.9998295999095763"
+],
+"a": [
+"1.999825514375854",
+"-0.9998265594368233"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/A%20Bad%20Moms%20Christmas%20%282017%29%20%28%2B3.0%20gain%29%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/A%20Bad%20Moms%20Christmas%20%282017%29%20%28%2B3.0%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "3.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1818#post-65129543",
+"sortTitle": "a bad moms christmas",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "Amy, Kiki and Carla \u2013 three under-appreciated and over-burdened women \u2013 rebel against the challenges and expectations of the Super Bowl for mothers: Christmas. And if creating a more perfect holiday for their families wasn\u2019t hard enough, they have to do all of that while hosting and entertaining their own mothers.",
+"theMovieDB": "431530",
+"rating": "R",
+"runtime": "104",
+"genres": [
+"Comedy"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "A Bad Moms Christmas (2017) (+3.0 gain) BEQ DTS-HD MA 5.1 remixmark",
+"digest": "c56c8e737597dbee85153c5e69e92a68be5a1c7b2cd88f2aacb09225f0f2672a",
+"created_at": 1797980155,
+"updated_at": 1797980155,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
 "title": "A Christmas Carol",
 "year": "2009",
 "audioTypes": [
