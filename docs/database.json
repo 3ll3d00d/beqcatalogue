@@ -1966902,6 +1966902,151 @@
 "filterAuthor": "human"
 },
 {
+"title": "The Only Living Pickpocket in New York",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/the-only-living-pickpocket-in-new-york/#dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 26.46,
+"gain": 6.58,
+"q": 0.8,
+"biquads": {
+"96000": {
+"b": [
+"1.0004126447741748",
+"-1.9982071299251725",
+"0.997798861461739"
+],
+"a": [
+"1.9982082922440234",
+"-0.9982103439170629"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.46,
+"gain": 6.58,
+"q": 0.8,
+"biquads": {
+"96000": {
+"b": [
+"1.0004126447741748",
+"-1.9982071299251725",
+"0.997798861461739"
+],
+"a": [
+"1.9982082922440234",
+"-0.9982103439170629"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.46,
+"gain": 6.58,
+"q": 0.8,
+"biquads": {
+"96000": {
+"b": [
+"1.0004126447741748",
+"-1.9982071299251725",
+"0.997798861461739"
+],
+"a": [
+"1.9982082922440234",
+"-0.9982103439170629"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.46,
+"gain": 7.66,
+"q": 0.7,
+"biquads": {
+"96000": {
+"b": [
+"1.0005500165705",
+"-1.9980141784804035",
+"0.9974688184810591"
+],
+"a": [
+"1.9980155428565092",
+"-0.9980174706754531"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 60.0,
+"gain": -0.12,
+"q": 0.9,
+"biquads": {
+"96000": {
+"b": [
+"0.9999699251371894",
+"-1.9956006861323132",
+"0.9956461484293984"
+],
+"a": [
+"1.9956006861323132",
+"-0.9956160735665878"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/The%20Only%20Living%20Pickpocket%20in%20New%20York%20%282026%29%20%28%2B5.5%20gain%29%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/The%20Only%20Living%20Pickpocket%20in%20New%20York%20%282026%29%20%28%2B5.5%20gain%29%20DD%2B%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "5.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1818#post-65127615",
+"sortTitle": "the only living pickpocket in new york",
+"edition": "",
+"note": "Dialnorm Compensation: 5dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
+"theMovieDB": "1458099",
+"rating": "R",
+"runtime": "89",
+"genres": [
+"Drama",
+"Thriller",
+"Crime"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "The Only Living Pickpocket in New York (2026) (+5.5 gain) BEQ DD+ Atmos remixmark",
+"digest": "b659f4503ae321c422161d14641054c652e47d0148cedcba729284f41a1abbf3",
+"created_at": 1797938101,
+"updated_at": 1797938101,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
 "title": "The Order",
 "year": "2024",
 "audioTypes": [
