@@ -1828655,6 +1828655,248 @@
 "filterAuthor": "human"
 },
 {
+"title": "A Bad Moms Christmas",
+"year": "2017",
+"audioTypes": [
+"DD+ 5.1"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/a-bad-moms-christmas/#dd-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 17.34,
+"gain": 3.79,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0000955244038008",
+"-1.999216208734142",
+"0.999122285714369"
+],
+"a": [
+"1.999216491860444",
+"-0.9992175269918675"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 17.34,
+"gain": 3.79,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0000955244038008",
+"-1.999216208734142",
+"0.999122285714369"
+],
+"a": [
+"1.999216491860444",
+"-0.9992175269918675"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 17.34,
+"gain": 3.79,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0000955244038008",
+"-1.999216208734142",
+"0.999122285714369"
+],
+"a": [
+"1.999216491860444",
+"-0.9992175269918675"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 34.06,
+"gain": 2.66,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001316912242844",
+"-1.9984078375537648",
+"0.9982819334386493"
+],
+"a": [
+"1.998408600852927",
+"-0.9984128613637715"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 34.06,
+"gain": 2.66,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001316912242844",
+"-1.9984078375537648",
+"0.9982819334386493"
+],
+"a": [
+"1.998408600852927",
+"-0.9984128613637715"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 34.06,
+"gain": 2.66,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001316912242844",
+"-1.9984078375537648",
+"0.9982819334386493"
+],
+"a": [
+"1.998408600852927",
+"-0.9984128613637715"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 34.06,
+"gain": 2.66,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001316912242844",
+"-1.9984078375537648",
+"0.9982819334386493"
+],
+"a": [
+"1.998408600852927",
+"-0.9984128613637715"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 24.65,
+"gain": -8.46,
+"q": 1.2,
+"biquads": {
+"96000": {
+"b": [
+"0.9996690091930652",
+"-1.9982834366183084",
+"0.9986160254318588"
+],
+"a": [
+"1.9982821194612452",
+"-0.9982863517819872"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 28.5,
+"gain": -8.0,
+"q": 8.0,
+"biquads": {
+"96000": {
+"b": [
+"0.99988880834542",
+"-1.9996270479572305",
+"0.9997417183891079"
+],
+"a": [
+"1.9996270479572305",
+"-0.9996305267345279"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 51.62,
+"gain": 1.68,
+"q": 0.61,
+"biquads": {
+"96000": {
+"b": [
+"1.00053511515959",
+"-1.9949732147990193",
+"0.9944494854095194"
+],
+"a": [
+"1.9949732147990193",
+"-0.9949846005691095"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/A%20Bad%20Moms%20Christmas%20%282017%29%20%28%2B3.0%20gain%29%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/A%20Bad%20Moms%20Christmas%20%282017%29%20%28%2B3.0%20gain%29%20DD%2B%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "3.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1818#post-65128879",
+"sortTitle": "a bad moms christmas",
+"edition": "",
+"note": "Dialnorm Compensation: 6dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "Amy, Kiki and Carla \u2013 three under-appreciated and over-burdened women \u2013 rebel against the challenges and expectations of the Super Bowl for mothers: Christmas. And if creating a more perfect holiday for their families wasn\u2019t hard enough, they have to do all of that while hosting and entertaining their own mothers.",
+"theMovieDB": "431530",
+"rating": "R",
+"runtime": "104",
+"genres": [
+"Comedy"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "A Bad Moms Christmas (2017) (+3.0 gain) BEQ DD+ 5.1 remixmark",
+"digest": "055d81f147a7b7792449deca9c3848867a29254e8f3e4a8dde3b6cd37611c087",
+"created_at": 1797965129,
+"updated_at": 1797965129,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
 "title": "A Christmas Carol",
 "year": "2009",
 "audioTypes": [
