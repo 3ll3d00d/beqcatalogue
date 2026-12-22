@@ -1943365,6 +1943365,169 @@
 "filterAuthor": "human"
 },
 {
+"title": "Ted 2",
+"year": "2015",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/ted-2/#dts-hd-ma-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.21,
+"gain": 3.35,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000645561032857",
+"-1.9993929100635661",
+"0.9993288953213204"
+],
+"a": [
+"1.9993929966851098",
+"-0.9993933648030623"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.21,
+"gain": 3.35,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000645561032857",
+"-1.9993929100635661",
+"0.9993288953213204"
+],
+"a": [
+"1.9993929966851098",
+"-0.9993933648030623"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.21,
+"gain": 3.35,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000645561032857",
+"-1.9993929100635661",
+"0.9993288953213204"
+],
+"a": [
+"1.9993929966851098",
+"-0.9993933648030623"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.49,
+"gain": 8.5,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0002552580224298",
+"-1.9991905955916658",
+"0.9989382699869926"
+],
+"a": [
+"1.9991915107444052",
+"-0.9991926128566833"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 31.51,
+"gain": 1.49,
+"q": 0.5,
+"biquads": {
+"96000": {
+"b": [
+"1.0003535410105528",
+"-1.996217289303667",
+"0.9958679934394317"
+],
+"a": [
+"1.996217289303667",
+"-0.9962215344499845"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 30.0,
+"gain": 0.25,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000094162717545",
+"-1.99935120745418",
+"0.9993456452521863"
+],
+"a": [
+"1.99935120745418",
+"-0.9993550615239407"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Ted%202%20%282015%29%20%28%2B5.5%20gain%29%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Ted%202%20%282015%29%20%28%2B5.5%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "5.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1818#post-65129393",
+"sortTitle": "ted 2",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "Newlywed couple Ted and Tami-Lynn want to have a baby, but in order to qualify to be a parent, Ted will have to prove he's a person in a court of law.",
+"theMovieDB": "214756",
+"rating": "R",
+"runtime": "115",
+"genres": [
+"Comedy",
+"Fantasy"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Ted 2 (2015) (+5.5 gain) BEQ DTS-HD MA 5.1 remixmark",
+"digest": "5ae3729d97b37040705dbc3be7392018346a825d820944cbe929bfb4dc90d5d4",
+"created_at": 1797976377,
+"updated_at": 1797976377,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
 "title": "Teen Titans Go! To the Movies",
 "year": "2018",
 "audioTypes": [
