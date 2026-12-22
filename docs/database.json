@@ -1949992,6 +1949992,192 @@
 "filterAuthor": "model"
 },
 {
+"title": "The Cat in the Hat",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/the-cat-in-the-hat/#dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 16.64,
+"gain": 6.98,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000220419206276",
+"-1.999108249032439",
+"0.9988896016906688"
+],
+"a": [
+"1.9991087383210355",
+"-0.9991095316083479"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 16.64,
+"gain": 6.98,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000220419206276",
+"-1.999108249032439",
+"0.9988896016906688"
+],
+"a": [
+"1.9991087383210355",
+"-0.9991095316083479"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 16.64,
+"gain": 6.98,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000220419206276",
+"-1.999108249032439",
+"0.9988896016906688"
+],
+"a": [
+"1.9991087383210355",
+"-0.9991095316083479"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 16.64,
+"gain": 6.98,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000220419206276",
+"-1.999108249032439",
+"0.9988896016906688"
+],
+"a": [
+"1.9991087383210355",
+"-0.9991095316083479"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 16.64,
+"gain": 5.14,
+"q": 0.7,
+"biquads": {
+"96000": {
+"b": [
+"1.0002310356692257",
+"-1.9986577815721251",
+"0.998428339331532"
+],
+"a": [
+"1.9986581374244874",
+"-0.998659019148395"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 35.0,
+"gain": 0.45,
+"q": 0.9,
+"biquads": {
+"96000": {
+"b": [
+"1.000065858576482",
+"-1.9975176474703464",
+"0.9974570299032581"
+],
+"a": [
+"1.9975176474703464",
+"-0.99752288847974"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 38.0,
+"gain": 1.65,
+"q": 2.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001182248406213",
+"-1.9988635892602866",
+"0.9987515465583672"
+],
+"a": [
+"1.9988635892602866",
+"-0.9988697713989882"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/The%20Cat%20in%20the%20Hat%20%282026%29%20%28%2B1.0%20gain%29%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/The%20Cat%20in%20the%20Hat%20%282026%29%20%28%2B1.0%20gain%29%20DD%2B%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "1.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1818#post-65128969",
+"sortTitle": "the cat in the hat",
+"edition": "",
+"note": "Dialnorm Compensation: 6dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
+"theMovieDB": "1117898",
+"rating": "PG",
+"runtime": "108",
+"genres": [
+"Animation",
+"Fantasy",
+"Adventure",
+"Family",
+"Comedy"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "The Cat in the Hat (2026) (+1.0 gain) BEQ DD+ Atmos remixmark",
+"digest": "1838bd0b8d1743d97dd28ee1f74ea5c95f94feaf3a85320ebf2e74d4fb1419c5",
+"created_at": 1797967227,
+"updated_at": 1797967227,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
 "title": "The Channel",
 "year": "2023",
 "audioTypes": [
