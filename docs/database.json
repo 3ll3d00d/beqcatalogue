@@ -1943365,6 +1943365,131 @@
 "filterAuthor": "human"
 },
 {
+"title": "Ted",
+"year": "2012",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/ted/#dts-hd-ma-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 16.61,
+"gain": 12.83,
+"q": 0.76,
+"biquads": {
+"96000": {
+"b": [
+"1.0005405199700468",
+"-1.9990102130566771",
+"0.998472165333906"
+],
+"a": [
+"1.99901116697713",
+"-0.9990117313835005"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 27.42,
+"gain": 5.87,
+"q": 1.4,
+"biquads": {
+"96000": {
+"b": [
+"1.0002180450553504",
+"-1.9989145690098213",
+"0.9987010369731661"
+],
+"a": [
+"1.9989156775317278",
+"-0.9989179735066104"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 39.65,
+"gain": 6.52,
+"q": 1.37,
+"biquads": {
+"96000": {
+"b": [
+"1.0003585733633966",
+"-1.9984239095913354",
+"0.9980751302894445"
+],
+"a": [
+"1.998426494914858",
+"-0.9984311183293185"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 57.51,
+"gain": 5.69,
+"q": 0.59,
+"biquads": {
+"96000": {
+"b": [
+"1.001049008169504",
+"-1.9945837854322568",
+"0.9935543828318987"
+],
+"a": [
+"1.9945884966733287",
+"-0.9945986797603312"
+]
+}
+},
+"count": 1
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Ted%20%282012%29%20%28%2B4.5%20gain%29%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Ted%20%282012%29%20%28%2B4.5%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "4.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1818#post-65129503",
+"sortTitle": "ted",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "John Bennett, a man whose childhood wish of bringing his teddy bear to life came true, now must decide between keeping the relationship with the bear or his girlfriend, Lori.",
+"theMovieDB": "72105",
+"rating": "R",
+"runtime": "107",
+"genres": [
+"Comedy",
+"Fantasy"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Ted (2012) (+4.5 gain) BEQ DTS-HD MA 5.1 remixmark",
+"digest": "98acfaade9c254b05a4db00bd76d5685a9e1074e6b5587c59bf851cd520c0d38",
+"created_at": 1797979018,
+"updated_at": 1797979018,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
 "title": "Ted 2",
 "year": "2015",
 "audioTypes": [
