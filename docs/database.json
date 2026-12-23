@@ -1942373,6 +1942373,171 @@
 "filterAuthor": "human"
 },
 {
+"title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/the-further-mis-adventures-of-cliff-booth/#dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 16.6,
+"gain": 3.7,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000115991696664",
+"-1.9990225577402634",
+"0.9989080259378219"
+],
+"a": [
+"1.9990228109366148",
+"-0.999023764438135"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 16.6,
+"gain": 3.7,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000115991696664",
+"-1.9990225577402634",
+"0.9989080259378219"
+],
+"a": [
+"1.9990228109366148",
+"-0.999023764438135"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 16.6,
+"gain": 3.7,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000115991696664",
+"-1.9990225577402634",
+"0.9989080259378219"
+],
+"a": [
+"1.9990228109366148",
+"-0.999023764438135"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 16.6,
+"gain": 3.7,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000115991696664",
+"-1.9990225577402634",
+"0.9989080259378219"
+],
+"a": [
+"1.9990228109366148",
+"-0.999023764438135"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 16.6,
+"gain": 4.16,
+"q": 0.7,
+"biquads": {
+"96000": {
+"b": [
+"1.0001862981310246",
+"-1.9986227823198341",
+"0.9984379829572275"
+],
+"a": [
+"1.998623067504683",
+"-0.998623995903403"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 35.0,
+"gain": 0.63,
+"q": 0.9,
+"biquads": {
+"96000": {
+"b": [
+"1.000092213083378",
+"-1.9975431505060162",
+"0.9974561784989457"
+],
+"a": [
+"1.9975431505060162",
+"-0.9975483915823238"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/THE%20FURTHER%20MIS-ADVENTURES%20OF%20CLIFF%20BOOTH%20%282026%29%20%28%2B1.5%20gain%29%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/THE%20FURTHER%20MIS-ADVENTURES%20OF%20CLIFF%20BOOTH%20%282026%29%20%28%2B1.5%20gain%29%20DD%2B%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "1.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1818#post-65130865",
+"sortTitle": "the further mis-adventures of cliff booth",
+"edition": "",
+"note": "Dialnorm Compensation: 5dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+"theMovieDB": "1457866",
+"rating": "R",
+"runtime": "141",
+"genres": [
+"Thriller",
+"Comedy",
+"Drama"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH (2026) (+1.5 gain) BEQ DD+ Atmos remixmark",
+"digest": "4442221a3cbd7eedca2c21c0e40be319bd4f0a405efb3a21b04fae4fc5f2cbf8",
+"created_at": 1798033917,
+"updated_at": 1798033917,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
 "title": "TRON: Ares",
 "year": "2025",
 "audioTypes": [
