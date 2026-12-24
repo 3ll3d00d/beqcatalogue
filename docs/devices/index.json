@@ -30,7 +30,7 @@
    "margin_db": 0.5,
    "rate": 96000,
    "revision": 2,
-   "sha256": "a2d748afd7bb7d2831853c0034131a69a90b850d9f6cfb5912d087687c9aa3c4",
+   "sha256": "b61f9b2e6e2c5780ea1efdb3e653122c4f0e17ae9a81fc5ada3a7c4b27feb04c",
    "storage": "float32",
    "transport": "float32"
   }
