@@ -1884774,6 +1884774,170 @@
 "catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/home-alone-2-lost-in-new-york/#dts-hd-ma-51",
 "filters": [
 {
+"type": "LowShelf",
+"freq": 15.3,
+"gain": -2.79,
+"q": 2.36,
+"biquads": {
+"96000": {
+"b": [
+"0.9999658167659532",
+"-1.9995392965339918",
+"0.9995743335564301"
+],
+"a": [
+"1.9995391348281981",
+"-0.9995403120281768"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 34.16,
+"gain": 1.38,
+"q": 1.64,
+"biquads": {
+"96000": {
+"b": [
+"1.0000543259893715",
+"-1.9986856624672777",
+"0.9986367448734403"
+],
+"a": [
+"1.9986860597136211",
+"-0.9986906736164679"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 42.91,
+"gain": 7.07,
+"q": 1.11,
+"biquads": {
+"96000": {
+"b": [
+"1.0005195339140316",
+"-1.9979293062221997",
+"0.9974216091618369"
+],
+"a": [
+"1.9979326022046715",
+"-0.9979378470933972"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 4.51,
+"q": 0.46,
+"biquads": {
+"96000": {
+"b": [
+"1.0001851537743367",
+"-1.9987507239551272",
+"0.9985661251846465"
+],
+"a": [
+"1.998750836349858",
+"-0.9987511665642524"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 23.09,
+"gain": 13.95,
+"q": 1.25,
+"biquads": {
+"96000": {
+"b": [
+"1.001078317149012",
+"-1.999456271216744",
+"0.9983802372861782"
+],
+"a": [
+"1.999456271216744",
+"-0.9994585544351905"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 13.61,
+"gain": 8.49,
+"q": 1.9,
+"biquads": {
+"96000": {
+"b": [
+"1.0002383236002628",
+"-1.9997116650559905",
+"0.9994741348170955"
+],
+"a": [
+"1.9997116650559905",
+"-0.9997124584173586"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Home%20Alone%202%20-%20Lost%20in%20New%20York%20%281992%29%20%28%2B6.0%20gain%29%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Home%20Alone%202%20-%20Lost%20in%20New%20York%20%281992%29%20%28%2B6.0%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "6.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1818#post-65134887",
+"sortTitle": "home alone 2: lost in new york",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "Instead of flying to Florida with his folks, Kevin ends up alone in New York, where he gets a hotel room with his dad's credit card\u2014despite problems from a clerk and meddling bellboy. But when Kevin runs into his old nemeses, the Wet Bandits, he's determined to foil their plans to rob a toy store on Christmas Eve.",
+"theMovieDB": "772",
+"rating": "PG",
+"runtime": "120",
+"genres": [
+"Comedy",
+"Family",
+"Adventure"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Home Alone 2 - Lost in New York (1992) (+6.0 gain) BEQ DTS-HD MA 5.1 remixmark",
+"digest": "bae565675f0c8e797d701a8f7dfae83fe44a67dccfaf3986b3a841f1967ce246",
+"created_at": 1798150551,
+"updated_at": 1798150551,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
+"title": "Home Alone 2: Lost in New York",
+"year": "1992",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/home-alone-2-lost-in-new-york/#dts-hd-ma-51",
+"filters": [
+{
 "type": "PeakingEQ",
 "freq": 33.0,
 "gain": 14.0,
