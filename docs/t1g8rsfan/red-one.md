@@ -2,7 +2,7 @@
 
 ## Atmos, DD+ Atmos
 
-**2024 • PG-13 • 2h 4m • Action, Comedy, Fantasy • t1g8rsfan**
+**2024 • PG-13 • 2h 4m • Action, Adventure, Comedy, Fantasy • t1g8rsfan**
 
 After Santa Claus (codename: Red One) is kidnapped, the North Pole's Head of Security must team up with the world's most infamous tracker in a globe-trotting, action-packed mission to save Christmas.
 { data-search-exclude }
