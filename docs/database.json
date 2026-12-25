@@ -2025733,6 +2025733,170 @@
 "filterAuthor": "model"
 },
 {
+"title": "Harry Potter",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/harry-potter/#season-01e02",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 18.27,
+"gain": 20.0,
+"q": 0.79,
+"biquads": {
+"96000": {
+"b": [
+"1.000920866414787",
+"-1.999146698842523",
+"0.9982303521279368"
+],
+"a": [
+"1.999148732707613",
+"-0.9991491846776331"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 24.77,
+"gain": 1.35,
+"q": 1.57,
+"biquads": {
+"96000": {
+"b": [
+"1.000040215434535",
+"-1.9990046052820374",
+"0.9989672290971557"
+],
+"a": [
+"1.9990048096346014",
+"-0.9990072401791269"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 40.89,
+"gain": 3.96,
+"q": 1.13,
+"biquads": {
+"96000": {
+"b": [
+"1.0002710622313036",
+"-1.9978816582419139",
+"0.9976195825555618"
+],
+"a": [
+"1.9978833033650627",
+"-0.9978889996637167"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 29.63,
+"gain": 2.48,
+"q": 0.41,
+"biquads": {
+"96000": {
+"b": [
+"1.0003374373071048",
+"-1.9956017955825547",
+"0.9952686866537108"
+],
+"a": [
+"1.9956023331175878",
+"-0.9956055864257829"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 11.0,
+"gain": 6.03,
+"q": 0.77,
+"biquads": {
+"96000": {
+"b": [
+"1.0001631193153846",
+"-1.999213735565357",
+"0.9990513493816566"
+],
+"a": [
+"1.999213919046524",
+"-0.9992142852158744"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 24.0,
+"gain": -0.23,
+"q": 0.71,
+"biquads": {
+"96000": {
+"b": [
+"0.9999853540072599",
+"-1.9977729296088382",
+"0.997790007841012"
+],
+"a": [
+"1.997772896976173",
+"-0.9977753944809373"
+]
+}
+},
+"count": 1
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Harry%20Potter%20%282026%29%20%28Season%20S01E02%29%20%28%2B2.5%20gain%29%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Harry%20Potter%20%282026%29%20%28Season%20S01E02%29%20%28%2B2.5%20gain%29%20DD%2B%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "01E02",
+"episode": "",
+"mv": "2.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1819#post-65136009",
+"sortTitle": "harry potter",
+"edition": "",
+"note": "Dialnorm Compensation: 7dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
+"theMovieDB": "224377",
+"rating": "TV-PG",
+"genres": [
+"Sci-Fi & Fantasy",
+"Action & Adventure"
+],
+"underlying": "Harry Potter (2026) (Season S01E02) (+2.5 gain) BEQ DD+ Atmos remixmark",
+"digest": "cc45ea29c79d46bb95b8c59df1cdeced1379f843203f94dc90014a5a58362c92",
+"created_at": 1798210501,
+"updated_at": 1798210501,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
 "title": "House of the Dragon",
 "year": "2022",
 "audioTypes": [
