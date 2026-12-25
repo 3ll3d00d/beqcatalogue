@@ -1838442,6 +1838442,90 @@
 "filterAuthor": "human"
 },
 {
+"title": "Austin Powers: International Man of Mystery",
+"year": "1997",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/austin-powers-international-man-of-mystery/#dts-hd-ma-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 24.2,
+"gain": 6.14,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0002167796414005",
+"-1.998976843994449",
+"0.9987636348308694"
+],
+"a": [
+"1.998977748800295",
+"-0.998979509666424"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 30.0,
+"gain": 1.07,
+"q": 0.5,
+"biquads": {
+"96000": {
+"b": [
+"1.0002415864640724",
+"-1.9963105488165822",
+"0.9960728105609139"
+],
+"a": [
+"1.9963105488165822",
+"-0.9963143970249864"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Austin%20Powers%20-%20International%20Man%20of%20Mystery%20%281997%29%20%28International%20Cut%29%20%28%2B1.5%20gain%29%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Austin%20Powers%20-%20International%20Man%20of%20Mystery%20%281997%29%20%28International%20Cut%29%20%28%2B1.5%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "1.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1819#post-65136041",
+"sortTitle": "austin powers: international man of mystery",
+"edition": "International Cut",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "As a swinging fashion photographer by day and a groovy British superagent by night, Austin Powers is the '60s' most shagadelic spy. But can he stop megalomaniac Dr. Evil after the bald villain freezes himself and unthaws in the '90s? With the help of sexy sidekick Vanessa Kensington, he just might.",
+"theMovieDB": "816",
+"rating": "PG-13",
+"runtime": "89",
+"genres": [
+"Comedy",
+"Crime"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Austin Powers - International Man of Mystery (1997) (International Cut) (+1.5 gain) BEQ DTS-HD MA 5.1 remixmark",
+"digest": "63fad5a93655159d80ddaaa0d520c354e6b75bb38b102c57487deaef39a9250a",
+"created_at": 1798211245,
+"updated_at": 1798211245,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
 "title": "Avatar",
 "year": "2009",
 "audioTypes": [
@@ -2025724,6 +2025808,149 @@
 "digest": "6b030155e10a7ad2d0792e02b9d3c7495bdf32c3b19695d3b01842d21e2ce4c7",
 "created_at": 1798210255,
 "updated_at": 1798210255,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
+"title": "Harry Potter",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/harry-potter/#season-01e01-e02",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 16.61,
+"gain": 6.42,
+"q": 0.85,
+"biquads": {
+"96000": {
+"b": [
+"1.0002377748237388",
+"-1.9989361159751",
+"0.9987000504806173"
+],
+"a": [
+"1.998936562512349",
+"-0.9989373787671069"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 16.61,
+"gain": 6.42,
+"q": 0.85,
+"biquads": {
+"96000": {
+"b": [
+"1.0002377748237388",
+"-1.9989361159751",
+"0.9987000504806173"
+],
+"a": [
+"1.998936562512349",
+"-0.9989373787671069"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 16.61,
+"gain": 6.42,
+"q": 0.85,
+"biquads": {
+"96000": {
+"b": [
+"1.0002377748237388",
+"-1.9989361159751",
+"0.9987000504806173"
+],
+"a": [
+"1.998936562512349",
+"-0.9989373787671069"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.92,
+"gain": 3.86,
+"q": 0.7,
+"biquads": {
+"96000": {
+"b": [
+"1.0002177794765679",
+"-1.9982492719312601",
+"0.998033831618785"
+],
+"a": [
+"1.9982496915660977",
+"-0.9982511914605152"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 40.0,
+"gain": 0.1,
+"q": 0.9,
+"biquads": {
+"96000": {
+"b": [
+"1.0000167207649282",
+"-1.9971051503132558",
+"0.9970952735393243"
+],
+"a": [
+"1.9971051503132558",
+"-0.9971119943042522"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Harry%20Potter%20%282026%29%20%28Season%20S01E01-E02%29%20%28%2B0.0%20gain%29%20DD%2B%20Atmos%20%28Revision%206498af616acd%29.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Harry%20Potter%20%282026%29%20%28Season%20S01E01-E02%29%20%28%2B0.0%20gain%29%20DD%2B%20Atmos%20Peak%20Spectrum%20%28Revision%206498af616acd%29.jpg"
+],
+"warning": "",
+"season": "01E01-E02",
+"episode": "",
+"mv": "2.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1819#post-65136047",
+"sortTitle": "harry potter",
+"edition": "",
+"note": "Dialnorm Compensation: 7 dB \u2014 S01E01\u2013S01E02 AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
+"theMovieDB": "224377",
+"rating": "TV-PG",
+"genres": [
+"Sci-Fi & Fantasy",
+"Action & Adventure"
+],
+"underlying": "Harry Potter (2026) (Season S01) BEQ DD+ Atmos remixmark",
+"digest": "0610b05adde23964c3f2562ff35f3659a552f86cc69491a2e2c5a651448a8544",
+"created_at": 1798211335,
+"updated_at": 1798211335,
 "audioCodecs": [
 "DD+ Atmos"
 ],
