@@ -1930635,6 +1930635,131 @@
 "filterAuthor": "human"
 },
 {
+"title": "Runner",
+"year": "2026",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/runner/#dts-hd-ma-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 12.0,
+"gain": 6.46,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000146944332292",
+"-1.9993474142674135",
+"0.9992013643482683"
+],
+"a": [
+"1.9993476489009492",
+"-0.9993480740470244"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 12.0,
+"gain": 6.46,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000146944332292",
+"-1.9993474142674135",
+"0.9992013643482683"
+],
+"a": [
+"1.9993476489009492",
+"-0.9993480740470244"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 17.82,
+"gain": 8.5,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0002219558227399",
+"-1.9992962586000893",
+"0.9990765208724728"
+],
+"a": [
+"1.9992969508260943",
+"-0.999297784469208"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 37.08,
+"gain": 2.0,
+"q": 1.58,
+"biquads": {
+"96000": {
+"b": [
+"1.0001771080752107",
+"-1.9986260903881863",
+"0.99845486802954"
+],
+"a": [
+"1.9986260903881863",
+"-0.9986319761047509"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Runner%20%282026%29%20%28%2B5.0%20gain%29%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Runner%20%282026%29%20%28%2B5.0%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "5.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1819#post-65135957",
+"sortTitle": "runner",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "A former soldier is thrown into a brutal race against time when a critical medical delivery makes him and his unlikely partner the targets of a ruthless cartel. As the mission spirals into a deadly manhunt, every detour, delay, and bullet pushes them closer to failure. With betrayal closing in from every side, they must survive the chase and deliver their cargo to save the life of a little girl.",
+"theMovieDB": "1377237",
+"rating": "PG-13",
+"runtime": "98",
+"genres": [
+"Action",
+"Comedy",
+"Thriller"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Runner (2026) (+5.0 gain) BEQ DTS-HD MA 5.1 remixmark",
+"digest": "1e359319ebd38d95cafd0f61f6243af040750ee89328ada1b3b0b1896178eed3",
+"created_at": 1798208250,
+"updated_at": 1798208250,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
 "title": "SLC Punk",
 "year": "1998",
 "audioTypes": [
