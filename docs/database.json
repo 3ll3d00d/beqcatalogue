@@ -2246463,6 +2246463,169 @@
 "filterAuthor": "human"
 },
 {
+"title": "Runner",
+"year": "2026",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/runner/#dts-hd-ma-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 8.7,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003312998381704",
+"-1.9989803984267784",
+"0.9986506881546311"
+],
+"a": [
+"1.9989809013000572",
+"-0.9989814851195231"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 8.7,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003312998381704",
+"-1.9989803984267784",
+"0.9986506881546311"
+],
+"a": [
+"1.9989809013000572",
+"-0.9989814851195231"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 8.7,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003312998381704",
+"-1.9989803984267784",
+"0.9986506881546311"
+],
+"a": [
+"1.9989809013000572",
+"-0.9989814851195231"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 18.0,
+"gain": 6.0,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001383270084894",
+"-1.9997206413241266",
+"0.9995837020356961"
+],
+"a": [
+"1.9997206413241266",
+"-0.9997220290441852"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 29.0,
+"gain": -1.7,
+"q": 2.8,
+"biquads": {
+"96000": {
+"b": [
+"0.9999335823337274",
+"-1.9992491141571853",
+"0.999319133053255"
+],
+"a": [
+"1.9992491141571853",
+"-0.9992527153869825"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/R/Runner/Runner%20(2026)%204K%20HDR%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/R/Runner/Runner%20(2026)%204K%20HDR%20DTS-HD%20MA%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "runner",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "A former soldier is thrown into a brutal race against time when a critical medical delivery makes him and his unlikely partner the targets of a ruthless cartel. As the mission spirals into a deadly manhunt, every detour, delay, and bullet pushes them closer to failure. With betrayal closing in from every side, they must survive the chase and deliver their cargo to save the life of a little girl.",
+"theMovieDB": "1377237",
+"rating": "PG-13",
+"runtime": "98",
+"genres": [
+"Action",
+"Comedy",
+"Thriller"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Runner (2026) BEQ DTS-HD MA 5.1",
+"digest": "f4a0cfd910cf80dbc0ecc6c599d0d763f60acbb16ed1014f0a2b55401c09a073",
+"created_at": 1798163374,
+"updated_at": 1798163374,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "human"
+},
+{
 "title": "Rupture",
 "year": "2016",
 "audioTypes": [
