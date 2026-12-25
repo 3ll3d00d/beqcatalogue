@@ -2272692,6 +2272692,210 @@
 "filterAuthor": "human"
 },
 {
+"title": "The Cat in the Hat",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/the-cat-in-the-hat/#dd-atmos",
+"filters": [
+{
+"type": "PeakingEQ",
+"freq": 15.0,
+"gain": 5.6,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001073165522794",
+"-1.9997619933082973",
+"0.999655640470261"
+],
+"a": [
+"1.9997619933082973",
+"-0.9997629570225404"
+]
+}
+}
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 9.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003429763140512",
+"-1.998989141855857",
+"0.9986477828041459"
+],
+"a": [
+"1.9989896635738609",
+"-0.9989902374001932"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 9.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003429763140512",
+"-1.998989141855857",
+"0.9986477828041459"
+],
+"a": [
+"1.9989896635738609",
+"-0.9989902374001932"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 9.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003429763140512",
+"-1.998989141855857",
+"0.9986477828041459"
+],
+"a": [
+"1.9989896635738609",
+"-0.9989902374001932"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005069959941155",
+"-1.9982655815500239",
+"0.9977628251195103"
+],
+"a": [
+"1.9982668574314897",
+"-0.9982685452321594"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 30.0,
+"gain": -3.3,
+"q": 2.2,
+"biquads": {
+"96000": {
+"b": [
+"0.9998295287511008",
+"-1.9989175163932333",
+"0.9990918408758844"
+],
+"a": [
+"1.9989175163932333",
+"-0.9989213696269852"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 65.0,
+"gain": 0.2,
+"q": 2.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000244641203004",
+"-1.9978813642237538",
+"0.9978749796260832"
+],
+"a": [
+"1.9978813642237538",
+"-0.9978994437463836"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 100.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000375537116137",
+"-1.9934710360146628",
+"0.9934761800497618"
+],
+"a": [
+"1.9934710360146628",
+"-0.9935137337613755"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Cat%20In%20The%20Hat/The%20Cat%20In%20The%20Hat%20(2026)%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Cat%20In%20The%20Hat/The%20Cat%20In%20The%20Hat%20(2026)%20DD%2B%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "cat in the hat",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
+"theMovieDB": "1117898",
+"rating": "PG",
+"runtime": "108",
+"genres": [
+"Animation",
+"Fantasy",
+"Adventure",
+"Family",
+"Comedy"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "The Cat in the Hat (2026) BEQ DD+ Atmos",
+"digest": "206dc8f5472e63a0c07d32370e49050b8e53efa497b9ff5d0654c7d0319e0e58",
+"created_at": 1798167698,
+"updated_at": 1798167698,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "The Christmas Chronicles: Part Two",
 "year": "2018",
 "audioTypes": [
