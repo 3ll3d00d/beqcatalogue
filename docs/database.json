@@ -2025610,6 +2025610,129 @@
 "filterAuthor": "human"
 },
 {
+"title": "Harry Potter",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/harry-potter/#season-01e01",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 12.0,
+"gain": 7.57,
+"q": 0.8,
+"biquads": {
+"96000": {
+"b": [
+"1.0002156552777985",
+"-1.999210094143559",
+"0.9989953922288882"
+],
+"a": [
+"1.999210371423653",
+"-0.9992107702265929"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 12.0,
+"gain": 7.57,
+"q": 0.8,
+"biquads": {
+"96000": {
+"b": [
+"1.0002156552777985",
+"-1.999210094143559",
+"0.9989953922288882"
+],
+"a": [
+"1.999210371423653",
+"-0.9992107702265929"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 22.81,
+"gain": 8.5,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0002842045346494",
+"-1.9990987369514936",
+"0.9988181663141197"
+],
+"a": [
+"1.9990998710228718",
+"-0.9991012367773913"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 30.0,
+"gain": 1.59,
+"q": 0.5,
+"biquads": {
+"96000": {
+"b": [
+"1.00035928672882",
+"-1.9964190427645063",
+"0.99606360445323"
+],
+"a": [
+"1.9964190427645063",
+"-0.99642289118205"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Harry%20Potter%20%282026%29%20%28Season%20S01E01%29%20%28%2B2.0%20gain%29%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Harry%20Potter%20%282026%29%20%28Season%20S01E01%29%20%28%2B2.0%20gain%29%20DD%2B%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "01E01",
+"episode": "",
+"mv": "2.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1819#post-65136009",
+"sortTitle": "harry potter",
+"edition": "",
+"note": "Dialnorm Compensation: 7dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
+"theMovieDB": "224377",
+"rating": "TV-PG",
+"genres": [
+"Sci-Fi & Fantasy",
+"Action & Adventure"
+],
+"underlying": "Harry Potter (2026) (Season S01E01) (+2.0 gain) BEQ DD+ Atmos remixmark",
+"digest": "6b030155e10a7ad2d0792e02b9d3c7495bdf32c3b19695d3b01842d21e2ce4c7",
+"created_at": 1798210255,
+"updated_at": 1798210255,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
 "title": "House of the Dragon",
 "year": "2022",
 "audioTypes": [
