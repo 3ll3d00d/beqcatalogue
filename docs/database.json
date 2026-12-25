@@ -2354198,6 +2354198,148 @@
 "filterAuthor": "human"
 },
 {
+"title": "Harry Potter",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "TV",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/harry-potter/#season-01e01-02",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 31.0,
+"gain": -2.6,
+"q": 2.4,
+"biquads": {
+"96000": {
+"b": [
+"0.9998730610595035",
+"-1.9990144863620127",
+"0.9991455398999246"
+],
+"a": [
+"1.9990144863620127",
+"-0.9990186009594281"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.2,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000067620955594",
+"-1.9941592828797094",
+"0.9941262589221723"
+],
+"a": [
+"1.9941592828797094",
+"-0.9941938798777665"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/H/Harry%20Potter/Harry%20Potter%20and%20the%20Philosopher's%20Stone%20S01E01-02%20(2026)%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/H/Harry%20Potter/Harry%20Potter%20and%20the%20Philosopher's%20Stone%20S01E01-02%20(2026)%20DD%2B%20Atmoshm.jpg"
+],
+"warning": "",
+"season": "01E01-02",
+"episode": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "harry potter",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "HBOMax",
+"overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
+"theMovieDB": "224377",
+"rating": "TV-PG",
+"genres": [
+"Sci-Fi & Fantasy",
+"Action & Adventure"
+],
+"underlying": "Harry Potter (2026) (Season 01E01-02) (HBOMax) BEQ DD+ Atmos",
+"digest": "7042040e77a2f2ae889caeaf940a6d02d2d3090799f806d1bab57009d884972a",
+"created_at": 1798204152,
+"updated_at": 1798204152,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Harry Wild",
 "year": "2022",
 "audioTypes": [
