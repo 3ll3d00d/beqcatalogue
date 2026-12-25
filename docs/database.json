@@ -2263990,6 +2263990,173 @@
 "filterAuthor": "human"
 },
 {
+"title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/the-further-mis-adventures-of-cliff-booth/#dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": -4.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"0.9998866560372863",
+"-1.9990067118800277",
+"0.9991203862895742"
+],
+"a": [
+"1.9990065997257085",
+"-0.9990071544811798"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 5.4,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002724274538253",
+"-1.9985052278997548",
+"0.9982351368767841"
+],
+"a": [
+"1.9985057687463528",
+"-0.9985070234840115"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 5.4,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002724274538253",
+"-1.9985052278997548",
+"0.9982351368767841"
+],
+"a": [
+"1.9985057687463528",
+"-0.9985070234840115"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 5.4,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002724274538253",
+"-1.9985052278997548",
+"0.9982351368767841"
+],
+"a": [
+"1.9985057687463528",
+"-0.9985070234840115"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 30.0,
+"gain": -2.0,
+"q": 2.6,
+"biquads": {
+"96000": {
+"b": [
+"0.9999129002346505",
+"-1.9991491679779478",
+"0.9992401214235946"
+],
+"a": [
+"1.9991491679779478",
+"-0.9991530216582452"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Further%20Mis-Adventures%20Of%20Cliff%20Booth/The%20Further%20Mis-Adventures%20Of%20Cliff%20Booth%20(2026)%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Further%20Mis-Adventures%20Of%20Cliff%20Booth/The%20Further%20Mis-Adventures%20Of%20Cliff%20Booth%20(2026)%20DD%2B%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "further mis-adventures of cliff booth",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+"theMovieDB": "1457866",
+"rating": "R",
+"runtime": "143",
+"genres": [
+"Thriller",
+"Comedy",
+"Drama"
+],
+"altTitle": "",
+"collection": {
+"id": "1458846",
+"name": "Once Upon a Time in... Hollywood Collection"
+},
+"underlying": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH (2026) BEQ DD+ Atmos",
+"digest": "b7547f7e5f63ba79f6e794f086f67d3b52e46fc03b85154fce658e21c569ed01",
+"created_at": 1798166060,
+"updated_at": 1798166060,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "TRON: Ares",
 "year": "2025",
 "audioTypes": [
