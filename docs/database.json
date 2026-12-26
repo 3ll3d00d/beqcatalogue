@@ -2060335,6 +2060335,228 @@
 "title": "Stranger Things",
 "year": "2016",
 "audioTypes": [
+"Atmos"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/stranger-things/#season-04e01",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 14.02,
+"gain": 8.5,
+"q": 1.15,
+"biquads": {
+"96000": {
+"b": [
+"1.0001973164579216",
+"-1.9993744969471523",
+"0.9991785535117509"
+],
+"a": [
+"1.9993749254418025",
+"-0.9993754414750223"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 14.02,
+"gain": 8.5,
+"q": 1.15,
+"biquads": {
+"96000": {
+"b": [
+"1.0001973164579216",
+"-1.9993744969471523",
+"0.9991785535117509"
+],
+"a": [
+"1.9993749254418025",
+"-0.9993754414750223"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.48,
+"gain": 0.93,
+"q": 1.07,
+"biquads": {
+"96000": {
+"b": [
+"1.0000434075990536",
+"-1.9984212878291685",
+"0.9983810465941594"
+],
+"a": [
+"1.9984214485813667",
+"-0.9984242934410152"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.48,
+"gain": 0.93,
+"q": 1.07,
+"biquads": {
+"96000": {
+"b": [
+"1.0000434075990536",
+"-1.9984212878291685",
+"0.9983810465941594"
+],
+"a": [
+"1.9984214485813667",
+"-0.9984242934410152"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.48,
+"gain": 0.93,
+"q": 1.07,
+"biquads": {
+"96000": {
+"b": [
+"1.0000434075990536",
+"-1.9984212878291685",
+"0.9983810465941594"
+],
+"a": [
+"1.9984214485813667",
+"-0.9984242934410152"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 18.61,
+"gain": -0.02,
+"q": 0.72,
+"biquads": {
+"96000": {
+"b": [
+"0.9999990261514513",
+"-1.998307278613637",
+"0.9983097330786005"
+],
+"a": [
+"1.9983072769070507",
+"-0.9983087609366383"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 29.76,
+"gain": 3.93,
+"q": 8.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000555463575433",
+"-1.9998020467734545",
+"0.9997502939223347"
+],
+"a": [
+"1.9998020467734545",
+"-0.9998058402798778"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 44.48,
+"gain": 1.14,
+"q": 1.24,
+"biquads": {
+"96000": {
+"b": [
+"1.0001540090240062",
+"-1.9977953237310275",
+"0.9976497805334095"
+],
+"a": [
+"1.9977953237310275",
+"-0.9978037895574156"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 18.55,
+"gain": -0.46,
+"q": 6.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999946417822757",
+"-1.999790768931095",
+"0.9997976010213643"
+],
+"a": [
+"1.999790768931095",
+"-0.9997922428036401"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S04E01%29%20%28%2B0.5%20gain%29%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S04E01%29%20%28%2B0.5%20gain%29%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "04E01",
+"episode": "",
+"mv": "0.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1819#post-65138235",
+"sortTitle": "stranger things",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
+"theMovieDB": "66732",
+"rating": "TV-14",
+"genres": [
+"Action & Adventure",
+"Mystery",
+"Sci-Fi & Fantasy"
+],
+"underlying": "Stranger Things (2016) (Season S04E01) (+0.5 gain) BEQ Atmos remixmark",
+"digest": "07bfbbac62a7260716dd0e35540e10044ea2e237bc9d1dd5a0bec8b9ff147b05",
+"created_at": 1798305410,
+"updated_at": 1798305410,
+"audioCodecs": [
+"Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
+"title": "Stranger Things",
+"year": "2016",
+"audioTypes": [
 "DD+ Atmos"
 ],
 "content_type": "TV",
