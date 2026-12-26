@@ -2061836,6 +2061836,131 @@
 "title": "Stranger Things",
 "year": "2016",
 "audioTypes": [
+"Atmos"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/stranger-things/#season-04e08",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.01,
+"gain": 5.34,
+"q": 0.85,
+"biquads": {
+"96000": {
+"b": [
+"1.0001189598505098",
+"-1.999338810989118",
+"0.9992204346400334"
+],
+"a": [
+"1.9993389449743715",
+"-0.9993392605052894"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 17.23,
+"gain": 17.27,
+"q": 0.84,
+"biquads": {
+"96000": {
+"b": [
+"1.000695596754488",
+"-1.999181723624637",
+"0.9984895621377061"
+],
+"a": [
+"1.9991832060620687",
+"-0.9991836764547627"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 29.67,
+"gain": 0.96,
+"q": 1.47,
+"biquads": {
+"96000": {
+"b": [
+"1.000036586450821",
+"-1.9987120346260727",
+"0.9986794308358798"
+],
+"a": [
+"1.9987122429893869",
+"-0.9987158089233864"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 67.14,
+"gain": 0.89,
+"q": 0.67,
+"biquads": {
+"96000": {
+"b": [
+"1.0001679841502873",
+"-1.9936083280065136",
+"0.9934606040405626"
+],
+"a": [
+"1.9936093145791531",
+"-0.99362760161821"
+]
+}
+},
+"count": 1
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S04E08%29%20%28-2.5%20gain%29%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S04E08%29%20%28-2.5%20gain%29%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "04E08",
+"episode": "",
+"mv": "-2.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1819#post-65138235",
+"sortTitle": "stranger things",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
+"theMovieDB": "66732",
+"rating": "TV-14",
+"genres": [
+"Action & Adventure",
+"Mystery",
+"Sci-Fi & Fantasy"
+],
+"underlying": "Stranger Things (2016) (Season S04E08) (-2.5 gain) BEQ Atmos remixmark",
+"digest": "a8c4ada6b3b11204f44a29ae1bf9914cc06c90ed11fdb4106466405f91782f32",
+"created_at": 1798313897,
+"updated_at": 1798313897,
+"audioCodecs": [
+"Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
+"title": "Stranger Things",
+"year": "2016",
+"audioTypes": [
 "DD+ Atmos"
 ],
 "content_type": "TV",
