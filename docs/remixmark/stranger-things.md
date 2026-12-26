@@ -24,6 +24,138 @@ AI Created
 
 ![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S04E01%29%20%28%2B0.5%20gain%29%20Atmos%20Peak%20Spectrum.jpg)
 
+## Season 04E02
+
+* Atmos
+
+
+**MV Adjustment:** +0.5 dB
+
+AI Created
+{ data-search-exclude }
+
+* [Forum Post](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1819#post-65138235)
+
+* [Compare across authors](../compare/index.md?t=TV-stranger-things_66732)
+
+* Production Year: 2016
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S04E02%29%20%28%2B0.5%20gain%29%20Atmos.jpg)
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S04E02%29%20%28%2B0.5%20gain%29%20Atmos%20Peak%20Spectrum.jpg)
+
+## Season 04E03
+
+* Atmos
+
+
+**MV Adjustment:** -1.0 dB
+
+AI Created
+{ data-search-exclude }
+
+* [Forum Post](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1819#post-65138235)
+
+* [Compare across authors](../compare/index.md?t=TV-stranger-things_66732)
+
+* Production Year: 2016
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S04E03%29%20%28-1.0%20gain%29%20Atmos.jpg)
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S04E03%29%20%28-1.0%20gain%29%20Atmos%20Peak%20Spectrum.jpg)
+
+## Season 04E04
+
+* Atmos
+
+
+**MV Adjustment:** -1.0 dB
+
+AI Created
+{ data-search-exclude }
+
+* [Forum Post](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1819#post-65138235)
+
+* [Compare across authors](../compare/index.md?t=TV-stranger-things_66732)
+
+* Production Year: 2016
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S04E04%29%20%28-1.0%20gain%29%20Atmos.jpg)
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S04E04%29%20%28-1.0%20gain%29%20Atmos%20Peak%20Spectrum.jpg)
+
+## Season 04E05
+
+* Atmos
+
+
+**MV Adjustment:** -1.5 dB
+
+AI Created
+{ data-search-exclude }
+
+* [Forum Post](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1819#post-65138235)
+
+* [Compare across authors](../compare/index.md?t=TV-stranger-things_66732)
+
+* Production Year: 2016
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S04E05%29%20%28-1.5%20gain%29%20Atmos.jpg)
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S04E05%29%20%28-1.5%20gain%29%20Atmos%20Peak%20Spectrum.jpg)
+
+## Season 04E06
+
+* Atmos
+
+
+**MV Adjustment:** +0.5 dB
+
+AI Created
+{ data-search-exclude }
+
+* [Forum Post](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1819#post-65138235)
+
+* [Compare across authors](../compare/index.md?t=TV-stranger-things_66732)
+
+* Production Year: 2016
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S04E06%29%20%28%2B0.5%20gain%29%20Atmos.jpg)
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S04E06%29%20%28%2B0.5%20gain%29%20Atmos%20Peak%20Spectrum.jpg)
+
+## Season 04E07
+
+* Atmos
+
+
+**MV Adjustment:** -2.5 dB
+
+AI Created
+{ data-search-exclude }
+
+* [Forum Post](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1819#post-65138235)
+
+* [Compare across authors](../compare/index.md?t=TV-stranger-things_66732)
+
+* Production Year: 2016
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S04E07%29%20%28-2.5%20gain%29%20Atmos.jpg)
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S04E07%29%20%28-2.5%20gain%29%20Atmos%20Peak%20Spectrum.jpg)
+
 ## Season 05E01-04
 
 * DD+ Atmos
