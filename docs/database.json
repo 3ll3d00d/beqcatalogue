@@ -2062406,6 +2062406,188 @@
 "title": "Stranger Things",
 "year": "2016",
 "audioTypes": [
+"Atmos"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/stranger-things/#season-05e01",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 19.27,
+"gain": 7.68,
+"q": 0.9,
+"biquads": {
+"96000": {
+"b": [
+"1.000312483161832",
+"-1.9988754484328848",
+"0.9985654389129142"
+],
+"a": [
+"1.9988761743880197",
+"-0.9988771961196112"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 5.47,
+"q": 0.7,
+"biquads": {
+"96000": {
+"b": [
+"1.0004435281964648",
+"-1.99760243921222",
+"0.9971641868324357"
+],
+"a": [
+"1.9976036718507997",
+"-0.9976064823903208"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 5.47,
+"q": 0.7,
+"biquads": {
+"96000": {
+"b": [
+"1.0004435281964648",
+"-1.99760243921222",
+"0.9971641868324357"
+],
+"a": [
+"1.9976036718507997",
+"-0.9976064823903208"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 5.47,
+"q": 0.7,
+"biquads": {
+"96000": {
+"b": [
+"1.0004435281964648",
+"-1.99760243921222",
+"0.9971641868324357"
+],
+"a": [
+"1.9976036718507997",
+"-0.9976064823903208"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 18.55,
+"gain": -4.46,
+"q": 4.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999212304385628",
+"-1.9996062362447804",
+"0.9996864795427596"
+],
+"a": [
+"1.9996062362447804",
+"-0.9996077099813223"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 38.0,
+"gain": -3.62,
+"q": 2.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9997391852335872",
+"-1.998463333242805",
+"0.998730328909997"
+],
+"a": [
+"1.998463333242805",
+"-0.9984695141435841"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 52.0,
+"gain": -0.38,
+"q": 2.4,
+"biquads": {
+"96000": {
+"b": [
+"0.9999690001780575",
+"-1.9985400361443235",
+"0.9985826106440789"
+],
+"a": [
+"1.9985400361443235",
+"-0.9985516108221364"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S05E01%29%20%28-1.0%20gain%29%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S05E01%29%20%28-1.0%20gain%29%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "05E01",
+"episode": "",
+"mv": "-1.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1819#post-65138869",
+"sortTitle": "stranger things",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
+"theMovieDB": "66732",
+"rating": "TV-14",
+"genres": [
+"Action & Adventure",
+"Mystery",
+"Sci-Fi & Fantasy"
+],
+"underlying": "Stranger Things (2016) (Season S05E01) (-1.0 gain) BEQ Atmos remixmark",
+"digest": "8301cd2fee6c84cba5f81dc4dd872bb3f9d1bc6e93fbbbed002386c233ed7242",
+"created_at": 1798321222,
+"updated_at": 1798321222,
+"audioCodecs": [
+"Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
+"title": "Stranger Things",
+"year": "2016",
+"audioTypes": [
 "DD+ Atmos"
 ],
 "content_type": "TV",
