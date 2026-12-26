@@ -2090248,6 +2090248,188 @@
 "filterAuthor": "human"
 },
 {
+"title": "6 Underground",
+"year": "2019",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/6-underground/#dd-atmos",
+"filters": [
+{
+"type": "PeakingEQ",
+"freq": 12.0,
+"gain": 4.9,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000748205936674",
+"-1.9998019475000084",
+"0.9997277436956903"
+],
+"a": [
+"1.9998019475000084",
+"-0.9998025642893575"
+]
+}
+}
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 8.4,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003196482097647",
+"-1.9989715788507953",
+"0.9986534929849876"
+],
+"a": [
+"1.9989720630294712",
+"-0.9989726570160771"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 8.4,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003196482097647",
+"-1.9989715788507953",
+"0.9986534929849876"
+],
+"a": [
+"1.9989720630294712",
+"-0.9989726570160771"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 8.4,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003196482097647",
+"-1.9989715788507953",
+"0.9986534929849876"
+],
+"a": [
+"1.9989720630294712",
+"-0.9989726570160771"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 8.4,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003196482097647",
+"-1.9989715788507953",
+"0.9986534929849876"
+],
+"a": [
+"1.9989720630294712",
+"-0.9989726570160771"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 36.0,
+"gain": -0.5,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999774004573038",
+"-1.9991864457049602",
+"0.9992145946546833"
+],
+"a": [
+"1.9991864457049602",
+"-0.9991919951119872"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 70.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000263132948846",
+"-1.995434232987458",
+"0.9954288620019887"
+],
+"a": [
+"1.995434232987458",
+"-0.9954551752968732"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/%23/6%20Underground/6%20Underground%20(2019)%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/%23/6%20Underground/6%20Underground%20(2019)%20DD%2B%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "6 underground",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Netflix",
+"overview": "After faking his death, a tech billionaire recruits a team of international operatives for a bold and bloody mission to take down a brutal dictator.",
+"theMovieDB": "509967",
+"rating": "R",
+"runtime": "128",
+"genres": [
+"Action",
+"Thriller"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "6 Underground (2019) (Netflix) BEQ DD+ Atmos",
+"digest": "90ed4365ceb95715f4a8033907057cb9570e5b485e64cf107576a8e993f41d24",
+"created_at": 1798316957,
+"updated_at": 1798316957,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "65",
 "year": "2023",
 "audioTypes": [
