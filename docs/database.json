@@ -2061961,6 +2061961,249 @@
 "title": "Stranger Things",
 "year": "2016",
 "audioTypes": [
+"Atmos"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/stranger-things/#season-04e09",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 12.58,
+"gain": 7.4,
+"q": 0.91,
+"biquads": {
+"96000": {
+"b": [
+"1.0001942485740085",
+"-1.9992683074895874",
+"0.9990750964912992"
+],
+"a": [
+"1.9992686049731718",
+"-0.9992690475817234"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 12.58,
+"gain": 7.4,
+"q": 0.91,
+"biquads": {
+"96000": {
+"b": [
+"1.0001942485740085",
+"-1.9992683074895874",
+"0.9990750964912992"
+],
+"a": [
+"1.9992686049731718",
+"-0.9992690475817234"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 12.58,
+"gain": 7.4,
+"q": 0.91,
+"biquads": {
+"96000": {
+"b": [
+"1.0001942485740085",
+"-1.9992683074895874",
+"0.9990750964912992"
+],
+"a": [
+"1.9992686049731718",
+"-0.9992690475817234"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 27.38,
+"gain": 2.22,
+"q": 1.11,
+"biquads": {
+"96000": {
+"b": [
+"1.0001033544304407",
+"-1.9984834121366017",
+"0.9983837040308586"
+],
+"a": [
+"1.9984838233293603",
+"-0.9984866472685408"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 27.38,
+"gain": 2.22,
+"q": 1.11,
+"biquads": {
+"96000": {
+"b": [
+"1.0001033544304407",
+"-1.9984834121366017",
+"0.9983837040308586"
+],
+"a": [
+"1.9984838233293603",
+"-0.9984866472685408"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 27.38,
+"gain": 2.22,
+"q": 1.11,
+"biquads": {
+"96000": {
+"b": [
+"1.0001033544304407",
+"-1.9984834121366017",
+"0.9983837040308586"
+],
+"a": [
+"1.9984838233293603",
+"-0.9984866472685408"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 27.38,
+"gain": 2.22,
+"q": 1.11,
+"biquads": {
+"96000": {
+"b": [
+"1.0001033544304407",
+"-1.9984834121366017",
+"0.9983837040308586"
+],
+"a": [
+"1.9984838233293603",
+"-0.9984866472685408"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.15,
+"gain": -6.2,
+"q": 0.57,
+"biquads": {
+"96000": {
+"b": [
+"0.9995851797420614",
+"-1.9972362480314687",
+"0.9976522838233023"
+],
+"a": [
+"1.997235614897578",
+"-0.9972380966992541"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 29.99,
+"gain": 8.0,
+"q": 8.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000117017386458",
+"-1.9998413510252828",
+"0.9997281860838303"
+],
+"a": [
+"1.9998413510252828",
+"-0.9998452034702883"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 49.45,
+"gain": 2.24,
+"q": 1.36,
+"biquads": {
+"96000": {
+"b": [
+"1.0003073886244918",
+"-1.9978998489739281",
+"0.9976029242951141"
+],
+"a": [
+"1.9978998489739281",
+"-0.9979103129196059"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S04E09%29%20%28-3.0%20gain%29%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S04E09%29%20%28-3.0%20gain%29%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "04E09",
+"episode": "",
+"mv": "-3.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1819#post-65138235",
+"sortTitle": "stranger things",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
+"theMovieDB": "66732",
+"rating": "TV-14",
+"genres": [
+"Action & Adventure",
+"Mystery",
+"Sci-Fi & Fantasy"
+],
+"underlying": "Stranger Things (2016) (Season S04E09) (-3.0 gain) BEQ Atmos remixmark",
+"digest": "79fab5fcf2e5d0d1fe77f2ef49edcf358b2b280ce8a7df5ce86ec794ae2f18d3",
+"created_at": 1798315547,
+"updated_at": 1798315547,
+"audioCodecs": [
+"Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
+"title": "Stranger Things",
+"year": "2016",
+"audioTypes": [
 "DD+ Atmos"
 ],
 "content_type": "TV",
