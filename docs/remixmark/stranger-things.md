@@ -2,6 +2,204 @@
 
 * Author: remixmark
 
+## Season 01E01
+
+* DTS-HD MA 5.1
+
+
+**MV Adjustment:** +3.5 dB
+
+AI Created
+{ data-search-exclude }
+
+* [Forum Post](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65140227)
+
+* [Compare across authors](../compare/index.md?t=TV-stranger-things_66732)
+
+* Production Year: 2016
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S01E01%29%20%28%2B3.5%20gain%29%20DTS-HD%20MA%205.1.jpg)
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S01E01%29%20%28%2B3.5%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg)
+
+## Season 01E02
+
+* DTS-HD MA 5.1
+
+
+**MV Adjustment:** +3.5 dB
+
+AI Created
+{ data-search-exclude }
+
+* [Forum Post](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65140227)
+
+* [Compare across authors](../compare/index.md?t=TV-stranger-things_66732)
+
+* Production Year: 2016
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S01E02%29%20%28%2B3.5%20gain%29%20DTS-HD%20MA%205.1.jpg)
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S01E02%29%20%28%2B3.5%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg)
+
+## Season 01E03
+
+* DTS-HD MA 5.1
+
+
+**MV Adjustment:** +3.0 dB
+
+AI Created
+{ data-search-exclude }
+
+* [Forum Post](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65140227)
+
+* [Compare across authors](../compare/index.md?t=TV-stranger-things_66732)
+
+* Production Year: 2016
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S01E03%29%20%28%2B3.0%20gain%29%20DTS-HD%20MA%205.1.jpg)
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S01E03%29%20%28%2B3.0%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg)
+
+## Season 01E04
+
+* DTS-HD MA 5.1
+
+
+**MV Adjustment:** +3.5 dB
+
+AI Created
+{ data-search-exclude }
+
+* [Forum Post](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65140227)
+
+* [Compare across authors](../compare/index.md?t=TV-stranger-things_66732)
+
+* Production Year: 2016
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S01E04%29%20%28%2B3.5%20gain%29%20DTS-HD%20MA%205.1.jpg)
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S01E04%29%20%28%2B3.5%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg)
+
+## Season 01E05
+
+* DTS-HD MA 5.1
+
+
+**MV Adjustment:** +3.5 dB
+
+AI Created
+{ data-search-exclude }
+
+* [Forum Post](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65140227)
+
+* [Compare across authors](../compare/index.md?t=TV-stranger-things_66732)
+
+* Production Year: 2016
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S01E05%29%20%28%2B3.5%20gain%29%20DTS-HD%20MA%205.1.jpg)
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S01E05%29%20%28%2B3.5%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg)
+
+## Season 01E06
+
+* DTS-HD MA 5.1
+
+
+**MV Adjustment:** +3.0 dB
+
+AI Created
+{ data-search-exclude }
+
+* [Forum Post](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65140227)
+
+* [Compare across authors](../compare/index.md?t=TV-stranger-things_66732)
+
+* Production Year: 2016
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S01E06%29%20%28%2B3.0%20gain%29%20DTS-HD%20MA%205.1.jpg)
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S01E06%29%20%28%2B3.0%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg)
+
+## Season 01E07
+
+* DTS-HD MA 5.1
+
+
+**MV Adjustment:** +3.0 dB
+
+AI Created
+{ data-search-exclude }
+
+* [Forum Post](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65140227)
+
+* [Compare across authors](../compare/index.md?t=TV-stranger-things_66732)
+
+* Production Year: 2016
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S01E07%29%20%28%2B3.0%20gain%29%20DTS-HD%20MA%205.1.jpg)
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S01E07%29%20%28%2B3.0%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg)
+
+## Season 01E08
+
+* DTS-HD MA 5.1
+
+
+**MV Adjustment:** +2.5 dB
+
+AI Created
+{ data-search-exclude }
+
+* [Forum Post](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65140227)
+
+* [Compare across authors](../compare/index.md?t=TV-stranger-things_66732)
+
+* Production Year: 2016
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S01E08%29%20%28%2B2.5%20gain%29%20DTS-HD%20MA%205.1.jpg)
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S01E08%29%20%28%2B2.5%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg)
+
+## Season 02
+
+* DTS-HD MA 5.1
+
+
+**MV Adjustment:** +4.0 dB
+
+AI Created
+{ data-search-exclude }
+
+* [Forum Post](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65140235)
+
+* [Compare across authors](../compare/index.md?t=TV-stranger-things_66732)
+
+* Production Year: 2016
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S02%29%20%28%2B4.0%20gain%29%20DTS-HD%20MA%205.1%20%28Revision%20ba4d89d01e22%29.jpg)
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S02%29%20%28%2B4.0%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum%20%28Revision%20ba4d89d01e22%29.jpg)
+
 ## Season 02E01
 
 * DTS-HD MA 5.1
@@ -199,6 +397,28 @@ AI Created
 
 
 ![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S02E09%29%20%28%2B4.0%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg)
+
+## Season 03
+
+* DTS-HD MA 5.1
+
+
+**MV Adjustment:** -0.5 dB
+
+AI Created
+{ data-search-exclude }
+
+* [Forum Post](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65140233)
+
+* [Compare across authors](../compare/index.md?t=TV-stranger-things_66732)
+
+* Production Year: 2016
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S03%29%20%28-0.5%20gain%29%20DTS-HD%20MA%205.1%20%28Revision%20c9967fc84899%29.jpg)
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S03%29%20%28-0.5%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum%20%28Revision%20c9967fc84899%29.jpg)
 
 ## Season 03E01
 

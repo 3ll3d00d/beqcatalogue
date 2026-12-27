@@ -2060464,6 +2060464,1279 @@
 ],
 "content_type": "TV",
 "author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/stranger-things/#season-01e01",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 17.93,
+"gain": 10.75,
+"q": 0.81,
+"biquads": {
+"96000": {
+"b": [
+"1.000455666664154",
+"-1.9989356824207938",
+"0.9984825713811925"
+],
+"a": [
+"1.9989365895804658",
+"-0.9989373308856748"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 20.9,
+"gain": -4.61,
+"q": 3.78,
+"biquads": {
+"96000": {
+"b": [
+"0.9999028589894267",
+"-1.9995263807784327",
+"0.9996253925026948"
+],
+"a": [
+"1.9995263807784327",
+"-0.9995282514921212"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 16.7,
+"gain": -3.49,
+"q": 5.98,
+"biquads": {
+"96000": {
+"b": [
+"0.9999630364264875",
+"-1.9997753837749237",
+"0.9998135418910618"
+],
+"a": [
+"1.9997753837749237",
+"-0.9997765783175493"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S01E01%29%20%28%2B3.5%20gain%29%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S01E01%29%20%28%2B3.5%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "01E01",
+"episode": "",
+"mv": "3.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65140227",
+"sortTitle": "stranger things",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
+"theMovieDB": "66732",
+"rating": "TV-14",
+"genres": [
+"Action & Adventure",
+"Mystery",
+"Sci-Fi & Fantasy"
+],
+"underlying": "Stranger Things (2016) (Season S01E01) (+3.5 gain) BEQ DTS-HD MA 5.1 remixmark",
+"digest": "400d1f99390bc47b4fc37de4376b586fae140d1aa53adc5d031375e3ed2e3682",
+"created_at": 1798376543,
+"updated_at": 1798376543,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
+"title": "Stranger Things",
+"year": "2016",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/stranger-things/#season-01e02",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 14.38,
+"gain": 7.15,
+"q": 0.91,
+"biquads": {
+"96000": {
+"b": [
+"1.000214444994273",
+"-1.9991575109909574",
+"0.9989444022914565"
+],
+"a": [
+"1.9991578857976775",
+"-0.999158472479009"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 14.38,
+"gain": 7.15,
+"q": 0.91,
+"biquads": {
+"96000": {
+"b": [
+"1.000214444994273",
+"-1.9991575109909574",
+"0.9989444022914565"
+],
+"a": [
+"1.9991578857976775",
+"-0.999158472479009"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 17.0,
+"gain": -5.63,
+"q": 3.86,
+"biquads": {
+"96000": {
+"b": [
+"0.9999049561862323",
+"-1.9996002574050218",
+"0.9996965389562228"
+],
+"a": [
+"1.9996002574050218",
+"-0.9996014951424551"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 37.78,
+"gain": 0.77,
+"q": 0.78,
+"biquads": {
+"96000": {
+"b": [
+"1.0001403479675453",
+"-1.9969658139150772",
+"0.9968315709088816"
+],
+"a": [
+"1.9969658139150772",
+"-0.996971918876427"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S01E02%29%20%28%2B3.5%20gain%29%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S01E02%29%20%28%2B3.5%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "01E02",
+"episode": "",
+"mv": "3.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65140227",
+"sortTitle": "stranger things",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
+"theMovieDB": "66732",
+"rating": "TV-14",
+"genres": [
+"Action & Adventure",
+"Mystery",
+"Sci-Fi & Fantasy"
+],
+"underlying": "Stranger Things (2016) (Season S01E02) (+3.5 gain) BEQ DTS-HD MA 5.1 remixmark",
+"digest": "66efa20f3683fdc84a4b43c1b84b28ae0db1e8101626419b0010d82a16b8dcde",
+"created_at": 1798376661,
+"updated_at": 1798376661,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
+"title": "Stranger Things",
+"year": "2016",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/stranger-things/#season-01e03",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 11.32,
+"gain": 6.46,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001386137767674",
+"-1.9993844180202012",
+"0.9992466001765192"
+],
+"a": [
+"1.9993846268192275",
+"-0.9993850051542604"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 11.32,
+"gain": 6.46,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001386137767674",
+"-1.9993844180202012",
+"0.9992466001765192"
+],
+"a": [
+"1.9993846268192275",
+"-0.9993850051542604"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.32,
+"gain": 3.64,
+"q": 1.14,
+"biquads": {
+"96000": {
+"b": [
+"1.0001588079058021",
+"-1.998637109424684",
+"0.9984819582548522"
+],
+"a": [
+"1.998637735352134",
+"-0.9986401402332038"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 48.1,
+"gain": 1.02,
+"q": 2.0,
+"biquads": {
+"96000": {
+"b": [
+"1.00009240728036",
+"-1.9985068928690264",
+"0.9984243890012308"
+],
+"a": [
+"1.9985068928690264",
+"-0.9985167962815908"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S01E03%29%20%28%2B3.0%20gain%29%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S01E03%29%20%28%2B3.0%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "01E03",
+"episode": "",
+"mv": "3.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65140227",
+"sortTitle": "stranger things",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
+"theMovieDB": "66732",
+"rating": "TV-14",
+"genres": [
+"Action & Adventure",
+"Mystery",
+"Sci-Fi & Fantasy"
+],
+"underlying": "Stranger Things (2016) (Season S01E03) (+3.0 gain) BEQ DTS-HD MA 5.1 remixmark",
+"digest": "31b136ad5913f2a2288a979f16225a8136be942114732674eae258ba2a5c4f94",
+"created_at": 1798376721,
+"updated_at": 1798376721,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
+"title": "Stranger Things",
+"year": "2016",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/stranger-things/#season-01e04",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 15.39,
+"gain": 6.5,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.000145952715934",
+"-1.9993565008606666",
+"0.9992120226793992"
+],
+"a": [
+"1.9993568892890332",
+"-0.9993575869669667"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.39,
+"gain": 6.5,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.000145952715934",
+"-1.9993565008606666",
+"0.9992120226793992"
+],
+"a": [
+"1.9993568892890332",
+"-0.9993575869669667"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.39,
+"gain": 6.5,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.000145952715934",
+"-1.9993565008606666",
+"0.9992120226793992"
+],
+"a": [
+"1.9993568892890332",
+"-0.9993575869669667"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.0,
+"gain": 1.79,
+"q": 0.78,
+"biquads": {
+"96000": {
+"b": [
+"1.0001124825509822",
+"-1.9979271293357164",
+"0.9978178535278649"
+],
+"a": [
+"1.9979274279366366",
+"-0.9979300374779272"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.0,
+"gain": 1.79,
+"q": 0.78,
+"biquads": {
+"96000": {
+"b": [
+"1.0001124825509822",
+"-1.9979271293357164",
+"0.9978178535278649"
+],
+"a": [
+"1.9979274279366366",
+"-0.9979300374779272"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.0,
+"gain": 1.79,
+"q": 0.78,
+"biquads": {
+"96000": {
+"b": [
+"1.0001124825509822",
+"-1.9979271293357164",
+"0.9978178535278649"
+],
+"a": [
+"1.9979274279366366",
+"-0.9979300374779272"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 12.03,
+"gain": -9.43,
+"q": 0.94,
+"biquads": {
+"96000": {
+"b": [
+"0.9997698041065034",
+"-1.9989010834642995",
+"0.9991316394053934"
+],
+"a": [
+"1.998900730362027",
+"-0.9989017966141696"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 29.76,
+"gain": 6.43,
+"q": 8.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000921835106582",
+"-1.9998280688657208",
+"0.9997396789108488"
+],
+"a": [
+"1.9998280688657208",
+"-0.9998318624215069"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 51.72,
+"gain": 1.14,
+"q": 1.68,
+"biquads": {
+"96000": {
+"b": [
+"1.000132196423943",
+"-1.9981033952881389",
+"0.9979826467249621"
+],
+"a": [
+"1.9981033952881389",
+"-0.9981148431489048"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S01E04%29%20%28%2B3.5%20gain%29%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S01E04%29%20%28%2B3.5%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "01E04",
+"episode": "",
+"mv": "3.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65140227",
+"sortTitle": "stranger things",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
+"theMovieDB": "66732",
+"rating": "TV-14",
+"genres": [
+"Action & Adventure",
+"Mystery",
+"Sci-Fi & Fantasy"
+],
+"underlying": "Stranger Things (2016) (Season S01E04) (+3.5 gain) BEQ DTS-HD MA 5.1 remixmark",
+"digest": "511b08c1d833c2e90d678e91ea2e35d32ac152a617b171651ce0a33eb571fbe9",
+"created_at": 1798376780,
+"updated_at": 1798376780,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
+"title": "Stranger Things",
+"year": "2016",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/stranger-things/#season-01e05",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 12.0,
+"gain": 5.68,
+"q": 0.8,
+"biquads": {
+"96000": {
+"b": [
+"1.0001612509153703",
+"-1.9991660165880045",
+"0.9990056207369162"
+],
+"a": [
+"1.999166221805144",
+"-0.9991666664351473"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 17.77,
+"gain": 7.78,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0002022547683376",
+"-1.9992836064655448",
+"0.9990834678005012"
+],
+"a": [
+"1.9992842324941926",
+"-0.9992850965401909"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 30.24,
+"gain": 2.47,
+"q": 1.8,
+"biquads": {
+"96000": {
+"b": [
+"1.000156792594115",
+"-1.999042716639546",
+"0.9988898394228515"
+],
+"a": [
+"1.999042716639546",
+"-0.9990466320169664"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S01E05%29%20%28%2B3.5%20gain%29%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S01E05%29%20%28%2B3.5%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "01E05",
+"episode": "",
+"mv": "3.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65140227",
+"sortTitle": "stranger things",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
+"theMovieDB": "66732",
+"rating": "TV-14",
+"genres": [
+"Action & Adventure",
+"Mystery",
+"Sci-Fi & Fantasy"
+],
+"underlying": "Stranger Things (2016) (Season S01E05) (+3.5 gain) BEQ DTS-HD MA 5.1 remixmark",
+"digest": "b9ef0c430a7040273542fff0e8fb655848ac974105244680b8c49ad2023b31f0",
+"created_at": 1798376841,
+"updated_at": 1798376841,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
+"title": "Stranger Things",
+"year": "2016",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/stranger-things/#season-01e06",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 12.41,
+"gain": 8.5,
+"q": 1.01,
+"biquads": {
+"96000": {
+"b": [
+"1.0001988188260988",
+"-1.9993697938952084",
+"0.9991720508507523"
+],
+"a": [
+"1.9993701296265398",
+"-0.9993705339455199"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 12.41,
+"gain": 8.5,
+"q": 1.01,
+"biquads": {
+"96000": {
+"b": [
+"1.0001988188260988",
+"-1.9993697938952084",
+"0.9991720508507523"
+],
+"a": [
+"1.9993701296265398",
+"-0.9993705339455199"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 29.17,
+"gain": 0.33,
+"q": 0.95,
+"biquads": {
+"96000": {
+"b": [
+"1.000019103913008",
+"-1.9980076814821324",
+"0.9979922887143866"
+],
+"a": [
+"1.9980077506578557",
+"-0.9980113234516712"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 29.17,
+"gain": 0.33,
+"q": 0.95,
+"biquads": {
+"96000": {
+"b": [
+"1.000019103913008",
+"-1.9980076814821324",
+"0.9979922887143866"
+],
+"a": [
+"1.9980077506578557",
+"-0.9980113234516712"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 29.17,
+"gain": 0.33,
+"q": 0.95,
+"biquads": {
+"96000": {
+"b": [
+"1.000019103913008",
+"-1.9980076814821324",
+"0.9979922887143866"
+],
+"a": [
+"1.9980077506578557",
+"-0.9980113234516712"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 18.31,
+"gain": -1.21,
+"q": 1.13,
+"biquads": {
+"96000": {
+"b": [
+"0.999963028508882",
+"-1.9989010598925405",
+"0.9989393701522385"
+],
+"a": [
+"1.9989009598354917",
+"-0.9989024987181697"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 29.99,
+"gain": 6.16,
+"q": 8.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000888295333077",
+"-1.9998240568631693",
+"0.9997390797415519"
+],
+"a": [
+"1.9998240568631693",
+"-0.9998279092748598"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 50.17,
+"gain": 0.37,
+"q": 2.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0000254188427424",
+"-1.9988210286856718",
+"0.9988063856879809"
+],
+"a": [
+"1.9988210286856718",
+"-0.9988318045307233"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S01E06%29%20%28%2B3.0%20gain%29%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S01E06%29%20%28%2B3.0%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "01E06",
+"episode": "",
+"mv": "3.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65140227",
+"sortTitle": "stranger things",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
+"theMovieDB": "66732",
+"rating": "TV-14",
+"genres": [
+"Action & Adventure",
+"Mystery",
+"Sci-Fi & Fantasy"
+],
+"underlying": "Stranger Things (2016) (Season S01E06) (+3.0 gain) BEQ DTS-HD MA 5.1 remixmark",
+"digest": "add8c1ddb5da85a8c508c7d4c622f68da4b3e2cabb834271f7e750f86e903ba2",
+"created_at": 1798376901,
+"updated_at": 1798376901,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
+"title": "Stranger Things",
+"year": "2016",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/stranger-things/#season-01e07",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 12.0,
+"gain": 5.01,
+"q": 0.85,
+"biquads": {
+"96000": {
+"b": [
+"1.0001337388486382",
+"-1.999199758538586",
+"0.9990668424175952"
+],
+"a": [
+"1.9991999388417039",
+"-0.9992004009631156"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 12.0,
+"gain": 5.01,
+"q": 0.85,
+"biquads": {
+"96000": {
+"b": [
+"1.0001337388486382",
+"-1.999199758538586",
+"0.9990668424175952"
+],
+"a": [
+"1.9991999388417039",
+"-0.9992004009631156"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 16.92,
+"gain": 6.02,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001485037265763",
+"-1.9992826221603153",
+"0.9991358520878767"
+],
+"a": [
+"1.999283055543914",
+"-0.9992839224308545"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 30.0,
+"gain": 0.88,
+"q": 0.5,
+"biquads": {
+"96000": {
+"b": [
+"1.0001986432646155",
+"-1.996270092688319",
+"0.996075297554122"
+],
+"a": [
+"1.996270092688319",
+"-0.9962739408187374"
+]
+}
+}
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 0.35,
+"q": 0.85,
+"biquads": {
+"96000": {
+"b": [
+"1.000007758304643",
+"-1.999237581862277",
+"0.9992302604774685"
+],
+"a": [
+"1.9992375904901725",
+"-0.9992380101542161"
+]
+}
+},
+"count": 1
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S01E07%29%20%28%2B3.0%20gain%29%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S01E07%29%20%28%2B3.0%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "01E07",
+"episode": "",
+"mv": "3.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65140227",
+"sortTitle": "stranger things",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
+"theMovieDB": "66732",
+"rating": "TV-14",
+"genres": [
+"Action & Adventure",
+"Mystery",
+"Sci-Fi & Fantasy"
+],
+"underlying": "Stranger Things (2016) (Season S01E07) (+3.0 gain) BEQ DTS-HD MA 5.1 remixmark",
+"digest": "7c6345d737af900cdffc690a97d4881363d029fc2c89afed608d24734dc6f5bb",
+"created_at": 1798376991,
+"updated_at": 1798376991,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
+"title": "Stranger Things",
+"year": "2016",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/stranger-things/#season-01e08",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.69,
+"gain": 7.6,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001543378925637",
+"-1.9994374268639374",
+"0.9992838469389363"
+],
+"a": [
+"1.9994376478609837",
+"-0.999437963834454"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.69,
+"gain": 7.6,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001543378925637",
+"-1.9994374268639374",
+"0.9992838469389363"
+],
+"a": [
+"1.9994376478609837",
+"-0.999437963834454"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.75,
+"gain": 6.46,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0002522948177894",
+"-1.9988790969763515",
+"0.9986312456267855"
+],
+"a": [
+"1.9988802626419773",
+"-0.998882374778949"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 46.63,
+"gain": 1.77,
+"q": 1.6,
+"biquads": {
+"96000": {
+"b": [
+"1.0001945179208682",
+"-1.9982695011267169",
+"0.998084289437339"
+],
+"a": [
+"1.9982695011267169",
+"-0.9982788073582072"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S01E08%29%20%28%2B2.5%20gain%29%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S01E08%29%20%28%2B2.5%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "01E08",
+"episode": "",
+"mv": "2.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65140227",
+"sortTitle": "stranger things",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
+"theMovieDB": "66732",
+"rating": "TV-14",
+"genres": [
+"Action & Adventure",
+"Mystery",
+"Sci-Fi & Fantasy"
+],
+"underlying": "Stranger Things (2016) (Season S01E08) (+2.5 gain) BEQ DTS-HD MA 5.1 remixmark",
+"digest": "f86947d01b23d382934dd5f6c2e40dfd228850d876d9b40f7b8be6908a2d88f9",
+"created_at": 1798377051,
+"updated_at": 1798377051,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
+"title": "Stranger Things",
+"year": "2016",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/stranger-things/#season-02",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 14.2,
+"gain": -6.33,
+"q": 0.8,
+"biquads": {
+"96000": {
+"b": [
+"0.9997871557698977",
+"-1.9986061488336129",
+"0.99881959263567"
+],
+"a": [
+"1.9986058273053393",
+"-0.998607069933841"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 12.98,
+"gain": 1.94,
+"q": 1.52,
+"biquads": {
+"96000": {
+"b": [
+"1.000031256427501",
+"-1.9994708592141492",
+"0.9994404095606203"
+],
+"a": [
+"1.9994709399584054",
+"-0.9994715852438645"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 22.04,
+"gain": 7.71,
+"q": 0.96,
+"biquads": {
+"96000": {
+"b": [
+"1.000336466786354",
+"-1.998794858944604",
+"0.9984616335325309"
+],
+"a": [
+"1.9987958125190788",
+"-0.9987971467444102"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 27.07,
+"gain": 4.54,
+"q": 0.68,
+"biquads": {
+"96000": {
+"b": [
+"1.0003414568367381",
+"-1.9977130432493306",
+"0.9973756583168839"
+],
+"a": [
+"1.9977138720338896",
+"-0.997716286369063"
+]
+}
+},
+"count": 1
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S02%29%20%28%2B4.0%20gain%29%20DTS-HD%20MA%205.1%20%28Revision%20ba4d89d01e22%29.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S02%29%20%28%2B4.0%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum%20%28Revision%20ba4d89d01e22%29.jpg"
+],
+"warning": "",
+"season": "02",
+"episode": "",
+"mv": "4.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65140235",
+"sortTitle": "stranger things",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
+"theMovieDB": "66732",
+"rating": "TV-14",
+"genres": [
+"Action & Adventure",
+"Mystery",
+"Sci-Fi & Fantasy"
+],
+"underlying": "Stranger Things (2016) (Season S02) BEQ DTS-HD MA 5.1 remixmark",
+"digest": "920864a0f6af7a4d249a4f90e02f948f2335f7bb0c80f77ae55a4f31e92d85ec",
+"created_at": 1798377263,
+"updated_at": 1798377263,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
+"title": "Stranger Things",
+"year": "2016",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "TV",
+"author": "remixmark",
 "catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/stranger-things/#season-02e01",
 "filters": [
 {
@@ -2061898,6 +2063171,151 @@
 "digest": "9805cfad9967a7ee042f0ba76aa39ad5ed4e4d9c72a244311a2400d5c559f7dc",
 "created_at": 1798341112,
 "updated_at": 1798341112,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
+"title": "Stranger Things",
+"year": "2016",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/stranger-things/#season-03",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 13.57,
+"gain": 8.33,
+"q": 0.92,
+"biquads": {
+"96000": {
+"b": [
+"1.0002337890766204",
+"-1.9992398237611964",
+"0.9990073083696512"
+],
+"a": [
+"1.9992402165238072",
+"-0.9992407046836608"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 23.68,
+"gain": 3.68,
+"q": 1.32,
+"biquads": {
+"96000": {
+"b": [
+"1.0001247856995985",
+"-1.9989419752419484",
+"0.9988201567733321"
+],
+"a": [
+"1.9989424876290707",
+"-0.9989444300858084"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 35.77,
+"gain": 0.95,
+"q": 0.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0002127495572901",
+"-1.9924299447956768",
+"0.9922229623617419"
+],
+"a": [
+"1.9924302435436647",
+"-0.9924354131710437"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 84.33,
+"gain": 0.11,
+"q": 1.83,
+"biquads": {
+"96000": {
+"b": [
+"1.0000096309431155",
+"-1.9969675856596403",
+"0.9969885657522916"
+],
+"a": [
+"1.9969677782698525",
+"-0.9969980040851948"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 14.67,
+"gain": 4.7,
+"q": 0.88,
+"biquads": {
+"96000": {
+"b": [
+"1.0001481039454991",
+"-1.9990464697174621",
+"0.99889957350401"
+],
+"a": [
+"1.9990467220711303",
+"-0.9990474250958411"
+]
+}
+},
+"count": 1
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S03%29%20%28-0.5%20gain%29%20DTS-HD%20MA%205.1%20%28Revision%20c9967fc84899%29.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S03%29%20%28-0.5%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum%20%28Revision%20c9967fc84899%29.jpg"
+],
+"warning": "",
+"season": "03",
+"episode": "",
+"mv": "-0.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65140233",
+"sortTitle": "stranger things",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
+"theMovieDB": "66732",
+"rating": "TV-14",
+"genres": [
+"Action & Adventure",
+"Mystery",
+"Sci-Fi & Fantasy"
+],
+"underlying": "Stranger Things (2016) (Season S03) BEQ DTS-HD MA 5.1 remixmark",
+"digest": "ab5ca2b70ca99b9c64877aafdd2b60994e367c719c252751ecd2cc242ccff5ef",
+"created_at": 1798377143,
+"updated_at": 1798377143,
 "audioCodecs": [
 "DTS-HD MA"
 ],
