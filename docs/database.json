@@ -2062624,6 +2062624,151 @@
 "title": "Stranger Things",
 "year": "2016",
 "audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/stranger-things/#season-03e05",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 14.72,
+"gain": 1.45,
+"q": 2.6,
+"biquads": {
+"96000": {
+"b": [
+"1.0000155050470265",
+"-1.9996437313893165",
+"0.9996292351437401"
+],
+"a": [
+"1.9996438089396327",
+"-0.9996446626404508"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 11.86,
+"gain": 6.44,
+"q": 0.82,
+"biquads": {
+"96000": {
+"b": [
+"1.000176516547274",
+"-1.9992131998862186",
+"0.9990375559403374"
+],
+"a": [
+"1.9992134283197434",
+"-0.9992138440540864"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 22.66,
+"gain": 9.38,
+"q": 0.99,
+"biquads": {
+"96000": {
+"b": [
+"1.0004097671716399",
+"-1.998854502863216",
+"0.998448507840566"
+],
+"a": [
+"1.9988557483791465",
+"-0.9988570294962755"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 102.65,
+"gain": 0.37,
+"q": 0.62,
+"biquads": {
+"96000": {
+"b": [
+"1.0001152635147812",
+"-1.989290953062901",
+"0.9892215524746077"
+],
+"a": [
+"1.9892919093802184",
+"-0.9893358596720713"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 14.5,
+"gain": 0.01,
+"q": 0.94,
+"biquads": {
+"96000": {
+"b": [
+"1.00000029069835",
+"-1.9989903008968501",
+"0.9989909109067271"
+],
+"a": [
+"1.998990301415041",
+"-0.998991201086886"
+]
+}
+},
+"count": 1
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S03E05%29%20%28%2B0.0%20gain%29%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S03E05%29%20%28%2B0.0%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "03E05",
+"episode": "",
+"mv": "0.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65139729",
+"sortTitle": "stranger things",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
+"theMovieDB": "66732",
+"rating": "TV-14",
+"genres": [
+"Action & Adventure",
+"Mystery",
+"Sci-Fi & Fantasy"
+],
+"underlying": "Stranger Things (2016) (Season S03E05) (+0.0 gain) BEQ DTS-HD MA 5.1 remixmark",
+"digest": "a494a73328b42611dd72fbde2cd3062508ac32508f5cb65a0f9fffe07a7dfd49",
+"created_at": 1798347383,
+"updated_at": 1798347383,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
+"title": "Stranger Things",
+"year": "2016",
+"audioTypes": [
 "Atmos"
 ],
 "content_type": "TV",
