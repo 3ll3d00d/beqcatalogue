@@ -2060662,6 +2060662,131 @@
 "title": "Stranger Things",
 "year": "2016",
 "audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/stranger-things/#season-02e01",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 12.58,
+"gain": 0.01,
+"q": 0.97,
+"biquads": {
+"96000": {
+"b": [
+"1.0000002444025247",
+"-1.9991511028415763",
+"0.9991515364618555"
+],
+"a": [
+"1.9991511032316531",
+"-0.9991517804743034"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 17.47,
+"gain": 2.86,
+"q": 2.2,
+"biquads": {
+"96000": {
+"b": [
+"1.0000429290964217",
+"-1.9995201278879602",
+"0.9994787397790782"
+],
+"a": [
+"1.9995203440507747",
+"-0.9995214527126857"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 34.31,
+"gain": 5.53,
+"q": 0.91,
+"biquads": {
+"96000": {
+"b": [
+"1.0003948315136026",
+"-1.997892350585028",
+"0.9975044445838527"
+],
+"a": [
+"1.9978939813562253",
+"-0.9978976453262578"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.56,
+"gain": 2.09,
+"q": 0.54,
+"biquads": {
+"96000": {
+"b": [
+"1.0001863671309037",
+"-1.99708433887151",
+"0.9969011235208229"
+],
+"a": [
+"1.9970846758910676",
+"-0.9970871536321693"
+]
+}
+},
+"count": 1
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S02E01%29%20%28%2B4.0%20gain%29%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S02E01%29%20%28%2B4.0%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "02E01",
+"episode": "",
+"mv": "4.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65139419",
+"sortTitle": "stranger things",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
+"theMovieDB": "66732",
+"rating": "TV-14",
+"genres": [
+"Action & Adventure",
+"Mystery",
+"Sci-Fi & Fantasy"
+],
+"underlying": "Stranger Things (2016) (Season S02E01) (+4.0 gain) BEQ DTS-HD MA 5.1 remixmark",
+"digest": "96942d03707cbc233a880de006ef7f233e3a96abde50010ac7920409a1e38667",
+"created_at": 1798334923,
+"updated_at": 1798334923,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
+"title": "Stranger Things",
+"year": "2016",
+"audioTypes": [
 "Atmos"
 ],
 "content_type": "TV",
