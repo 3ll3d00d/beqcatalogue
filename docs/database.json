@@ -2062316,6 +2062316,131 @@
 "title": "Stranger Things",
 "year": "2016",
 "audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/stranger-things/#season-03e03",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 11.64,
+"gain": 7.56,
+"q": 0.77,
+"biquads": {
+"96000": {
+"b": [
+"1.00021703412623",
+"-1.9992037579834556",
+"0.9989876203575154"
+],
+"a": [
+"1.9992040185093245",
+"-0.9992043939578769"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 17.58,
+"gain": 2.15,
+"q": 1.8,
+"biquads": {
+"96000": {
+"b": [
+"1.00003965208464",
+"-1.999397977645895",
+"0.9993598234326372"
+],
+"a": [
+"1.9993981418661921",
+"-0.9993993112969801"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.99,
+"gain": 5.62,
+"q": 1.1,
+"biquads": {
+"96000": {
+"b": [
+"1.0002515436324355",
+"-1.9986823771208744",
+"0.9984348296612511"
+],
+"a": [
+"1.998683329008366",
+"-0.998685421406195"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 40.46,
+"gain": 4.18,
+"q": 0.58,
+"biquads": {
+"96000": {
+"b": [
+"1.0005503621334857",
+"-1.9959528292726147",
+"0.9954113692045427"
+],
+"a": [
+"1.9959545294941112",
+"-0.9959600311165319"
+]
+}
+},
+"count": 1
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S03E03%29%20%28%2B0.5%20gain%29%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S03E03%29%20%28%2B0.5%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "03E03",
+"episode": "",
+"mv": "0.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65139729",
+"sortTitle": "stranger things",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
+"theMovieDB": "66732",
+"rating": "TV-14",
+"genres": [
+"Action & Adventure",
+"Mystery",
+"Sci-Fi & Fantasy"
+],
+"underlying": "Stranger Things (2016) (Season S03E03) (+0.5 gain) BEQ DTS-HD MA 5.1 remixmark",
+"digest": "2634bd9ff997cf622a04592c398a75c8006232c6ecf8d30c22b3d203eb8c1b35",
+"created_at": 1798346482,
+"updated_at": 1798346482,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
+"title": "Stranger Things",
+"year": "2016",
+"audioTypes": [
 "Atmos"
 ],
 "content_type": "TV",
