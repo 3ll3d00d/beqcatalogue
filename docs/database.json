@@ -1893057,6 +1893057,230 @@
 "filterAuthor": "model"
 },
 {
+"title": "Jackie Brown",
+"year": "1997",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/jackie-brown/#dts-hd-ma-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 3.19,
+"q": 0.9,
+"biquads": {
+"96000": {
+"b": [
+"1.0002007481840407",
+"-1.9980077912177943",
+"0.9978116708674493"
+],
+"a": [
+"1.9980085024512066",
+"-0.998011707818077"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 3.19,
+"q": 0.9,
+"biquads": {
+"96000": {
+"b": [
+"1.0002007481840407",
+"-1.9980077912177943",
+"0.9978116708674493"
+],
+"a": [
+"1.9980085024512066",
+"-0.998011707818077"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 3.19,
+"q": 0.9,
+"biquads": {
+"96000": {
+"b": [
+"1.0002007481840407",
+"-1.9980077912177943",
+"0.9978116708674493"
+],
+"a": [
+"1.9980085024512066",
+"-0.998011707818077"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 3.19,
+"q": 0.9,
+"biquads": {
+"96000": {
+"b": [
+"1.0002007481840407",
+"-1.9980077912177943",
+"0.9978116708674493"
+],
+"a": [
+"1.9980085024512066",
+"-0.998011707818077"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 13.96,
+"gain": -3.91,
+"q": 1.5,
+"biquads": {
+"96000": {
+"b": [
+"0.9999312342669023",
+"-1.9993177009667018",
+"0.9993871330308561"
+],
+"a": [
+"1.999317511543476",
+"-0.9993185567209842"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 13.96,
+"gain": -3.91,
+"q": 1.5,
+"biquads": {
+"96000": {
+"b": [
+"0.9999312342669023",
+"-1.9993177009667018",
+"0.9993871330308561"
+],
+"a": [
+"1.999317511543476",
+"-0.9993185567209842"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 13.96,
+"gain": -3.91,
+"q": 1.5,
+"biquads": {
+"96000": {
+"b": [
+"0.9999312342669023",
+"-1.9993177009667018",
+"0.9993871330308561"
+],
+"a": [
+"1.999317511543476",
+"-0.9993185567209842"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 50.0,
+"gain": -0.74,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999535454503811",
+"-1.998851644720054",
+"0.9989088023746097"
+],
+"a": [
+"1.998851644720054",
+"-0.9988623478249906"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 54.0,
+"gain": 0.7,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000474576083491",
+"-1.9988565888152967",
+"0.9988216153486944"
+],
+"a": [
+"1.9988565888152967",
+"-0.9988690729570435"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Jackie%20Brown%20%281997%29%20%28%2B8.0%20gain%29%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Jackie%20Brown%20%281997%29%20%28%2B8.0%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "8.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65140631",
+"sortTitle": "jackie brown",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "Jackie Brown is a flight attendant who gets caught in the middle of smuggling cash into the country for her gunrunner boss. When the cops try to use Jackie to get to her boss, she hatches a plan \u2014 with help from a bail bondsman \u2014 to keep the money for herself.",
+"theMovieDB": "184",
+"rating": "R",
+"runtime": "154",
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Jackie Brown (1997) (+8.0 gain) BEQ DTS-HD MA 5.1 remixmark",
+"digest": "7755c049052cc91c68981bc77bce2b294d8fa3a043cee5e0d1b93e505493df76",
+"created_at": 1798387509,
+"updated_at": 1798387509,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
 "title": "Jackpot!",
 "year": "2024",
 "audioTypes": [
