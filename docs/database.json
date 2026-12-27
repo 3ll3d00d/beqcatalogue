@@ -2061419,6 +2061419,188 @@
 "title": "Stranger Things",
 "year": "2016",
 "audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/stranger-things/#season-02e06",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": -6.37,
+"q": 0.7,
+"biquads": {
+"96000": {
+"b": [
+"0.999827628867532",
+"-1.9988770288733462",
+"0.9990496967098241"
+],
+"a": [
+"1.9988768683427687",
+"-0.9988774861079335"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 34.0,
+"gain": 2.14,
+"q": 1.1,
+"biquads": {
+"96000": {
+"b": [
+"1.0001248704160803",
+"-1.9980946733853304",
+"0.9979753987686545"
+],
+"a": [
+"1.998095284368831",
+"-0.998099658201234"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 34.0,
+"gain": 2.14,
+"q": 1.1,
+"biquads": {
+"96000": {
+"b": [
+"1.0001248704160803",
+"-1.9980946733853304",
+"0.9979753987686545"
+],
+"a": [
+"1.998095284368831",
+"-0.998099658201234"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 34.0,
+"gain": 2.14,
+"q": 1.1,
+"biquads": {
+"96000": {
+"b": [
+"1.0001248704160803",
+"-1.9980946733853304",
+"0.9979753987686545"
+],
+"a": [
+"1.998095284368831",
+"-0.998099658201234"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 36.33,
+"gain": -1.98,
+"q": 2.78,
+"biquads": {
+"96000": {
+"b": [
+"0.9999023479142917",
+"-1.999036227005458",
+"0.9991395302792057"
+],
+"a": [
+"1.999036227005458",
+"-0.9990418781934972"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 49.42,
+"gain": 0.61,
+"q": 2.05,
+"biquads": {
+"96000": {
+"b": [
+"1.000055373358514",
+"-1.9984673304623835",
+"0.9984224113255113"
+],
+"a": [
+"1.9984673304623835",
+"-0.9984777846840255"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 68.33,
+"gain": 0.61,
+"q": 0.97,
+"biquads": {
+"96000": {
+"b": [
+"1.0001615682854381",
+"-1.9955385268845773",
+"0.9953969146155562"
+],
+"a": [
+"1.9955385268845773",
+"-0.9955584829009946"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S02E06%29%20%28%2B4.0%20gain%29%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S02E06%29%20%28%2B4.0%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "02E06",
+"episode": "",
+"mv": "4.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65139419",
+"sortTitle": "stranger things",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
+"theMovieDB": "66732",
+"rating": "TV-14",
+"genres": [
+"Action & Adventure",
+"Mystery",
+"Sci-Fi & Fantasy"
+],
+"underlying": "Stranger Things (2016) (Season S02E06) (+4.0 gain) BEQ DTS-HD MA 5.1 remixmark",
+"digest": "98c1871393574437e3af31074eb5c35641b129ab03e16b00f06ddd62a506549c",
+"created_at": 1798338808,
+"updated_at": 1798338808,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
+"title": "Stranger Things",
+"year": "2016",
+"audioTypes": [
 "Atmos"
 ],
 "content_type": "TV",
