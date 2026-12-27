@@ -2,6 +2,28 @@
 
 * Author: remixmark
 
+## Season 04
+
+* Atmos
+
+
+**MV Adjustment:** -1.0 dB
+
+AI Created
+{ data-search-exclude }
+
+* [Forum Post](https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1819#post-65139279)
+
+* [Compare across authors](../compare/index.md?t=TV-stranger-things_66732)
+
+* Production Year: 2016
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S04%29%20%28%2B0.0%20gain%29%20Atmos%20%28Revision%2091baff248d9e%29.jpg)
+
+
+![img 0](https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S04%29%20%28%2B0.0%20gain%29%20Atmos%20Peak%20Spectrum%20%28Revision%2091baff248d9e%29.jpg)
+
 ## Season 04E01
 
 * Atmos
