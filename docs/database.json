@@ -2062769,6 +2062769,228 @@
 "title": "Stranger Things",
 "year": "2016",
 "audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/stranger-things/#season-03e06",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 13.9,
+"gain": 7.08,
+"q": 1.22,
+"biquads": {
+"96000": {
+"b": [
+"1.0001531383117446",
+"-1.999391063809253",
+"0.999239169195168"
+],
+"a": [
+"1.9993914104350212",
+"-0.9993919608811442"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 13.9,
+"gain": 7.08,
+"q": 1.22,
+"biquads": {
+"96000": {
+"b": [
+"1.0001531383117446",
+"-1.999391063809253",
+"0.999239169195168"
+],
+"a": [
+"1.9993914104350212",
+"-0.9993919608811442"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 28.45,
+"gain": 3.58,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001481151346543",
+"-1.9987051916955865",
+"0.9985613345179254"
+],
+"a": [
+"1.9987059108293868",
+"-0.9987087305187796"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 28.45,
+"gain": 3.58,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001481151346543",
+"-1.9987051916955865",
+"0.9985613345179254"
+],
+"a": [
+"1.9987059108293868",
+"-0.9987087305187796"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 28.45,
+"gain": 3.58,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001481151346543",
+"-1.9987051916955865",
+"0.9985613345179254"
+],
+"a": [
+"1.9987059108293868",
+"-0.9987087305187796"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 18.37,
+"gain": -4.09,
+"q": 0.7,
+"biquads": {
+"96000": {
+"b": [
+"0.9997973625320862",
+"-1.9980682137035777",
+"0.9982719923829595"
+],
+"a": [
+"1.9980678705409198",
+"-0.9980696980777037"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 27.5,
+"gain": -4.99,
+"q": 8.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999344914090993",
+"-1.9996969579329402",
+"0.9997657055722201"
+],
+"a": [
+"1.9996969579329402",
+"-0.9997001969813193"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 46.63,
+"gain": 3.46,
+"q": 1.32,
+"biquads": {
+"96000": {
+"b": [
+"1.000463113752994",
+"-1.9980979663791787",
+"0.9976441580588128"
+],
+"a": [
+"1.9980979663791787",
+"-0.9981072718118067"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 14.65,
+"gain": -0.08,
+"q": 6.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999992641194875",
+"-1.999838549266137",
+"0.9998402044474249"
+],
+"a": [
+"1.999838549266137",
+"-0.9998394685669123"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S03E06%29%20%28%2B0.0%20gain%29%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S03E06%29%20%28%2B0.0%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "03E06",
+"episode": "",
+"mv": "0.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65139729",
+"sortTitle": "stranger things",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
+"theMovieDB": "66732",
+"rating": "TV-14",
+"genres": [
+"Action & Adventure",
+"Mystery",
+"Sci-Fi & Fantasy"
+],
+"underlying": "Stranger Things (2016) (Season S03E06) (+0.0 gain) BEQ DTS-HD MA 5.1 remixmark",
+"digest": "297a2de30781298356390206fe0a48bf2337116dc2df00d989fa22ea3273008b",
+"created_at": 1798348103,
+"updated_at": 1798348103,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
+"title": "Stranger Things",
+"year": "2016",
+"audioTypes": [
 "Atmos"
 ],
 "content_type": "TV",
