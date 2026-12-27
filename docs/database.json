@@ -2061910,6 +2061910,189 @@
 "title": "Stranger Things",
 "year": "2016",
 "audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/stranger-things/#season-03e01",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 15.31,
+"gain": 8.5,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001906602344135",
+"-1.9993955374114982",
+"0.9992065145086152"
+],
+"a": [
+"1.9993960483920474",
+"-0.9993966637624798"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.31,
+"gain": 8.5,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001906602344135",
+"-1.9993955374114982",
+"0.9992065145086152"
+],
+"a": [
+"1.9993960483920474",
+"-0.9993966637624798"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 31.54,
+"gain": 4.33,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001988074539019",
+"-1.9985947399289583",
+"0.9984013961681366"
+],
+"a": [
+"1.9985958123555772",
+"-0.9985991311954191"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 31.54,
+"gain": 4.33,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001988074539019",
+"-1.9985947399289583",
+"0.9984013961681366"
+],
+"a": [
+"1.9985958123555772",
+"-0.9985991311954191"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 21.44,
+"gain": -4.51,
+"q": 0.59,
+"biquads": {
+"96000": {
+"b": [
+"0.9996905594613299",
+"-1.9972935817183415",
+"0.997604539059564"
+],
+"a": [
+"1.9972930654458294",
+"-0.9972956147934057"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 31.22,
+"gain": -2.48,
+"q": 8.0,
+"biquads": {
+"96000": {
+"b": [
+"0.999963417882353",
+"-1.9997012562015126",
+"0.999742012958365"
+],
+"a": [
+"1.9997012562015126",
+"-0.999705430840718"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 48.92,
+"gain": 3.52,
+"q": 1.22,
+"biquads": {
+"96000": {
+"b": [
+"1.0005348544017505",
+"-1.9978489924223992",
+"0.9973243786037397"
+],
+"a": [
+"1.9978489924223992",
+"-0.99785923300549"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S03E01%29%20%28-1.0%20gain%29%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S03E01%29%20%28-1.0%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "03E01",
+"episode": "",
+"mv": "-1.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65139729",
+"sortTitle": "stranger things",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
+"theMovieDB": "66732",
+"rating": "TV-14",
+"genres": [
+"Action & Adventure",
+"Mystery",
+"Sci-Fi & Fantasy"
+],
+"underlying": "Stranger Things (2016) (Season S03E01) (-1.0 gain) BEQ DTS-HD MA 5.1 remixmark",
+"digest": "360c3597f86ce3454cf7275dc054cfe161c54db7e53c264712434ef64319d25a",
+"created_at": 1798344718,
+"updated_at": 1798344718,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
+"title": "Stranger Things",
+"year": "2016",
+"audioTypes": [
 "Atmos"
 ],
 "content_type": "TV",
