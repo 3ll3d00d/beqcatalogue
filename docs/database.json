@@ -1828875,6 +1828875,131 @@
 "filterAuthor": "model"
 },
 {
+"title": "6 Underground",
+"year": "2019",
+"audioTypes": [
+"DD+ 5.1"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/6-underground/#dd-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 11.84,
+"gain": 12.9,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000392611182815",
+"-1.9992867109450518",
+"0.9988953612003233"
+],
+"a": [
+"1.999287198828666",
+"-0.9992874844995242"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 17.05,
+"gain": 12.69,
+"q": 1.4,
+"biquads": {
+"96000": {
+"b": [
+"1.000298063971142",
+"-1.9994453636529648",
+"0.9991498842973776"
+],
+"a": [
+"1.999446356137043",
+"-0.9994469557844411"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 35.77,
+"gain": 0.4,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000090442698932",
+"-1.9992233704509121",
+"0.9992199326249198"
+],
+"a": [
+"1.9992234966166829",
+"-0.9992288507290423"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 47.49,
+"gain": 3.24,
+"q": 0.6,
+"biquads": {
+"96000": {
+"b": [
+"1.0004835575764983",
+"-1.9952822039596652",
+"0.9948102608133184"
+],
+"a": [
+"1.9952840120227435",
+"-0.995292010326738"
+]
+}
+},
+"count": 1
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/6%20Underground%20%282019%29%20%28%2B7.0%20gain%29%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/6%20Underground%20%282019%29%20%28%2B7.0%20gain%29%20DD%2B%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "7.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1819#post-65139305",
+"sortTitle": "6 underground",
+"edition": "",
+"note": "Dialnorm Compensation: 4dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "After faking his death, a tech billionaire recruits a team of international operatives for a bold and bloody mission to take down a brutal dictator.",
+"theMovieDB": "509967",
+"rating": "R",
+"runtime": "128",
+"genres": [
+"Action",
+"Thriller"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "6 Underground (2019) (+7.0 gain) BEQ DD+ 5.1 remixmark",
+"digest": "cd917c4faade975e92256d27dfe185ec56fbc616f9e6c63a44060bb09c6ebb4a",
+"created_at": 1798331799,
+"updated_at": 1798331799,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
 "title": "A Bad Moms Christmas",
 "year": "2017",
 "audioTypes": [
