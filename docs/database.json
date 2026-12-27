@@ -2064409,6 +2064409,472 @@
 "title": "Stranger Things",
 "year": "2016",
 "audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/stranger-things/#season-03e07",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 16.82,
+"gain": 8.5,
+"q": 0.82,
+"biquads": {
+"96000": {
+"b": [
+"1.0003318673597827",
+"-1.998948028373325",
+"0.998618136804816"
+],
+"a": [
+"1.99894864498083",
+"-0.9989493875570935"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 16.82,
+"gain": 8.5,
+"q": 0.82,
+"biquads": {
+"96000": {
+"b": [
+"1.0003318673597827",
+"-1.998948028373325",
+"0.998618136804816"
+],
+"a": [
+"1.99894864498083",
+"-0.9989493875570935"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 16.82,
+"gain": 8.5,
+"q": 0.82,
+"biquads": {
+"96000": {
+"b": [
+"1.0003318673597827",
+"-1.998948028373325",
+"0.998618136804816"
+],
+"a": [
+"1.99894864498083",
+"-0.9989493875570935"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.0,
+"gain": 0.54,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0000203777115197",
+"-1.9987091260602101",
+"0.9986917336220152"
+],
+"a": [
+"1.9987092160314068",
+"-0.9987120213623385"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.0,
+"gain": 0.54,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0000203777115197",
+"-1.9987091260602101",
+"0.9986917336220152"
+],
+"a": [
+"1.9987092160314068",
+"-0.9987120213623385"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.0,
+"gain": 0.54,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0000203777115197",
+"-1.9987091260602101",
+"0.9986917336220152"
+],
+"a": [
+"1.9987092160314068",
+"-0.9987120213623385"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 19.23,
+"gain": -2.63,
+"q": 0.5,
+"biquads": {
+"96000": {
+"b": [
+"0.9998094106121509",
+"-1.99728693750887",
+"0.997478886576275"
+],
+"a": [
+"1.9972866970970677",
+"-0.9972885376002285"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 29.54,
+"gain": 4.06,
+"q": 8.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000569922130185",
+"-1.9998049745426711",
+"0.9997517199619825"
+],
+"a": [
+"1.9998049745426711",
+"-0.9998087121750011"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 51.79,
+"gain": 0.91,
+"q": 1.51,
+"biquads": {
+"96000": {
+"b": [
+"1.0001175195536198",
+"-1.9978605577253534",
+"0.9977545156465668"
+],
+"a": [
+"1.9978605577253534",
+"-0.9978720352001869"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S03E07%29%20%28-0.5%20gain%29%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S03E07%29%20%28-0.5%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "03E07",
+"episode": "",
+"mv": "-0.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65139729",
+"sortTitle": "stranger things",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
+"theMovieDB": "66732",
+"rating": "TV-14",
+"genres": [
+"Action & Adventure",
+"Mystery",
+"Sci-Fi & Fantasy"
+],
+"underlying": "Stranger Things (2016) (Season S03E07) (-0.5 gain) BEQ DTS-HD MA 5.1 remixmark",
+"digest": "ec7e6b9b3b8a31e1c3611294da99e11fb11a6419e374706a7e66d5a777e6ceae",
+"created_at": 1798384728,
+"updated_at": 1798384728,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
+"title": "Stranger Things",
+"year": "2016",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/stranger-things/#season-03e08",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 18.57,
+"gain": 7.93,
+"q": 0.95,
+"biquads": {
+"96000": {
+"b": [
+"1.0002947496018797",
+"-1.9989805942639611",
+"0.9986881752743089"
+],
+"a": [
+"1.9989812918995222",
+"-0.9989822272406271"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 18.57,
+"gain": 7.93,
+"q": 0.95,
+"biquads": {
+"96000": {
+"b": [
+"1.0002947496018797",
+"-1.9989805942639611",
+"0.9986881752743089"
+],
+"a": [
+"1.9989812918995222",
+"-0.9989822272406271"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 18.57,
+"gain": 7.93,
+"q": 0.95,
+"biquads": {
+"96000": {
+"b": [
+"1.0002947496018797",
+"-1.9989805942639611",
+"0.9986881752743089"
+],
+"a": [
+"1.9989812918995222",
+"-0.9989822272406271"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.53,
+"gain": 0.02,
+"q": 0.72,
+"biquads": {
+"96000": {
+"b": [
+"1.0000013883163608",
+"-1.9975896337767496",
+"0.997591260330432"
+],
+"a": [
+"1.9975896372437538",
+"-0.9975926451797887"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.53,
+"gain": 0.02,
+"q": 0.72,
+"biquads": {
+"96000": {
+"b": [
+"1.0000013883163608",
+"-1.9975896337767496",
+"0.997591260330432"
+],
+"a": [
+"1.9975896372437538",
+"-0.9975926451797887"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.53,
+"gain": 0.02,
+"q": 0.72,
+"biquads": {
+"96000": {
+"b": [
+"1.0000013883163608",
+"-1.9975896337767496",
+"0.997591260330432"
+],
+"a": [
+"1.9975896372437538",
+"-0.9975926451797887"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.53,
+"gain": 0.02,
+"q": 0.72,
+"biquads": {
+"96000": {
+"b": [
+"1.0000013883163608",
+"-1.9975896337767496",
+"0.997591260330432"
+],
+"a": [
+"1.9975896372437538",
+"-0.9975926451797887"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.16,
+"gain": -1.33,
+"q": 1.15,
+"biquads": {
+"96000": {
+"b": [
+"0.9999669406482081",
+"-1.999102946445965",
+"0.9991369173278418"
+],
+"a": [
+"1.9991028710318677",
+"-0.9991039333901476"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 29.99,
+"gain": 5.09,
+"q": 8.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000729163647943",
+"-1.9998131248534794",
+"0.9997440608793164"
+],
+"a": [
+"1.9998131248534794",
+"-0.9998169772441108"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 57.96,
+"gain": 0.92,
+"q": 0.86,
+"biquads": {
+"96000": {
+"b": [
+"1.0002332257800313",
+"-1.995810893809296",
+"0.9955920284122148"
+],
+"a": [
+"1.995810893809296",
+"-0.9958252541922458"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S03E08%29%20%28-2.5%20gain%29%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Stranger%20Things%20%282016%29%20%28Season%20S03E08%29%20%28-2.5%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "03E08",
+"episode": "",
+"mv": "-2.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65139729",
+"sortTitle": "stranger things",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
+"theMovieDB": "66732",
+"rating": "TV-14",
+"genres": [
+"Action & Adventure",
+"Mystery",
+"Sci-Fi & Fantasy"
+],
+"underlying": "Stranger Things (2016) (Season S03E08) (-2.5 gain) BEQ DTS-HD MA 5.1 remixmark",
+"digest": "e80e71a7c9abe6a07f5b5b5ce570c158fb4572adaee38b2a678b5ccc381de5e3",
+"created_at": 1798384871,
+"updated_at": 1798384871,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
+"title": "Stranger Things",
+"year": "2016",
+"audioTypes": [
 "Atmos"
 ],
 "content_type": "TV",
