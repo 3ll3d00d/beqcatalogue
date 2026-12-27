@@ -1867626,6 +1867626,189 @@
 "filterAuthor": "human"
 },
 {
+"title": "Ebenezer",
+"year": "2026",
+"audioTypes": [
+"DD+ 5.1"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/ebenezer/#dd-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 15.8,
+"gain": 4.13,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001232867588303",
+"-1.9990811149727807",
+"0.9989591839716822"
+],
+"a": [
+"1.9990813714928213",
+"-0.9990822142104716"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.8,
+"gain": 4.13,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001232867588303",
+"-1.9990811149727807",
+"0.9989591839716822"
+],
+"a": [
+"1.9990813714928213",
+"-0.9990822142104716"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.8,
+"gain": 4.13,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001232867588303",
+"-1.9990811149727807",
+"0.9989591839716822"
+],
+"a": [
+"1.9990813714928213",
+"-0.9990822142104716"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.8,
+"gain": 4.13,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001232867588303",
+"-1.9990811149727807",
+"0.9989591839716822"
+],
+"a": [
+"1.9990813714928213",
+"-0.9990822142104716"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 27.41,
+"gain": 3.07,
+"q": 0.7,
+"biquads": {
+"96000": {
+"b": [
+"1.0002267704960568",
+"-1.9976533950747475",
+"0.9974304605569194"
+],
+"a": [
+"1.9976539661304131",
+"-0.9976566599973107"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 16.6,
+"gain": -0.53,
+"q": 6.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999944751080341",
+"-1.9998121495598042",
+"0.9998188547530207"
+],
+"a": [
+"1.9998121495598042",
+"-0.9998133298610549"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 38.0,
+"gain": 0.71,
+"q": 2.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000508086430537",
+"-1.9988007845318871",
+"0.9987561578332909"
+],
+"a": [
+"1.9988007845318871",
+"-0.9988069664763447"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Ebenezer%20%282026%29%20%28%2B4.0%20gain%29%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Ebenezer%20%282026%29%20%28%2B4.0%20gain%29%20DD%2B%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "4.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65140777",
+"sortTitle": "ebenezer",
+"edition": "",
+"note": "Dialnorm Compensation: 4dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
+"theMovieDB": "1567605",
+"rating": "PG-13",
+"runtime": "115",
+"genres": [
+"Fantasy",
+"Comedy"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Ebenezer (2026) (+4.0 gain) BEQ DD+ 5.1 remixmark",
+"digest": "a2b34aab9b30ff6b93de37a3c5e1569d5c7942ebdd7d75c80bcb94f6a73d6d47",
+"created_at": 1798390688,
+"updated_at": 1798390688,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
 "title": "Eddington",
 "year": "2025",
 "audioTypes": [
