@@ -2347305,6 +2347305,110 @@
 "filterAuthor": "human"
 },
 {
+"title": "12 12 12",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "TV",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/12-12-12/#season-01",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": -2.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"0.9999371510761697",
+"-1.999062234737223",
+"0.9991254544388002"
+],
+"a": [
+"1.9990621729060605",
+"-0.9990626673461326"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 7.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003541280953918",
+"-1.9985723174002294",
+"0.9982207512364719"
+],
+"a": [
+"1.9985730261796337",
+"-0.9985741705524592"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 32.0,
+"gain": -0.7,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"0.999971871245787",
+"-1.999269042130551",
+"0.9993015557804533"
+],
+"a": [
+"1.999269042130551",
+"-0.9992734270262402"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/%23/12%2012%2012/12%2012%2012%20S01E01-08%20(2026)%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/%23/12%2012%2012/12%2012%2012%20S01E01-08%20(2026)%20DD%2B%20Atmoshm.jpg"
+],
+"warning": "",
+"season": "01",
+"episode": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "12 12 12",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Apple TV+",
+"overview": "A heist takes 12 months to plan, 12 hours to execute\u2014and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
+"theMovieDB": "254630",
+"rating": "TV-MA",
+"genres": [
+"Action & Adventure",
+"Crime",
+"Drama"
+],
+"underlying": "12 12 12 (2026) (Season 01) (Apple TV+) BEQ DD+ Atmos",
+"digest": "893535986f571c9b2b0521d7f8afb0f017ea681cd48776d44c254291f7ef6b44",
+"created_at": 1798487889,
+"updated_at": 1798487889,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "3 Body Problem",
 "year": "2024",
 "audioTypes": [
