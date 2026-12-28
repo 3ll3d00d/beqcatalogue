@@ -2108687,6 +2108687,207 @@
 "filterAuthor": "human"
 },
 {
+"title": "Anniversary",
+"year": "2025",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/anniversary/#dd-atmos",
+"filters": [
+{
+"type": "PeakingEQ",
+"freq": 17.0,
+"gain": 5.0,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001082134811925",
+"-1.99972067830248",
+"0.9996137026332604"
+],
+"a": [
+"1.99972067830248",
+"-0.9997219161144529"
+]
+}
+}
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 27.0,
+"gain": -6.5,
+"q": 2.3,
+"biquads": {
+"96000": {
+"b": [
+"0.9997059252018973",
+"-1.998880525135345",
+"0.9991777209940756"
+],
+"a": [
+"1.998880525135345",
+"-0.998883646195973"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 65.0,
+"gain": 0.1,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000081573945283",
+"-1.998572971388609",
+"0.9985828997753039"
+],
+"a": [
+"1.998572971388609",
+"-0.9985910571698323"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.2,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000067620955594",
+"-1.9941592828797094",
+"0.9941262589221723"
+],
+"a": [
+"1.9941592828797094",
+"-0.9941938798777665"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/A/Anniversary/Anniversary%20(2025)%204K%20HDR%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/A/Anniversary/Anniversary%20(2025)%20DD%2B%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "anniversary",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "A close-knit family is caught in the turmoil of a controversial rising movement known as \"The Change.\u201d Ellen and Paul witness their lives fall apart when Ellen's former student Liz reappears and starts dating their son. As Liz becomes a part of the Taylor family, tensions rise and loyalties are tested.",
+"theMovieDB": "1126336",
+"rating": "R",
+"runtime": "112",
+"genres": [
+"Thriller",
+"Drama"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Anniversary (2025) BEQ DD+ Atmos",
+"digest": "f3e2b3e6e34365a0388054eb93d9b18757c5f7706f046c038cef81b13ecdf7b1",
+"created_at": 1798436565,
+"updated_at": 1798436565,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Another Simple Favor",
 "year": "2025",
 "audioTypes": [
@@ -2112038,6 +2112239,149 @@
 ],
 "audioChannelCounts": [
 ""
+],
+"filterAuthor": "human"
+},
+{
+"title": "Asylum: Twisted Horror and Fantasy Tales",
+"year": "2020",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/asylum-twisted-horror-and-fantasy-tales/#dts-hd-ma-51",
+"filters": [
+{
+"type": "PeakingEQ",
+"freq": 10.0,
+"gain": -6.4,
+"q": 6.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999589002592539",
+"-1.9998419110865857",
+"0.9998834391617947"
+],
+"a": [
+"1.9998419110865857",
+"-0.9998423394210486"
+]
+}
+}
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005069959941155",
+"-1.9982655815500239",
+"0.9977628251195103"
+],
+"a": [
+"1.9982668574314897",
+"-0.9982685452321594"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005069959941155",
+"-1.9982655815500239",
+"0.9977628251195103"
+],
+"a": [
+"1.9982668574314897",
+"-0.9982685452321594"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 36.0,
+"gain": -2.4,
+"q": 2.4,
+"biquads": {
+"96000": {
+"b": [
+"0.9998640114302406",
+"-1.998867890265894",
+"0.9990094273584237"
+],
+"a": [
+"1.998867890265894",
+"-0.9988734387886643"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/A/Asylum%20-%20Twisted%20Horror%20and%20Fantasy%20Tales/Asylum%20-%20Twisted%20Horror%20and%20Fantasy%20Tales%20(2020)%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/A/Asylum%20-%20Twisted%20Horror%20and%20Fantasy%20Tales/Asylum%20-%20Twisted%20Horror%20and%20Fantasy%20Tales%20(2020)%20DTS-HD%20MA%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "asylum: twisted horror and fantasy tales",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Brandon prepares to give his last stand-up comedy show. As his stories and jokes pass, the public begins to cheer up. But at that precise moment Brandon will realize that these stories have a strong relationship with his past. More than he imagines.",
+"theMovieDB": "704630",
+"rating": "",
+"runtime": "105",
+"genres": [
+"Comedy",
+"Horror",
+"Science Fiction"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Asylum- Twisted Horror and Fantasy Tales (2020) BEQ DTS-HD MA 5.1",
+"digest": "f803c7aba82da3683a358d1499f1aa879e518fffe405a518bbc86cb9ce5c11a6",
+"created_at": 1798436565,
+"updated_at": 1798436565,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
 ],
 "filterAuthor": "human"
 },
@@ -2162582,6 +2162926,188 @@
 "filterAuthor": "human"
 },
 {
+"title": "Ex Machina",
+"year": "2015",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/ex-machina/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002027506418185",
+"-1.9993065836021406",
+"0.9991045116430174"
+],
+"a": [
+"1.9993067878492643",
+"-0.9993070580377119"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002027506418185",
+"-1.9993065836021406",
+"0.9991045116430174"
+],
+"a": [
+"1.9993067878492643",
+"-0.9993070580377119"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 21.0,
+"gain": 5.8,
+"q": 2.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0002336756739783",
+"-1.9995060820879988",
+"0.9992742950529435"
+],
+"a": [
+"1.9995060820879988",
+"-0.9995079707269217"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 26.0,
+"gain": -5.9,
+"q": 2.1,
+"biquads": {
+"96000": {
+"b": [
+"0.9997196241953379",
+"-1.9988597001157855",
+"0.9991429700422637"
+],
+"a": [
+"1.9988597001157855",
+"-0.9988625942376015"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.2,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000067620955594",
+"-1.9941592828797094",
+"0.9941262589221723"
+],
+"a": [
+"1.9941592828797094",
+"-0.9941938798777665"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/E/Ex%20Machina/Ex%20Machina%20(2015)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/E/Ex%20Machina/Ex%20Machina%20(2015)%20DD%2B%205.1.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "ex machina",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Caleb, a coder at the world's largest internet company, wins a competition to spend a week at a private mountain retreat belonging to Nathan, the reclusive CEO of the company. But when Caleb arrives at the remote location he finds that he will have to participate in a strange and fascinating experiment in which he must interact with the world's first true artificial intelligence, housed in the body of a beautiful robot girl.",
+"theMovieDB": "264660",
+"rating": "R",
+"runtime": "108",
+"genres": [
+"Drama",
+"Science Fiction"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Ex Machina (2015) BEQ DD+",
+"digest": "1eb456bfb880c70ffdaf6ce9b6f1bd121e610dfcc1d669b138b846861a184ac9",
+"created_at": 1798436565,
+"updated_at": 1798436565,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Exhuma",
 "year": "2024",
 "audioTypes": [
@@ -2171611,6 +2172137,155 @@
 ],
 "audioChannelCounts": [
 "5.1"
+],
+"filterAuthor": "human"
+},
+{
+"title": "Frozen II",
+"year": "2019",
+"audioTypes": [
+"Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/frozen-ii/#atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000189874858758",
+"-1.999296548481444",
+"0.9991073330464498"
+],
+"a": [
+"1.999296739154978",
+"-0.9992970172316736"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000189874858758",
+"-1.999296548481444",
+"0.9991073330464498"
+],
+"a": [
+"1.999296739154978",
+"-0.9992970172316736"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000189874858758",
+"-1.999296548481444",
+"0.9991073330464498"
+],
+"a": [
+"1.999296739154978",
+"-0.9992970172316736"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 13.0,
+"gain": 3.1,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000508743760128",
+"-1.9997620409249284",
+"0.9997118904053363"
+],
+"a": [
+"1.9997620409249284",
+"-0.999762764781349"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 23.0,
+"gain": -0.5,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"0.999985559288621",
+"-1.9994814335666322",
+"0.9994981397606213"
+],
+"a": [
+"1.9994814335666322",
+"-0.9994836990492422"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/F/Frozen/Frozen%20II%20(2019)%20Atmos%20.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/F/Frozen/Frozen%20II%20(2019)%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "frozen ii",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Elsa, Anna, Kristoff and Olaf head far into the forest to learn the truth about an ancient mystery of their kingdom.",
+"theMovieDB": "330457",
+"rating": "PG",
+"runtime": "103",
+"genres": [
+"Family",
+"Animation",
+"Adventure",
+"Comedy",
+"Fantasy"
+],
+"altTitle": "",
+"collection": {
+"id": "386382",
+"name": "Frozen Collection"
+},
+"underlying": "Frozen II (2019) BEQ Atmos",
+"digest": "42f9eab842efc31b0e678a97d14cb63cd1fae898b57aa751abcecb0ee107547d",
+"created_at": 1798436565,
+"updated_at": 1798436565,
+"audioCodecs": [
+"Atmos"
+],
+"audioChannelCounts": [
+""
 ],
 "filterAuthor": "human"
 },
@@ -2190813,6 +2191488,168 @@
 ],
 "audioChannelCounts": [
 "5.1"
+],
+"filterAuthor": "human"
+},
+{
+"title": "Hurry Up Tomorrow",
+"year": "2026",
+"audioTypes": [
+"Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/hurry-up-tomorrow/#atmos",
+"filters": [
+{
+"type": "PeakingEQ",
+"freq": 15.0,
+"gain": 3.3,
+"q": 2.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000937907880756",
+"-1.9995931712865382",
+"0.9995003441313479"
+],
+"a": [
+"1.9995931712865382",
+"-0.9995941349194236"
+]
+}
+}
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 28.0,
+"gain": 7.2,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000260440943965",
+"-1.9995931292646818",
+"0.9993360460492495"
+],
+"a": [
+"1.9995931292646818",
+"-0.9995964869932147"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 30.0,
+"gain": -6.4,
+"q": 2.4,
+"biquads": {
+"96000": {
+"b": [
+"0.999691909984721",
+"-1.9988142988733255",
+"0.999126241923388"
+],
+"a": [
+"1.9988142988733255",
+"-0.998818151908109"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 89.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000334347804813",
+"-1.994191321378719",
+"0.9941917195780984"
+],
+"a": [
+"1.994191321378719",
+"-0.9942251543585798"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/H/Hurry%20Up%20Tomorrow/Hurry%20Up%20Tomorrow%20(2025)%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/H/Hurry%20Up%20Tomorrow/Hurry%20Up%20Tomorrow%20(2025)%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "hurry up tomorrow",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "A musician plagued by insomnia is pulled into an odyssey with a stranger who begins to unravel the very core of his existence.",
+"theMovieDB": "1093237",
+"rating": "R",
+"runtime": "105",
+"genres": [
+"Drama",
+"Music",
+"Thriller"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Hurry Up Tomorrow (2026) BEQ Atmos",
+"digest": "3484816d65fdd1df30bca53f431dde3cf815453588856364298d4b7c8132a3ae",
+"created_at": 1798436565,
+"updated_at": 1798436565,
+"audioCodecs": [
+"Atmos"
+],
+"audioChannelCounts": [
+""
 ],
 "filterAuthor": "human"
 },
@@ -2212799,6 +2213636,256 @@
 "filterAuthor": "human"
 },
 {
+"title": "Lightyear",
+"year": "2022",
+"audioTypes": [
+"Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/lightyear/#atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 32.0,
+"gain": -1.6,
+"q": 2.6,
+"biquads": {
+"96000": {
+"b": [
+"0.999925735249931",
+"-1.9991127526944539",
+"0.9991914019974301"
+],
+"a": [
+"1.9991127526944539",
+"-0.9991171372473612"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 70.0,
+"gain": 0.1,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000008784406157",
+"-1.998461785818272",
+"0.9984739754960419"
+],
+"a": [
+"1.998461785818272",
+"-0.9984827599021988"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/L/Lightyear/Lightyear%20(2022)%204K%20HDR%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/L/Lightyear/Lightyear%20(2022)%204K%20HDR%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "lightyear",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Legendary Space Ranger Buzz Lightyear embarks on an intergalactic adventure alongside a group of ambitious recruits and his robot companion Sox.",
+"theMovieDB": "718789",
+"rating": "PG",
+"runtime": "105",
+"genres": [
+"Animation",
+"Science Fiction",
+"Family",
+"Adventure"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Lightyear (2022) BEQ Atmos",
+"digest": "036d40154aee3beb1bf532c9f7aebf9639e9bcf7191d69f542fd21f9aa90cd3b",
+"created_at": 1798436565,
+"updated_at": 1798436565,
+"audioCodecs": [
+"Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "Lightyear",
+"year": "2022",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/lightyear/#dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 32.0,
+"gain": -1.6,
+"q": 2.6,
+"biquads": {
+"96000": {
+"b": [
+"0.999925735249931",
+"-1.9991127526944539",
+"0.9991914019974301"
+],
+"a": [
+"1.9991127526944539",
+"-0.9991171372473612"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 70.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000263132948846",
+"-1.995434232987458",
+"0.9954288620019887"
+],
+"a": [
+"1.995434232987458",
+"-0.9954551752968732"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/L/Lightyear/Lightyear%20(2022)%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/L/Lightyear/Lightyear%20(2022)%20DD%2B%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "lightyear",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disney+",
+"overview": "Legendary Space Ranger Buzz Lightyear embarks on an intergalactic adventure alongside a group of ambitious recruits and his robot companion Sox.",
+"theMovieDB": "718789",
+"rating": "PG",
+"runtime": "105",
+"genres": [
+"Animation",
+"Science Fiction",
+"Family",
+"Adventure"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Lightyear (2022) (Disney+) BEQ DD+ Atmos",
+"digest": "0754fe8f33ecffb94a75c5dd4a00dfc912fa8df0b4387b24a7886f7b6d3a9eb4",
+"created_at": 1798436565,
+"updated_at": 1798436565,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Lilo & Stitch",
 "year": "2025",
 "audioTypes": [
@@ -2223942,6 +2225029,298 @@
 ],
 "audioChannelCounts": [
 "5.1"
+],
+"filterAuthor": "human"
+},
+{
+"title": "Mission: Cross",
+"year": "2024",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/mission-cross/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 7.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000177038576006",
+"-1.999286367531921",
+"0.9991099696672101"
+],
+"a": [
+"1.999286544789957",
+"-0.9992868309851797"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 7.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000177038576006",
+"-1.999286367531921",
+"0.9991099696672101"
+],
+"a": [
+"1.999286544789957",
+"-0.9992868309851797"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 25.0,
+"gain": 4.2,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000133125723239",
+"-1.9995691355544742",
+"0.9994386865589852"
+],
+"a": [
+"1.9995691355544742",
+"-0.9995718122822242"
+]
+}
+}
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 9.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000686127803216",
+"-1.9979771143225424",
+"0.9972974523045667"
+],
+"a": [
+"1.997979200141575",
+"-0.9979814942887503"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 50.0,
+"gain": -0.9,
+"q": 2.8,
+"biquads": {
+"96000": {
+"b": [
+"0.9999394596258437",
+"-1.9987591627999945",
+"0.9988304057838812"
+],
+"a": [
+"1.9987591627999945",
+"-0.9987698654097249"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/M/Mission%20-%20Cross/Mission%20-%20Cross%20(2024)%20(ko)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/M/Mission%20-%20Cross/Mission%20-%20Cross%20(2024)%20(ko)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "mission: cross",
+"edition": "",
+"note": "",
+"language": "Korean",
+"source": "Netflix",
+"overview": "In the ultimate test of marriage, an agent-turned-househusband gets tangled in a perilous mission with his detective wife, who's clueless about his past.",
+"theMovieDB": "1002088",
+"rating": "R",
+"runtime": "100",
+"genres": [
+"Action",
+"Comedy"
+],
+"altTitle": "\ud06c\ub85c\uc2a4",
+"collection": {
+"id": "1579435",
+"name": "Mission: Cross Collection"
+},
+"underlying": "Mission- Cross (2024) (Netflix) BEQ DD+",
+"digest": "cc5c1d7c9dfea6d638aa9fb1a31a2cdd344b5ca63c83a840dad2904566666d8f",
+"created_at": 1798436565,
+"updated_at": 1798436565,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "Mission: Cross 2",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/mission-cross-2/#dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 9.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000362494692242",
+"-1.9990035467795435",
+"0.9986427165865691"
+],
+"a": [
+"1.999004100254313",
+"-0.9990046578040415"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 9.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000362494692242",
+"-1.9990035467795435",
+"0.9986427165865691"
+],
+"a": [
+"1.999004100254313",
+"-0.9990046578040415"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0006084428963844",
+"-1.997918347186967",
+"0.9973160082053688"
+],
+"a": [
+"1.9979201841382377",
+"-0.9979226141504823"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 40.0,
+"gain": -1.8,
+"q": 2.6,
+"biquads": {
+"96000": {
+"b": [
+"0.9998955382309201",
+"-1.9988769234355546",
+"0.9989882352674192"
+],
+"a": [
+"1.9988769234355546",
+"-0.9988837734983393"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 100.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000375537116137",
+"-1.9934710360146628",
+"0.9934761800497618"
+],
+"a": [
+"1.9934710360146628",
+"-0.9935137337613755"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/M/Mission%20-%20Cross/Mission%20-%20Cross%202%20(2026)%20(ko)%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/M/Mission%20-%20Cross/Mission%20-%20Cross%202%20(2026)%20(ko)%20DD%2B%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "mission: cross 2",
+"edition": "",
+"note": "",
+"language": "Korean",
+"source": "Netflix",
+"overview": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
+"theMovieDB": "1579433",
+"rating": "",
+"runtime": "113",
+"genres": [
+"Action",
+"Comedy"
+],
+"altTitle": "\ud06c\ub85c\uc2a4 2",
+"collection": {
+"id": "1579435",
+"name": "Mission: Cross Collection"
+},
+"underlying": "Mission- Cross 2 (2026) (Netflix) BEQ DD+ Atmos",
+"digest": "fcf6480cdfb6b2efd8da0562ab2681208409f9d6c67ab7ba6b8ba3fc850e9ab3",
+"created_at": 1798436565,
+"updated_at": 1798436565,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
 ],
 "filterAuthor": "human"
 },
@@ -2310816,6 +2312195,150 @@
 ],
 "audioChannelCounts": [
 "5.1",
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "The Only Living Pickpocket in New York",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/the-only-living-pickpocket-in-new-york/#dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 8.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0006472175187417",
+"-1.9979479439454748",
+"0.9973070086723911"
+],
+"a": [
+"1.9979499045168532",
+"-0.9979522656197546"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 8.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0006472175187417",
+"-1.9979479439454748",
+"0.9973070086723911"
+],
+"a": [
+"1.9979499045168532",
+"-0.9979522656197546"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 8.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0006472175187417",
+"-1.9979479439454748",
+"0.9973070086723911"
+],
+"a": [
+"1.9979499045168532",
+"-0.9979522656197546"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 40.0,
+"gain": -5.1,
+"q": 2.2,
+"biquads": {
+"96000": {
+"b": [
+"0.999645883938656",
+"-1.9983983780755483",
+"0.9987593425597232"
+],
+"a": [
+"1.9983983780755483",
+"-0.9984052264983793"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 100.0,
+"gain": 0.2,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000075110065843",
+"-1.9935081458550943",
+"0.9934757343308118"
+],
+"a": [
+"1.9935081458550943",
+"-0.993550844396655"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Only%20Living%20Pickpocket%20in%20New%20York/The%20Only%20Living%20Pickpocket%20in%20New%20York%20(2026)%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Only%20Living%20Pickpocket%20in%20New%20York/The%20Only%20Living%20Pickpocket%20in%20New%20York%20(2026)%20DD%2B%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "only living pickpocket in new york",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
+"theMovieDB": "1458099",
+"rating": "R",
+"runtime": "89",
+"genres": [
+"Drama",
+"Thriller",
+"Crime"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "The Only Living Pickpocket in New York (2026) BEQ DD+ Atmos",
+"digest": "aa0825572b3dc5db1348a46577e62ffe4b582210cbde66d3e32c69913ab63073",
+"created_at": 1798436565,
+"updated_at": 1798436565,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
 ""
 ],
 "filterAuthor": "human"
