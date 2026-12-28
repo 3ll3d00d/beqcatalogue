@@ -1863554,6 +1863554,170 @@
 "filterAuthor": "human"
 },
 {
+"title": "Digger",
+"year": "2026",
+"audioTypes": [
+"DD+ 5.1"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/digger/#dd-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 13.9,
+"gain": 10.31,
+"q": 1.5,
+"biquads": {
+"96000": {
+"b": [
+"1.0001828489166265",
+"-1.999548351819771",
+"0.999367000858978"
+],
+"a": [
+"1.999548872254115",
+"-0.999549329341261"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.72,
+"gain": 0.14,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000023606143522",
+"-1.9994165154810866",
+"0.9994172370894291"
+],
+"a": [
+"1.9994165401217527",
+"-0.9994195730631147"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 39.09,
+"gain": 2.38,
+"q": 1.69,
+"biquads": {
+"96000": {
+"b": [
+"1.0001041599457687",
+"-1.9985807612618978",
+"0.998484102703745"
+],
+"a": [
+"1.998581660204647",
+"-0.9985873637067649"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 41.21,
+"gain": 2.45,
+"q": 0.79,
+"biquads": {
+"96000": {
+"b": [
+"1.0002410858614748",
+"-1.996816021540353",
+"0.9965832990620129"
+],
+"a": [
+"1.996817049302306",
+"-0.9968233571615343"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 18.08,
+"gain": 10.45,
+"q": 0.97,
+"biquads": {
+"96000": {
+"b": [
+"1.0007786561468501",
+"-1.9993303484592342",
+"0.9985530921218917"
+],
+"a": [
+"1.9993303484592342",
+"-0.9993317482687417"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 10.98,
+"gain": -8.95,
+"q": 1.2,
+"biquads": {
+"96000": {
+"b": [
+"0.9996777919376754",
+"-1.9989974968812343",
+"0.999320221127274"
+],
+"a": [
+"1.9989974968812343",
+"-0.9989980130649495"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Digger%20%282026%29%20%28%2B5.5%20gain%29%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Digger%20%282026%29%20%28%2B5.5%20gain%29%20DD%2B%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "5.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65142343",
+"sortTitle": "digger",
+"edition": "",
+"note": "Dialnorm Compensation: 6dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+"theMovieDB": "1248832",
+"rating": "R",
+"runtime": "129",
+"genres": [
+"Comedy",
+"Drama",
+"Science Fiction"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Digger (2026) (+5.5 gain) BEQ DD+ 5.1 remixmark",
+"digest": "47aac1d038eddad1f45f750f85a533868bf824d51f64c2795e110804d3471536",
+"created_at": 1798427438,
+"updated_at": 1798427438,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
 "title": "Dinner for Schmucks",
 "year": "2010",
 "audioTypes": [
@@ -1960893,6 +1961057,250 @@
 ""
 ],
 "filterAuthor": "human"
+},
+{
+"title": "The Hunger Games: Sunrise on the Reaping",
+"year": "2026",
+"audioTypes": [
+"DD+ 5.1"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/the-hunger-games-sunrise-on-the-reaping/#dd-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 15.09,
+"gain": 7.65,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001688043439587",
+"-1.9993895362269622",
+"0.999222246536893"
+],
+"a": [
+"1.999389979659622",
+"-0.9993906074481923"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.09,
+"gain": 7.65,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001688043439587",
+"-1.9993895362269622",
+"0.999222246536893"
+],
+"a": [
+"1.999389979659622",
+"-0.9993906074481923"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.09,
+"gain": 7.65,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001688043439587",
+"-1.9993895362269622",
+"0.999222246536893"
+],
+"a": [
+"1.999389979659622",
+"-0.9993906074481923"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 40.0,
+"gain": 5.0,
+"q": 0.65,
+"biquads": {
+"96000": {
+"b": [
+"1.0005816182984477",
+"-1.996511117359682",
+"0.9959386229604418"
+],
+"a": [
+"1.9965131139365002",
+"-0.9965182446820716"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 40.0,
+"gain": 5.0,
+"q": 0.65,
+"biquads": {
+"96000": {
+"b": [
+"1.0005816182984477",
+"-1.996511117359682",
+"0.9959386229604418"
+],
+"a": [
+"1.9965131139365002",
+"-0.9965182446820716"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 40.0,
+"gain": 5.0,
+"q": 0.65,
+"biquads": {
+"96000": {
+"b": [
+"1.0005816182984477",
+"-1.996511117359682",
+"0.9959386229604418"
+],
+"a": [
+"1.9965131139365002",
+"-0.9965182446820716"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 40.0,
+"gain": 5.0,
+"q": 0.65,
+"biquads": {
+"96000": {
+"b": [
+"1.0005816182984477",
+"-1.996511117359682",
+"0.9959386229604418"
+],
+"a": [
+"1.9965131139365002",
+"-0.9965182446820716"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 23.24,
+"gain": -7.87,
+"q": 1.2,
+"biquads": {
+"96000": {
+"b": [
+"0.999710106470227",
+"-1.9984089253252808",
+"0.9987002884383612"
+],
+"a": [
+"1.9984078418224782",
+"-0.9984114784113904"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 23.29,
+"gain": -8.0,
+"q": 3.41,
+"biquads": {
+"96000": {
+"b": [
+"0.9997868629577624",
+"-1.9992894546840694",
+"0.9995049144756601"
+],
+"a": [
+"1.9992894546840694",
+"-0.9992917774334226"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 44.0,
+"gain": -6.86,
+"q": 1.51,
+"biquads": {
+"96000": {
+"b": [
+"0.999228246482319",
+"-1.9971650848049163",
+"0.9979451198051953"
+],
+"a": [
+"1.9971650848049163",
+"-0.9971733662875143"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/The%20Hunger%20Games%20-%20Sunrise%20on%20the%20Reaping%20%282026%29%20%28%2B2.5%20gain%29%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/The%20Hunger%20Games%20-%20Sunrise%20on%20the%20Reaping%20%282026%29%20%28%2B2.5%20gain%29%20DD%2B%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "2.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65142347",
+"sortTitle": "the hunger games: sunrise on the reaping",
+"edition": "",
+"note": "Dialnorm Compensation: 4dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+"theMovieDB": "1300968",
+"rating": "PG-13",
+"runtime": "159",
+"genres": [
+"Science Fiction",
+"Action",
+"Adventure"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "The Hunger Games - Sunrise on the Reaping (2026) (+2.5 gain) BEQ DD+ 5.1 remixmark",
+"digest": "e2a6cbe2f3e2359c716d06b6a27b8ac19db664047241a6aed99ed42df7ca4f4f",
+"created_at": 1798427526,
+"updated_at": 1798427526,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
 },
 {
 "title": "The Hunt",
@@ -2354960,6 +2355368,208 @@
 "digest": "6313e9fc7a76792d14b1297070d4a903d122e709e20878acc951240445dc541b",
 "created_at": 1742435533,
 "updated_at": 1742435533,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "Dexter: Resurrection",
+"year": "2025",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "TV",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/dexter-resurrection/#season-01",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 7.7,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000292552823341",
+"-1.9989507000308198",
+"0.998659647832243"
+],
+"a": [
+"1.9989511411413305",
+"-0.998951759545073"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 9.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005717245339598",
+"-1.9983145866329366",
+"0.9977473529829284"
+],
+"a": [
+"1.9983160353620346",
+"-0.9983176287877903"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 9.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005717245339598",
+"-1.9983145866329366",
+"0.9977473529829284"
+],
+"a": [
+"1.9983160353620346",
+"-0.9983176287877903"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 9.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005717245339598",
+"-1.9983145866329366",
+"0.9977473529829284"
+],
+"a": [
+"1.9983160353620346",
+"-0.9983176287877903"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 9.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005717245339598",
+"-1.9983145866329366",
+"0.9977473529829284"
+],
+"a": [
+"1.9983160353620346",
+"-0.9983176287877903"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 35.0,
+"gain": -5.9,
+"q": 2.2,
+"biquads": {
+"96000": {
+"b": [
+"0.9996397854120007",
+"-1.9985334670796986",
+"0.9988989253423595"
+],
+"a": [
+"1.9985334670796986",
+"-0.9985387107543601"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 60.0,
+"gain": 0.1,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000075303140679",
+"-1.998683955117732",
+"0.9986918360120328"
+],
+"a": [
+"1.998683955117732",
+"-0.9986993663261007"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 100.0,
+"gain": 0.3,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001126702952992",
+"-1.9935450440575888",
+"0.9934750730941654"
+],
+"a": [
+"1.9935450440575888",
+"-0.9935877433894644"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/D/Dexter/Dexter%20Resurrection%20S01E01-10%20(2025)%20DD%2B%20Atmos.jpg",
+"https://github.com/MikejLarson/Images/blob/main/D/Dexter/Dexter%20Resurrection%20S01E01-10%20(2025)%20DD%2B%20Atmos.jpg"
+],
+"warning": "",
+"season": "01",
+"episode": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "dexter: resurrection",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
+"theMovieDB": "259909",
+"rating": "TV-MA",
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"underlying": "Dexter- Resurrection (2025) (Season 01) BEQ DD+ Atmos",
+"digest": "413047421b30bcd7b2e3902732ed0d730e7f510b412c494892aad362141fc50b",
+"created_at": 1798427678,
+"updated_at": 1798427678,
 "audioCodecs": [
 "DD+ Atmos"
 ],
