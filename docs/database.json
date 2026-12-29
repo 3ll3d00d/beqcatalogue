@@ -2044549,6 +2044549,131 @@
 ],
 "content_type": "TV",
 "author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/nocturne/#season-01",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.25,
+"gain": 6.36,
+"q": 0.8,
+"biquads": {
+"96000": {
+"b": [
+"1.0001543950670426",
+"-1.9993014626096346",
+"0.9991477163464036"
+],
+"a": [
+"1.9993016310263396",
+"-0.9993019429967414"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 24.65,
+"gain": 8.77,
+"q": 1.17,
+"biquads": {
+"96000": {
+"b": [
+"1.0003522733102947",
+"-1.9989263247896285",
+"0.9985783613929552"
+],
+"a": [
+"1.9989276946218657",
+"-0.9989292648710131"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 33.93,
+"gain": -2.93,
+"q": 1.23,
+"biquads": {
+"96000": {
+"b": [
+"0.9998472935338494",
+"-1.998032611815469",
+"0.9981894803419968"
+],
+"a": [
+"1.998031776907021",
+"-0.9980376087842943"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 70.63,
+"gain": 0.47,
+"q": 0.65,
+"biquads": {
+"96000": {
+"b": [
+"1.0000961616754873",
+"-1.9929869279727142",
+"0.9929126451259391"
+],
+"a": [
+"1.9929875041824678",
+"-0.9930082305916721"
+]
+}
+},
+"count": 1
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Nocturne%20%282026%29%20%28Season%20S01%29%20%28%2B7.0%20gain%29%20DD%2B%20Atmos%20%28Revision%20bd20f9cc4ad7%29.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Nocturne%20%282026%29%20%28Season%20S01%29%20%28%2B7.0%20gain%29%20DD%2B%20Atmos%20Peak%20Spectrum%20%28Revision%20bd20f9cc4ad7%29.jpg"
+],
+"warning": "",
+"season": "01",
+"episode": "",
+"mv": "7.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1821#post-65146151",
+"sortTitle": "nocturne",
+"edition": "",
+"note": "Dialnorm Compensation: 2 dB \u2014 S01E01\u2013S01E05, S01E10; 3 dB \u2014 S01E06, S01E08; 4 dB \u2014 S01E07, S01E09 AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his prot\u00e9g\u00e9 Saga Bauer goes undercover to get answers from the killer himself.",
+"theMovieDB": "292741",
+"rating": "TV-MA",
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"underlying": "Nocturne (2026) (Season S01) BEQ DD+ Atmos remixmark",
+"digest": "733935e407955eac67a35851dec220c5d6904d4fce77f36ec14f970566185cde",
+"created_at": 1798554595,
+"updated_at": 1798554595,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
+"title": "Nocturne",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "TV",
+"author": "remixmark",
 "catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/nocturne/#season-01e01",
 "filters": [
 {
