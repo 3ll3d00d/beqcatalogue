@@ -2001448,6 +2001448,456 @@
 "filterAuthor": "model"
 },
 {
+"title": "12 12 12",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/12-12-12/#season-01e03",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 11.48,
+"gain": 4.63,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001004680948644",
+"-1.999342010902082",
+"0.9992422795370626"
+],
+"a": [
+"1.9993421631055432",
+"-0.999342595428466"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 11.48,
+"gain": 4.63,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001004680948644",
+"-1.999342010902082",
+"0.9992422795370626"
+],
+"a": [
+"1.9993421631055432",
+"-0.999342595428466"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 21.81,
+"gain": 1.62,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0000512858343407",
+"-1.9989504804318126",
+"0.9989014302331515"
+],
+"a": [
+"1.9989506706276603",
+"-0.9989525258716445"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 30.0,
+"gain": 0.66,
+"q": 1.74,
+"biquads": {
+"96000": {
+"b": [
+"1.0000428596510444",
+"-1.9989103600663272",
+"0.9988713536352397"
+],
+"a": [
+"1.9989103600663272",
+"-0.9989142132862839"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 38.0,
+"gain": 0.46,
+"q": 2.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000329126743561",
+"-1.9987835017813445",
+"0.9987567709979931"
+],
+"a": [
+"1.9987835017813445",
+"-0.9987896836723493"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/12%2012%2012%20%282026%29%20%28Season%20S01E03%29%20%28%2B2.5%20gain%29%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/12%2012%2012%20%282026%29%20%28Season%20S01E03%29%20%28%2B2.5%20gain%29%20DD%2B%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "01E03",
+"episode": "",
+"mv": "2.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1821#post-65146541",
+"sortTitle": "12 12 12",
+"edition": "",
+"note": "Dialnorm Compensation: 5dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "A heist takes 12 months to plan, 12 hours to execute\u2014and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
+"theMovieDB": "254630",
+"rating": "TV-MA",
+"genres": [
+"Action & Adventure",
+"Crime",
+"Drama"
+],
+"underlying": "12 12 12 (2026) (Season S01E03) (+2.5 gain) BEQ DD+ Atmos remixmark",
+"digest": "5943185a7c1a737dea58a2fd695ad8c77be174355e8abd3072cff97b74894961",
+"created_at": 1798564212,
+"updated_at": 1798564212,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
+"title": "12 12 12",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/12-12-12/#season-01e04",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 11.1,
+"gain": 5.71,
+"q": 0.8,
+"biquads": {
+"96000": {
+"b": [
+"1.0001499495531059",
+"-1.999229251077826",
+"0.9990800344267892"
+],
+"a": [
+"1.9992294276328013",
+"-0.9992298074249195"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 11.1,
+"gain": 5.71,
+"q": 0.8,
+"biquads": {
+"96000": {
+"b": [
+"1.0001499495531059",
+"-1.999229251077826",
+"0.9990800344267892"
+],
+"a": [
+"1.9992294276328013",
+"-0.9992298074249195"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 19.27,
+"gain": 3.5,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0000980165948643",
+"-1.9991215656652817",
+"0.9990254939388841"
+],
+"a": [
+"1.9991218881790098",
+"-0.9991231880200198"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 41.87,
+"gain": 0.43,
+"q": 2.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000338968542464",
+"-1.9986566969831598",
+"0.998630304818939"
+],
+"a": [
+"1.9986566969831598",
+"-0.9986642016731855"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 13.69,
+"gain": -0.08,
+"q": 6.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999993123373789",
+"-1.999849184470104",
+"0.9998506749035153"
+],
+"a": [
+"1.999849184470104",
+"-0.9998499872408942"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/12%2012%2012%20%282026%29%20%28Season%20S01E04%29%20%28%2B2.5%20gain%29%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/12%2012%2012%20%282026%29%20%28Season%20S01E04%29%20%28%2B2.5%20gain%29%20DD%2B%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "01E04",
+"episode": "",
+"mv": "2.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1821#post-65146541",
+"sortTitle": "12 12 12",
+"edition": "",
+"note": "Dialnorm Compensation: 5dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "A heist takes 12 months to plan, 12 hours to execute\u2014and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
+"theMovieDB": "254630",
+"rating": "TV-MA",
+"genres": [
+"Action & Adventure",
+"Crime",
+"Drama"
+],
+"underlying": "12 12 12 (2026) (Season S01E04) (+2.5 gain) BEQ DD+ Atmos remixmark",
+"digest": "a00555160e88b988508048688febbef527d938d74fd0a4dc748b89eabea0f0cc",
+"created_at": 1798564302,
+"updated_at": 1798564302,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
+"title": "12 12 12",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/12-12-12/#season-01e05",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.98,
+"gain": 3.25,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000673479605942",
+"-1.9993452244776342",
+"0.9992784990034143"
+],
+"a": [
+"1.9993453216291102",
+"-0.9993457498125332"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.98,
+"gain": 3.25,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000673479605942",
+"-1.9993452244776342",
+"0.9992784990034143"
+],
+"a": [
+"1.9993453216291102",
+"-0.9993457498125332"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.98,
+"gain": 3.25,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000673479605942",
+"-1.9993452244776342",
+"0.9992784990034143"
+],
+"a": [
+"1.9993453216291102",
+"-0.9993457498125332"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.98,
+"gain": 3.25,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000673479605942",
+"-1.9993452244776342",
+"0.9992784990034143"
+],
+"a": [
+"1.9993453216291102",
+"-0.9993457498125332"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 0.4,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.000017420662728",
+"-1.9985041694029122",
+"0.9984906909120167"
+],
+"a": [
+"1.998504258116392",
+"-0.9985080228612643"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 30.0,
+"gain": 1.5,
+"q": 1.69,
+"biquads": {
+"96000": {
+"b": [
+"1.0001003917536782",
+"-1.9989309948315246",
+"0.9988344563375802"
+],
+"a": [
+"1.9989309948315246",
+"-0.9989348480912584"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/12%2012%2012%20%282026%29%20%28Season%20S01E05%29%20%28%2B6.0%20gain%29%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/12%2012%2012%20%282026%29%20%28Season%20S01E05%29%20%28%2B6.0%20gain%29%20DD%2B%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "01E05",
+"episode": "",
+"mv": "6.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1821#post-65146541",
+"sortTitle": "12 12 12",
+"edition": "",
+"note": "Dialnorm Compensation: 3dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "A heist takes 12 months to plan, 12 hours to execute\u2014and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
+"theMovieDB": "254630",
+"rating": "TV-MA",
+"genres": [
+"Action & Adventure",
+"Crime",
+"Drama"
+],
+"underlying": "12 12 12 (2026) (Season S01E05) (+6.0 gain) BEQ DD+ Atmos remixmark",
+"digest": "0709f0835f9b7e5516f9326136254096bcf304fb0a79f7b2b64d50c7c91ba10a",
+"created_at": 1798564392,
+"updated_at": 1798564392,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
 "title": "3 Body Problem",
 "year": "2024",
 "audioTypes": [
