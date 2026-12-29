@@ -2001206,6 +2001206,248 @@
 "filterAuthor": "human"
 },
 {
+"title": "12 12 12",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/12-12-12/#season-01e01",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 13.61,
+"gain": 3.66,
+"q": 0.5,
+"biquads": {
+"96000": {
+"b": [
+"1.0001879545609842",
+"-1.9983970560890942",
+"0.998210080308975"
+],
+"a": [
+"1.9983972243683108",
+"-0.9983978665907425"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 13.61,
+"gain": 3.66,
+"q": 0.5,
+"biquads": {
+"96000": {
+"b": [
+"1.0001879545609842",
+"-1.9983970560890942",
+"0.998210080308975"
+],
+"a": [
+"1.9983972243683108",
+"-0.9983978665907425"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 13.61,
+"gain": 3.66,
+"q": 0.5,
+"biquads": {
+"96000": {
+"b": [
+"1.0001879545609842",
+"-1.9983970560890942",
+"0.998210080308975"
+],
+"a": [
+"1.9983972243683108",
+"-0.9983978665907425"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 34.55,
+"gain": 3.13,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001572553149471",
+"-1.9984064691322778",
+"0.998255331940842"
+],
+"a": [
+"1.9984073947156615",
+"-0.9984116616724055"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 34.55,
+"gain": 3.13,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001572553149471",
+"-1.9984064691322778",
+"0.998255331940842"
+],
+"a": [
+"1.9984073947156615",
+"-0.9984116616724055"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 34.55,
+"gain": 3.13,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001572553149471",
+"-1.9984064691322778",
+"0.998255331940842"
+],
+"a": [
+"1.9984073947156615",
+"-0.9984116616724055"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 23.88,
+"gain": -12.0,
+"q": 1.2,
+"biquads": {
+"96000": {
+"b": [
+"0.9995406621172563",
+"-1.9981588840408622",
+"0.9986194450919923"
+],
+"a": [
+"1.9981570608645285",
+"-0.9981619303855825"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 23.96,
+"gain": -8.0,
+"q": 4.45,
+"biquads": {
+"96000": {
+"b": [
+"0.9998319636766102",
+"-1.9994391818916675",
+"0.9996096767112829"
+],
+"a": [
+"1.9994391818916675",
+"-0.9994416403878931"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 48.95,
+"gain": 0.11,
+"q": 4.62,
+"biquads": {
+"96000": {
+"b": [
+"1.0000043895529485",
+"-1.9993008983719915",
+"0.999306769417351"
+],
+"a": [
+"1.9993008983719915",
+"-0.9993111589702993"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 10.74,
+"gain": -0.06,
+"q": 6.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999995953831967",
+"-1.9998819522706393",
+"0.9998828509708714"
+],
+"a": [
+"1.9998819522706393",
+"-0.9998824463540681"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/12%2012%2012%20%282026%29%20%28Season%20S01E01%29%20%28%2B2.0%20gain%29%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/12%2012%2012%20%282026%29%20%28Season%20S01E01%29%20%28%2B2.0%20gain%29%20DD%2B%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "01E01",
+"episode": "",
+"mv": "2.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1821#post-65146541",
+"sortTitle": "12 12 12",
+"edition": "",
+"note": "Dialnorm Compensation: 3dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "A heist takes 12 months to plan, 12 hours to execute\u2014and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
+"theMovieDB": "254630",
+"rating": "TV-MA",
+"genres": [
+"Action & Adventure",
+"Crime",
+"Drama"
+],
+"underlying": "12 12 12 (2026) (Season S01E01) (+2.0 gain) BEQ DD+ Atmos remixmark",
+"digest": "2fd3122e56d7d7c87b145243e606e2cb0408078fc9c255973471e12740901e38",
+"created_at": 1798563939,
+"updated_at": 1798563939,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
 "title": "3 Body Problem",
 "year": "2024",
 "audioTypes": [
