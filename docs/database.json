@@ -2044910,6 +2044910,150 @@
 "filterAuthor": "model"
 },
 {
+"title": "Nocturne",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/nocturne/#season-01e02",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 14.0,
+"gain": 8.49,
+"q": 0.79,
+"biquads": {
+"96000": {
+"b": [
+"1.0002863406443765",
+"-1.99909105542801",
+"0.9988060829097449"
+],
+"a": [
+"1.9990914820984187",
+"-0.9990919968837126"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 14.0,
+"gain": 8.49,
+"q": 0.79,
+"biquads": {
+"96000": {
+"b": [
+"1.0002863406443765",
+"-1.99909105542801",
+"0.9988060829097449"
+],
+"a": [
+"1.9990914820984187",
+"-0.9990919968837126"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 28.12,
+"gain": 8.49,
+"q": 0.9,
+"biquads": {
+"96000": {
+"b": [
+"1.0005051507315152",
+"-1.9983958762883682",
+"0.99789624315767"
+],
+"a": [
+"1.9983975970339751",
+"-0.998399673143578"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": -5.71,
+"q": 1.1,
+"biquads": {
+"96000": {
+"b": [
+"0.9999017357530023",
+"-1.9992985151423899",
+"0.9993970876478326"
+],
+"a": [
+"1.9992983718414643",
+"-0.9992989667017604"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 40.0,
+"gain": 2.08,
+"q": 2.04,
+"biquads": {
+"96000": {
+"b": [
+"1.000153938426751",
+"-1.998855284829243",
+"0.998708196391122"
+],
+"a": [
+"1.998855284829243",
+"-0.998862134817873"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Nocturne%20%282026%29%20%28Season%20S01E02%29%20%28%2B8.5%20gain%29%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Nocturne%20%282026%29%20%28Season%20S01E02%29%20%28%2B8.5%20gain%29%20DD%2B%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "01E02",
+"episode": "",
+"mv": "8.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65145941",
+"sortTitle": "nocturne",
+"edition": "",
+"note": "Dialnorm Compensation: 2dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his prot\u00e9g\u00e9 Saga Bauer goes undercover to get answers from the killer himself.",
+"theMovieDB": "292741",
+"rating": "TV-MA",
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"underlying": "Nocturne (2026) (Season S01E02) (+8.5 gain) BEQ DD+ Atmos remixmark",
+"digest": "bc03e5557c5a49438e8bb3128db2ca4621d5570e7da5a86f9c54eb48e9d317c3",
+"created_at": 1798556533,
+"updated_at": 1798556533,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
 "title": "ONE PIECE",
 "year": "2023",
 "audioTypes": [
