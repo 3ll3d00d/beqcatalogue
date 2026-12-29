@@ -1838567,6 +1838567,151 @@
 "filterAuthor": "human"
 },
 {
+"title": "Atomic Blonde",
+"year": "2017",
+"audioTypes": [
+"DTS-HD MA 7.1"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/atomic-blonde/#dts-hd-ma-71",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 24.59,
+"gain": 4.85,
+"q": 0.3,
+"biquads": {
+"96000": {
+"b": [
+"1.000749933074929",
+"-1.9953424309427887",
+"0.9945959142963084"
+],
+"a": [
+"1.995343161824529",
+"-0.9953451164894976"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 19.15,
+"gain": 15.46,
+"q": 1.39,
+"biquads": {
+"96000": {
+"b": [
+"1.0004152816791265",
+"-1.9994200857264648",
+"0.9990086281488411"
+],
+"a": [
+"1.9994216752997185",
+"-0.9994223202547141"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 32.81,
+"gain": 16.76,
+"q": 0.86,
+"biquads": {
+"96000": {
+"b": [
+"1.0012534082144504",
+"-1.9984528594698188",
+"0.9972115431761066"
+],
+"a": [
+"1.998458027489259",
+"-0.9984597833711171"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 40.29,
+"gain": 6.14,
+"q": 0.9,
+"biquads": {
+"96000": {
+"b": [
+"1.000521108502949",
+"-1.9975402788789263",
+"0.9970290599806952"
+],
+"a": [
+"1.997542785034296",
+"-0.9975476623282746"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.69,
+"gain": 3.74,
+"q": 1.83,
+"biquads": {
+"96000": {
+"b": [
+"1.0000606215247287",
+"-1.9994951642698986",
+"0.9994358502814213"
+],
+"a": [
+"1.9994953930039547",
+"-0.9994962430720932"
+]
+}
+},
+"count": 1
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Atomic%20Blonde%20%282017%29%20%28%2B1.5%20gain%29%20DTS-HD%20MA%207.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Atomic%20Blonde%20%282017%29%20%28%2B1.5%20gain%29%20DTS-HD%20MA%207.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "1.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1821#post-65146677",
+"sortTitle": "atomic blonde",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "An undercover MI6 agent is sent to Berlin during the Cold War to investigate the murder of a fellow agent and recover a missing list of double agents.",
+"theMovieDB": "341013",
+"rating": "R",
+"runtime": "115",
+"genres": [
+"Action",
+"Thriller"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Atomic Blonde (2017) (+1.5 gain) BEQ DTS-HD MA 7.1 remixmark",
+"digest": "37e6e83c04a4b37c07b6ff1177ec4c00421167ae314e518b6ca8e02f8ce1bb3f",
+"created_at": 1798566577,
+"updated_at": 1798566577,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"7.1"
+],
+"filterAuthor": "model"
+},
+{
 "title": "Austin Powers: International Man of Mystery",
 "year": "1997",
 "audioTypes": [
@@ -2001563,6 +2001708,109 @@
 "digest": "2fd3122e56d7d7c87b145243e606e2cb0408078fc9c255973471e12740901e38",
 "created_at": 1798563939,
 "updated_at": 1798563939,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
+"title": "12 12 12",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/12-12-12/#season-01e02",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 20.92,
+"gain": 0.49,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0000148733907614",
+"-1.998960175600748",
+"0.9989472295801092"
+],
+"a": [
+"1.9989602284604229",
+"-0.9989620501111957"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 30.0,
+"gain": -0.15,
+"q": 2.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999915270042373",
+"-1.9990063757974283",
+"0.9990187021982334"
+],
+"a": [
+"1.9990063757974283",
+"-0.9990102292024707"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 23.36,
+"gain": -0.02,
+"q": 6.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999997066673201",
+"-1.9997425837639171",
+"0.9997452143589817"
+],
+"a": [
+"1.9997425837639171",
+"-0.9997449210263019"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/12%2012%2012%20%282026%29%20%28Season%20S01E02%29%20%28%2B4.0%20gain%29%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/12%2012%2012%20%282026%29%20%28Season%20S01E02%29%20%28%2B4.0%20gain%29%20DD%2B%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "01E02",
+"episode": "",
+"mv": "4.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1821#post-65146541",
+"sortTitle": "12 12 12",
+"edition": "",
+"note": "Dialnorm Compensation: 5dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "A heist takes 12 months to plan, 12 hours to execute\u2014and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
+"theMovieDB": "254630",
+"rating": "TV-MA",
+"genres": [
+"Action & Adventure",
+"Crime",
+"Drama"
+],
+"underlying": "12 12 12 (2026) (Season S01E02) (+4.0 gain) BEQ DD+ Atmos remixmark",
+"digest": "1d309741bbbf00f12c2f5d327064bddd6d4940f3a25f0f38122e668934450fdc",
+"created_at": 1798566491,
+"updated_at": 1798566491,
 "audioCodecs": [
 "DD+ Atmos"
 ],
