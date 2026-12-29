@@ -2223761,6 +2223761,131 @@
 "filterAuthor": "human"
 },
 {
+"title": "Merry Little Batman",
+"year": "2023",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/merry-little-batman/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 18.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003649970184785",
+"-1.998751513437105",
+"0.9983887147412537"
+],
+"a": [
+"1.9987521750144182",
+"-0.9987530501824189"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 18.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003649970184785",
+"-1.998751513437105",
+"0.9983887147412537"
+],
+"a": [
+"1.9987521750144182",
+"-0.9987530501824189"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 30.0,
+"gain": -1.3,
+"q": 2.8,
+"biquads": {
+"96000": {
+"b": [
+"0.9999474936500159",
+"-1.9992406930494837",
+"0.9992970532561946"
+],
+"a": [
+"1.9992406930494837",
+"-0.9992445469062105"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 65.0,
+"gain": 0.1,
+"q": 2.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000122317833218",
+"-1.9978692504995827",
+"0.9978750981292698"
+],
+"a": [
+"1.9978692504995827",
+"-0.9978873299125914"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/M/Merry%20Little%20Batman/Merry%20Little%20Batman%20(2023)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/M/Merry%20Little%20Batman/Merry%20Little%20Batman%20(2023)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "merry little batman",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "This Christmas, Damian Wayne wants to be a superhero like his dad \u2013 the one and only Batman. When Damian is left home alone while Batman takes on Gotham\u2019s worst supervillains on Christmas Eve, he stumbles upon a villainous plot to steal Christmas and leaps at the chance to save the day.",
+"theMovieDB": "870358",
+"rating": "PG",
+"runtime": "97",
+"genres": [
+"Animation",
+"Action",
+"Family",
+"Comedy"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Merry Little Batman (2023) BEQ DD+",
+"digest": "2fb4cabc12361031ae0dc46c4bd9b6a18e9dbb576585698dba782db4831c8bcd",
+"created_at": 1798502811,
+"updated_at": 1798502811,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Michael",
 "year": "2026",
 "audioTypes": [
@@ -2226602,6 +2226727,129 @@
 ],
 "audioChannelCounts": [
 "5.1"
+],
+"filterAuthor": "human"
+},
+{
+"title": "Money Monster",
+"year": "2016",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/money-monster/#dd",
+"filters": [
+{
+"type": "PeakingEQ",
+"freq": 15.0,
+"gain": 5.5,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001053359545298",
+"-1.9997606250080424",
+"0.9996562527670964"
+],
+"a": [
+"1.9997606250080424",
+"-0.9997615887216259"
+]
+}
+}
+},
+{
+"type": "LowShelf",
+"freq": 17.0,
+"gain": 9.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003887197333305",
+"-1.998854272369134",
+"0.9984676297796136"
+],
+"a": [
+"1.9988549424418216",
+"-0.9988556794402569"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 17.0,
+"gain": 9.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003887197333305",
+"-1.998854272369134",
+"0.9984676297796136"
+],
+"a": [
+"1.9988549424418216",
+"-0.9988556794402569"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 25.0,
+"gain": -3.0,
+"q": 2.4,
+"biquads": {
+"96000": {
+"b": [
+"0.9998817245042864",
+"-1.9991873680326964",
+"0.9993083197451063"
+],
+"a": [
+"1.9991873680326964",
+"-0.9991900442493926"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/M/Money%20Monster/Money%20Monster%20(2016)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/M/Money%20Monster/Money%20Monster%20(2016)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "money monster",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Financial TV host Lee Gates and his producer Patty are put in an extreme situation when an irate investor takes over their studio.",
+"theMovieDB": "303858",
+"rating": "R",
+"runtime": "99",
+"genres": [
+"Thriller",
+"Drama"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Money Monster (2016) BEQ DD+",
+"digest": "4ce6ddce40e7b12eb3aa9b67497e27d4ac64488c0e31150504dd57de0aca9d2b",
+"created_at": 1798502811,
+"updated_at": 1798502811,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
 ],
 "filterAuthor": "human"
 },
@@ -2251146,6 +2251394,113 @@
 "filterAuthor": "human"
 },
 {
+"title": "Rambo: Last Blood",
+"year": "2019",
+"audioTypes": [
+"Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/rambo-last-blood/#atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 8.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005393038550634",
+"-1.9982902616225218",
+"0.9977553211825778"
+],
+"a": [
+"1.9982916233627754",
+"-0.998293263297388"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 32.0,
+"gain": -2.0,
+"q": 2.2,
+"biquads": {
+"96000": {
+"b": [
+"0.9998902136340836",
+"-1.9989280277390236",
+"0.9990421982526994"
+],
+"a": [
+"1.9989280277390236",
+"-0.9989324118867832"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/R/Rambo-Last%20Blood/Rambo-Last%20Blood%20(2019)%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/R/Rambo-Last%20Blood/Rambo-Last%20Blood%20(2019)%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "rambo: last blood",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "After fighting his demons for decades, John Rambo now lives in peace on his family ranch in Arizona, but his rest is interrupted when Gabriela, the granddaughter of his housekeeper Mar\u00eda, disappears after crossing the border into Mexico to meet her biological father. Rambo, who has become a true father figure for Gabriela over the years, undertakes a desperate and dangerous journey to find her.",
+"theMovieDB": "522938",
+"rating": "R",
+"runtime": "89",
+"genres": [
+"Action",
+"Thriller",
+"Drama"
+],
+"altTitle": "",
+"collection": {
+"id": "5039",
+"name": "Rambo Collection"
+},
+"underlying": "Rambo- Last Blood (2019) BEQ Atmos",
+"digest": "44820f1b6744d173a21c2a98d536a8634897f3e9940dba34c81644c984654320",
+"created_at": 1798502811,
+"updated_at": 1798502811,
+"audioCodecs": [
+"Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Raven's Hollow",
 "year": "2022",
 "audioTypes": [
@@ -2269064,6 +2269419,132 @@
 "filterAuthor": "human"
 },
 {
+"title": "Soul",
+"year": "2020",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/soul/#dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 31.0,
+"gain": -1.8,
+"q": 2.6,
+"biquads": {
+"96000": {
+"b": [
+"0.99991903192444",
+"-1.9991307005841348",
+"0.9992157834963153"
+],
+"a": [
+"1.9991307005841348",
+"-0.9991348154207553"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/S/Soul/Soul%20(2020)%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/S/Soul/Soul%20(2020)%20DD%2B%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "soul",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Joe Gardner is a middle school teacher with a love for jazz music. After a successful audition at the Half Note Club, he suddenly gets into an accident that separates his soul from his body and is transported to the You Seminar, a center in which souls develop and gain passions before being transported to a newborn child. Joe must enlist help from the other souls-in-training, like 22, a soul who has spent eons in the You Seminar, in order to get back to Earth.",
+"theMovieDB": "508442",
+"rating": "PG",
+"runtime": "101",
+"genres": [
+"Animation",
+"Drama",
+"Family",
+"Music",
+"Fantasy"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Soul (2020) BEQ DD+ Atmos",
+"digest": "ac5f46210ccf57de0aa0ee8f4e12b6a1cc360a176f398a6494b5f2d1caf8eaaf",
+"created_at": 1798502811,
+"updated_at": 1798502811,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Soul on Fire",
 "year": "2025",
 "audioTypes": [
@@ -2275933,6 +2276414,88 @@
 ],
 "audioChannelCounts": [
 "5.1"
+],
+"filterAuthor": "human"
+},
+{
+"title": "Tales from the Other Side",
+"year": "2022",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/tales-from-the-other-side/#dd",
+"filters": [
+{
+"type": "PeakingEQ",
+"freq": 20.0,
+"gain": 8.0,
+"q": 1.5,
+"biquads": {
+"96000": {
+"b": [
+"1.0004161183558389",
+"-1.999447824547228",
+"0.9990334191925297"
+],
+"a": [
+"1.999447824547228",
+"-0.9994495375483684"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 32.0,
+"gain": -2.1,
+"q": 1.4,
+"biquads": {
+"96000": {
+"b": [
+"0.999818867638552",
+"-1.9983088163193201",
+"0.9984943314704424"
+],
+"a": [
+"1.9983088163193201",
+"-0.9983131991089944"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/Tales%20from%20the%20Other%20Side/Tales%20from%20the%20Other%20Side%20(2022)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/Tales%20from%20the%20Other%20Side/Tales%20from%20the%20Other%20Side%20(2022)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "tales from the other side",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Three kids sought out to have the most legendary Halloween night ever. Their Trick-or-treat adventure brings them to the home of the local town legend \"Scary Mary\". Legends say that she is a woman of pure evil, but one thing is for certain - She knows just the right spooky tales to give these three kids the scare of their life. Sharing six unique stories that will lead the children down a mysterious path to the unexpected.",
+"theMovieDB": "917990",
+"rating": "",
+"runtime": "88",
+"genres": [
+"Horror"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Tales from the Other Side (2022) BEQ DD+",
+"digest": "94cfb4ebc520df15ec51f157faaa1dafb7c8d1fb59e59818d930d8928a983fa0",
+"created_at": 1798502811,
+"updated_at": 1798502811,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
 ],
 "filterAuthor": "human"
 },
@@ -2283702,6 +2284265,210 @@
 "updated_at": 1795391280,
 "audioCodecs": [
 "DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "The Cat in the Hat",
+"year": "2026",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/the-cat-in-the-hat/#dd",
+"filters": [
+{
+"type": "PeakingEQ",
+"freq": 15.0,
+"gain": 8.0,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0001560712502349",
+"-1.9997925773108978",
+"0.999637469789645"
+],
+"a": [
+"1.9997925773108978",
+"-0.9997935410398797"
+]
+}
+}
+},
+{
+"type": "LowShelf",
+"freq": 16.0,
+"gain": 8.6,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003492465571482",
+"-1.9989092582750931",
+"0.9985618098459061"
+],
+"a": [
+"1.9989098233051321",
+"-0.9989104913730164"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 16.0,
+"gain": 8.6,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003492465571482",
+"-1.9989092582750931",
+"0.9985618098459061"
+],
+"a": [
+"1.9989098233051321",
+"-0.9989104913730164"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 16.0,
+"gain": 8.6,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003492465571482",
+"-1.9989092582750931",
+"0.9985618098459061"
+],
+"a": [
+"1.9989098233051321",
+"-0.9989104913730164"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0004747942464156",
+"-1.9982405413540658",
+"0.9977698663344062"
+],
+"a": [
+"1.9982417324356838",
+"-0.9982434694992033"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 30.0,
+"gain": -3.4,
+"q": 2.0,
+"biquads": {
+"96000": {
+"b": [
+"0.999806739009738",
+"-1.9988028723176205",
+"0.9989999863206396"
+],
+"a": [
+"1.9988028723176205",
+"-0.9988067253303773"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 65.0,
+"gain": 0.2,
+"q": 2.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000244641203004",
+"-1.9978813642237538",
+"0.9978749796260832"
+],
+"a": [
+"1.9978813642237538",
+"-0.9978994437463836"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 100.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000375537116137",
+"-1.9934710360146628",
+"0.9934761800497618"
+],
+"a": [
+"1.9934710360146628",
+"-0.9935137337613755"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Cat%20In%20The%20Hat/The%20Cat%20In%20The%20Hat%20(2026)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Cat%20In%20The%20Hat/The%20Cat%20In%20The%20Hat%20(2026)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "cat in the hat",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
+"theMovieDB": "1117898",
+"rating": "PG",
+"runtime": "108",
+"genres": [
+"Animation",
+"Fantasy",
+"Adventure",
+"Family",
+"Comedy"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "The Cat in the Hat (2026) BEQ DD+",
+"digest": "abaa37a3bef194a4f728708b2ba2d11511605048b496f2d6dfca957d0ae620cb",
+"created_at": 1798502811,
+"updated_at": 1798502811,
+"audioCodecs": [
+"DD+"
 ],
 "audioChannelCounts": [
 ""
@@ -2295226,6 +2295993,131 @@
 "filterAuthor": "human"
 },
 {
+"title": "The Grinch",
+"year": "2018",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/the-grinch/#dd-atmos",
+"filters": [
+{
+"type": "PeakingEQ",
+"freq": 18.0,
+"gain": 4.7,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000107531019056",
+"-1.9996990447707723",
+"0.9995929014567878"
+],
+"a": [
+"1.9996990447707723",
+"-0.9997004324758437"
+]
+}
+}
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 7.7,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000390100280004",
+"-1.998600707025892",
+"0.9982132740572619"
+],
+"a": [
+"1.9986014910853789",
+"-0.9986025902777785"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 7.7,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000390100280004",
+"-1.998600707025892",
+"0.9982132740572619"
+],
+"a": [
+"1.9986014910853789",
+"-0.9986025902777785"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 30.0,
+"gain": -2.3,
+"q": 2.4,
+"biquads": {
+"96000": {
+"b": [
+"0.9998914156521007",
+"-1.9990626437091448",
+"0.999175081570552"
+],
+"a": [
+"1.9990626437091448",
+"-0.9990664972226525"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Grinch/The%20Grinch%20(2018)%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Grinch/The%20Grinch%20(2018)%20DD%2B%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "grinch",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Netflix",
+"overview": "The Grinch hatches a scheme to ruin Christmas when the residents of Whoville plan their annual holiday celebration. But a certain little who might change things.",
+"theMovieDB": "360920",
+"rating": "PG",
+"runtime": "85",
+"genres": [
+"Animation",
+"Comedy",
+"Family",
+"Fantasy"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "The Grinch (2018) (Netflix) BEQ DD+ Atmos",
+"digest": "e9e66e7d3dc2bc570f58cb1ca8975c0c111980da1fa6238edd51f7e39289b425",
+"created_at": 1798502811,
+"updated_at": 1798502811,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "The Guilty",
 "year": "2021",
 "audioTypes": [
@@ -2299010,6 +2299902,193 @@
 "filterAuthor": "human"
 },
 {
+"title": "The Huntsman: Winter's War",
+"year": "2016",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/the-huntsman-winters-war/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 7.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003541280953918",
+"-1.9985723174002294",
+"0.9982207512364719"
+],
+"a": [
+"1.9985730261796337",
+"-0.9985741705524592"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 7.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003541280953918",
+"-1.9985723174002294",
+"0.9982207512364719"
+],
+"a": [
+"1.9985730261796337",
+"-0.9985741705524592"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 7.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003541280953918",
+"-1.9985723174002294",
+"0.9982207512364719"
+],
+"a": [
+"1.9985730261796337",
+"-0.9985741705524592"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 35.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000709905669284",
+"-1.9975709961129842",
+"0.9968693971120273"
+],
+"a": [
+"1.9975734959750353",
+"-0.9975768029192598"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 35.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000709905669284",
+"-1.9975709961129842",
+"0.9968693971120273"
+],
+"a": [
+"1.9975734959750353",
+"-0.9975768029192598"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 51.0,
+"gain": -2.4,
+"q": 2.7,
+"biquads": {
+"96000": {
+"b": [
+"0.9998287802980041",
+"-1.9985704418790768",
+"0.9987527955268881"
+],
+"a": [
+"1.9985704418790768",
+"-0.9985815758248923"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 110.0,
+"gain": 0.2,
+"q": 2.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000413705054731",
+"-1.9963960750186407",
+"0.9964064447881071"
+],
+"a": [
+"1.9963960750186407",
+"-0.9964478152935804"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Huntsman/The%20Huntsman%20Winters%20War%20(2016)%20(Ext%20Cut)%20DD%2B%207.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Huntsman/The%20Huntsman%20-%20Winters%20War%20(2016)%20(Ext%20Cut)%20DD%2B%207.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "huntsman: winter's war",
+"edition": "Extended Cut",
+"note": "DD+ 7.1",
+"language": "English",
+"source": "Disc",
+"overview": "As two evil sisters prepare to conquer the land, two renegades\u2014Eric the Huntsman, who aided Snow White in defeating Ravenna in Snowwhite and the Huntsman, and his forbidden lover, Sara\u2014set out to stop them.",
+"theMovieDB": "290595",
+"rating": "PG-13",
+"runtime": "114",
+"genres": [
+"Action",
+"Adventure",
+"Drama"
+],
+"altTitle": "",
+"collection": {
+"id": "393379",
+"name": "The Huntsman Collection"
+},
+"underlying": "The Huntsman- Winter's War (2016) (Extended Cut) BEQ DD+",
+"digest": "50ab92213c3e5f231427b9faefa123bf4c16719e3384683d4ec77a5144b57a43",
+"created_at": 1798502811,
+"updated_at": 1798502811,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "The Hurt Locker",
 "year": "2008",
 "audioTypes": [
@@ -2299597,6 +2300676,186 @@
 "filterAuthor": "human"
 },
 {
+"title": "The Intruder",
+"year": "2019",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/the-intruder/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003041498537468",
+"-1.9989596998348271",
+"0.9986570767526609"
+],
+"a": [
+"1.99896015931126",
+"-0.9989607671299741"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003041498537468",
+"-1.9989596998348271",
+"0.9986570767526609"
+],
+"a": [
+"1.99896015931126",
+"-0.9989607671299741"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003041498537468",
+"-1.9989596998348271",
+"0.9986570767526609"
+],
+"a": [
+"1.99896015931126",
+"-0.9989607671299741"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 19.0,
+"gain": 2.9,
+"q": 8.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000260682909201",
+"-1.9998669180126887",
+"0.9998423960292354"
+],
+"a": [
+"1.9998669180126887",
+"-0.9998684643201555"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 24.0,
+"gain": -2.4,
+"q": 2.6,
+"biquads": {
+"96000": {
+"b": [
+"0.999916296549249",
+"-1.9993041144341621",
+"0.999390284430035"
+],
+"a": [
+"1.9993041144341621",
+"-0.9993065809792839"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 45.0,
+"gain": 0.1,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000056486602533",
+"-1.999015694811084",
+"0.9990187163700046"
+],
+"a": [
+"1.999015694811084",
+"-0.9990243650302578"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Intruder/The%20Intruder%20(2019)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Intruder/The%20Intruder%20(2019)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "intruder",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "A psychological thriller about a young married couple who buys a beautiful Napa Valley house on several acres of land only to find that the man they bought it from refuses to let go of the property.",
+"theMovieDB": "524247",
+"rating": "PG-13",
+"runtime": "102",
+"genres": [
+"Thriller"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "The Intruder (2019) BEQ DD+",
+"digest": "07f592059eab8b60605279b9755aa7c88b76b4e81fa7dc94d7a4a7af116e2f52",
+"created_at": 1798502811,
+"updated_at": 1798502811,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "The Invisibles",
 "year": "2024",
 "audioTypes": [
@@ -2299978,6 +2301237,210 @@
 ],
 "audioChannelCounts": [
 ""
+],
+"filterAuthor": "human"
+},
+{
+"title": "The Invite",
+"year": "2026",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/the-invite/#dts-hd-ma-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003041498537468",
+"-1.9989596998348271",
+"0.9986570767526609"
+],
+"a": [
+"1.99896015931126",
+"-0.9989607671299741"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003041498537468",
+"-1.9989596998348271",
+"0.9986570767526609"
+],
+"a": [
+"1.99896015931126",
+"-0.9989607671299741"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 10.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0006369312862577",
+"-1.9983621913423553",
+"0.9977300171552922"
+],
+"a": [
+"1.998363817728527",
+"-0.9983653220553782"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 10.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0006369312862577",
+"-1.9983621913423553",
+"0.9977300171552922"
+],
+"a": [
+"1.998363817728527",
+"-0.9983653220553782"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 10.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0006369312862577",
+"-1.9983621913423553",
+"0.9977300171552922"
+],
+"a": [
+"1.998363817728527",
+"-0.9983653220553782"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 10.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0006369312862577",
+"-1.9983621913423553",
+"0.9977300171552922"
+],
+"a": [
+"1.998363817728527",
+"-0.9983653220553782"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 45.0,
+"gain": -2.5,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"0.999858307485598",
+"-1.9988582698173702",
+"0.9990086318681554"
+],
+"a": [
+"1.9988582698173702",
+"-0.9988669393537536"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 100.0,
+"gain": 0.2,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000075110065843",
+"-1.9935081458550943",
+"0.9934757343308118"
+],
+"a": [
+"1.9935081458550943",
+"-0.993550844396655"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Invite/The%20Invite%20(2026)%20DTS-%20HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Invite/The%20Invite%20(2026)%20DTS-%20HD%20MA%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "invite",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?",
+"theMovieDB": "950028",
+"rating": "R",
+"runtime": "107",
+"genres": [
+"Comedy",
+"Drama",
+"Romance"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "The Invite (2026) BEQ DTS-HD MA 5.1",
+"digest": "44d0a239dfc1bcdd756a56865597f17a2e67b2fd2e0074ec2280d8c41dd875e1",
+"created_at": 1798502811,
+"updated_at": 1798502811,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
 ],
 "filterAuthor": "human"
 },
