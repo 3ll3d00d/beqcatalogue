@@ -1934432,6 +1934432,250 @@
 "filterAuthor": "human"
 },
 {
+"title": "Scrooged",
+"year": "1988",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/scrooged/#dts-hd-ma-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 3.89,
+"q": 0.84,
+"biquads": {
+"96000": {
+"b": [
+"1.0002624214417783",
+"-1.9979083337764152",
+"0.9976507302164875"
+],
+"a": [
+"1.9979092034071309",
+"-0.99791228202755"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 3.89,
+"q": 0.84,
+"biquads": {
+"96000": {
+"b": [
+"1.0002624214417783",
+"-1.9979083337764152",
+"0.9976507302164875"
+],
+"a": [
+"1.9979092034071309",
+"-0.99791228202755"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 3.89,
+"q": 0.84,
+"biquads": {
+"96000": {
+"b": [
+"1.0002624214417783",
+"-1.9979083337764152",
+"0.9976507302164875"
+],
+"a": [
+"1.9979092034071309",
+"-0.99791228202755"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 3.89,
+"q": 0.84,
+"biquads": {
+"96000": {
+"b": [
+"1.0002624214417783",
+"-1.9979083337764152",
+"0.9976507302164875"
+],
+"a": [
+"1.9979092034071309",
+"-0.99791228202755"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": -4.78,
+"q": 1.5,
+"biquads": {
+"96000": {
+"b": [
+"0.9999397354921634",
+"-1.9994989925667237",
+"0.9995595823179892"
+],
+"a": [
+"1.9994988732342593",
+"-0.9994994371426169"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": -4.78,
+"q": 1.5,
+"biquads": {
+"96000": {
+"b": [
+"0.9999397354921634",
+"-1.9994989925667237",
+"0.9995595823179892"
+],
+"a": [
+"1.9994988732342593",
+"-0.9994994371426169"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": -4.78,
+"q": 1.5,
+"biquads": {
+"96000": {
+"b": [
+"0.9999397354921634",
+"-1.9994989925667237",
+"0.9995595823179892"
+],
+"a": [
+"1.9994988732342593",
+"-0.9994994371426169"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 48.2,
+"gain": -1.13,
+"q": 2.99,
+"biquads": {
+"96000": {
+"b": [
+"0.9999313596176573",
+"-1.9988646991462422",
+"0.9989432859430112"
+],
+"a": [
+"1.9988646991462422",
+"-0.9988746455606686"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 78.31,
+"gain": 0.21,
+"q": 0.73,
+"biquads": {
+"96000": {
+"b": [
+"1.000084582982417",
+"-1.9930611258916124",
+"0.9930027215500464"
+],
+"a": [
+"1.9930611258916124",
+"-0.9930873045324635"
+]
+}
+}
+},
+{
+"type": "LowShelf",
+"freq": 26.36,
+"gain": -1.31,
+"q": 0.98,
+"biquads": {
+"96000": {
+"b": [
+"0.9999335545850649",
+"-1.9981705755290489",
+"0.9982397787337862"
+],
+"a": [
+"1.9981703510635038",
+"-0.9981735577843965"
+]
+}
+},
+"count": 1
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Scrooged%20%281988%29%20%28UHD%29%20%28%2B5.5%20gain%29%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Scrooged%20%281988%29%20%28UHD%29%20%28%2B5.5%20gain%29%20DTS-HD%20MA%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "5.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65145929",
+"sortTitle": "scrooged",
+"edition": "UHD",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "Frank Cross is a wildly successful television executive whose cold ambition and curmudgeonly nature has driven away the love of his life. But after firing a staff member on Christmas Eve, Frank is visited by a series of ghosts who give him a chance to re-evaluate his actions and right the wrongs of his past.",
+"theMovieDB": "9647",
+"rating": "PG-13",
+"runtime": "101",
+"genres": [
+"Fantasy",
+"Comedy",
+"Drama"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Scrooged (1988) (UHD) (+5.5 gain) BEQ DTS-HD MA 5.1 remixmark",
+"digest": "102c71280ace59d659f2b6087c81268ca109feb2cad73d0ce73ce22a2cc6d4d8",
+"created_at": 1798548201,
+"updated_at": 1798548201,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
 "title": "Send Help",
 "year": "2026",
 "audioTypes": [
