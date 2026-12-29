@@ -2044542,6 +2044542,249 @@
 "filterAuthor": "human"
 },
 {
+"title": "Nocturne",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/nocturne/#season-01e01",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 14.07,
+"gain": 5.43,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001112617425676",
+"-1.9993934171437786",
+"0.9992833142423789"
+],
+"a": [
+"1.9993936864699655",
+"-0.9993943066587598"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 14.07,
+"gain": 5.43,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001112617425676",
+"-1.9993934171437786",
+"0.9992833142423789"
+],
+"a": [
+"1.9993936864699655",
+"-0.9993943066587598"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 14.07,
+"gain": 5.43,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001112617425676",
+"-1.9993934171437786",
+"0.9992833142423789"
+],
+"a": [
+"1.9993936864699655",
+"-0.9993943066587598"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 29.28,
+"gain": 4.39,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001871063891694",
+"-1.9986978998184706",
+"0.9985155187072013"
+],
+"a": [
+"1.9986988371867138",
+"-0.9987016877281281"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 29.28,
+"gain": 4.39,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001871063891694",
+"-1.9986978998184706",
+"0.9985155187072013"
+],
+"a": [
+"1.9986988371867138",
+"-0.9987016877281281"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 29.28,
+"gain": 4.39,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001871063891694",
+"-1.9986978998184706",
+"0.9985155187072013"
+],
+"a": [
+"1.9986988371867138",
+"-0.9987016877281281"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 29.28,
+"gain": 4.39,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001871063891694",
+"-1.9986978998184706",
+"0.9985155187072013"
+],
+"a": [
+"1.9986988371867138",
+"-0.9987016877281281"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 19.36,
+"gain": -12.0,
+"q": 0.95,
+"biquads": {
+"96000": {
+"b": [
+"0.9995299515122793",
+"-1.9981157310253639",
+"0.9985865834441735"
+],
+"a": [
+"1.9981145327372534",
+"-0.9981177332445634"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 26.32,
+"gain": -8.0,
+"q": 8.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9998973120718145",
+"-1.9996558163661338",
+"0.9997614712757794"
+],
+"a": [
+"1.9996558163661338",
+"-0.999658783347594"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 48.14,
+"gain": 4.0,
+"q": 1.2,
+"biquads": {
+"96000": {
+"b": [
+"1.000609293688651",
+"-1.9979066473553162",
+"0.9973072705781095"
+],
+"a": [
+"1.9979066473553162",
+"-0.9979165642667606"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Nocturne%20%282026%29%20%28Season%20S01E01%29%20%28%2B8.5%20gain%29%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Nocturne%20%282026%29%20%28Season%20S01E01%29%20%28%2B8.5%20gain%29%20DD%2B%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "01E01",
+"episode": "",
+"mv": "8.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65145941",
+"sortTitle": "nocturne",
+"edition": "",
+"note": "Dialnorm Compensation: 2dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his prot\u00e9g\u00e9 Saga Bauer goes undercover to get answers from the killer himself.",
+"theMovieDB": "292741",
+"rating": "TV-MA",
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"underlying": "Nocturne (2026) (Season S01E01) (+8.5 gain) BEQ DD+ Atmos remixmark",
+"digest": "0d30965f0e8db32c3a5b78c4554f563ea9d18260e53ac1fe3737f98d6f6ca304",
+"created_at": 1798548590,
+"updated_at": 1798548590,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
 "title": "ONE PIECE",
 "year": "2023",
 "audioTypes": [
