@@ -2045054,6 +2045054,1709 @@
 "filterAuthor": "model"
 },
 {
+"title": "Nocturne",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/nocturne/#season-01e03",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 13.92,
+"gain": 5.11,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001035390093471",
+"-1.9993943530637828",
+"0.9992919276163981"
+],
+"a": [
+"1.9993946006839856",
+"-0.9993952190055425"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 13.92,
+"gain": 5.11,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001035390093471",
+"-1.9993943530637828",
+"0.9992919276163981"
+],
+"a": [
+"1.9993946006839856",
+"-0.9993952190055425"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 31.31,
+"gain": 6.39,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0002921532422238",
+"-1.998684860961321",
+"0.9983987701764392"
+],
+"a": [
+"1.9986864396814332",
+"-0.9986893446985503"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 31.31,
+"gain": 6.39,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0002921532422238",
+"-1.998684860961321",
+"0.9983987701764392"
+],
+"a": [
+"1.9986864396814332",
+"-0.9986893446985503"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 19.8,
+"gain": -8.77,
+"q": 1.2,
+"biquads": {
+"96000": {
+"b": [
+"0.9997242506330508",
+"-1.9986090606202123",
+"0.9988858229551916"
+],
+"a": [
+"1.9986081769411694",
+"-0.9986109572672849"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 26.98,
+"gain": -8.0,
+"q": 8.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9998947375235501",
+"-1.999647110874414",
+"0.9997554909845826"
+],
+"a": [
+"1.999647110874414",
+"-0.9996502285081327"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 55.98,
+"gain": 2.38,
+"q": 1.36,
+"biquads": {
+"96000": {
+"b": [
+"1.0003698130857765",
+"-1.9976402468476764",
+"0.9972838420326704"
+],
+"a": [
+"1.9976402468476764",
+"-0.9976536551184467"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 35.0,
+"gain": -0.27,
+"q": 0.9,
+"biquads": {
+"96000": {
+"b": [
+"0.9999604897530755",
+"-1.9974129580718132",
+"0.9974577090534511"
+],
+"a": [
+"1.9974129580718132",
+"-0.9974181988065266"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 11.72,
+"gain": -0.25,
+"q": 6.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999981602132448",
+"-1.9998697215485244",
+"0.9998721496968653"
+],
+"a": [
+"1.9998697215485244",
+"-0.9998703099101102"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Nocturne%20%282026%29%20%28Season%20S01E03%29%20%28%2B8.5%20gain%29%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Nocturne%20%282026%29%20%28Season%20S01E03%29%20%28%2B8.5%20gain%29%20DD%2B%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "01E03",
+"episode": "",
+"mv": "8.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65145941",
+"sortTitle": "nocturne",
+"edition": "",
+"note": "Dialnorm Compensation: 2dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his prot\u00e9g\u00e9 Saga Bauer goes undercover to get answers from the killer himself.",
+"theMovieDB": "292741",
+"rating": "TV-MA",
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"underlying": "Nocturne (2026) (Season S01E03) (+8.5 gain) BEQ DD+ Atmos remixmark",
+"digest": "625dc782614f412629037071c0c2495ad9d376a55c5af2b5f757ab3436869292",
+"created_at": 1798558873,
+"updated_at": 1798558873,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
+"title": "Nocturne",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/nocturne/#season-01e04",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 11.49,
+"gain": 3.78,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0000631064072547",
+"-1.9994807135517916",
+"0.9994183099654387"
+],
+"a": [
+"1.9994808375495636",
+"-0.9994812923749209"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 11.49,
+"gain": 3.78,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0000631064072547",
+"-1.9994807135517916",
+"0.9994183099654387"
+],
+"a": [
+"1.9994808375495636",
+"-0.9994812923749209"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 11.49,
+"gain": 3.78,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0000631064072547",
+"-1.9994807135517916",
+"0.9994183099654387"
+],
+"a": [
+"1.9994808375495636",
+"-0.9994812923749209"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 28.24,
+"gain": 5.48,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.000225593694154",
+"-1.998782840669193",
+"0.9985619273756559"
+],
+"a": [
+"1.9987839356295891",
+"-0.998786426109414"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 28.24,
+"gain": 5.48,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.000225593694154",
+"-1.998782840669193",
+"0.9985619273756559"
+],
+"a": [
+"1.9987839356295891",
+"-0.998786426109414"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 28.24,
+"gain": 5.48,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.000225593694154",
+"-1.998782840669193",
+"0.9985619273756559"
+],
+"a": [
+"1.9987839356295891",
+"-0.998786426109414"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 23.01,
+"gain": -12.0,
+"q": 0.88,
+"biquads": {
+"96000": {
+"b": [
+"0.9993969755285542",
+"-1.9975827260148502",
+"0.9981868858253409"
+],
+"a": [
+"1.997581033751299",
+"-0.9975855536174467"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 25.15,
+"gain": -7.45,
+"q": 8.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999090439570547",
+"-1.9996813994749283",
+"0.9997750646148463"
+],
+"a": [
+"1.9996813994749283",
+"-0.9996841085719012"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 45.99,
+"gain": 4.0,
+"q": 1.38,
+"biquads": {
+"96000": {
+"b": [
+"1.0005062474077815",
+"-1.998259871094154",
+"0.9977626761690123"
+],
+"a": [
+"1.998259871094154",
+"-0.9982689235767939"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 10.74,
+"gain": -0.1,
+"q": 5.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999991907731774",
+"-1.9998581180454271",
+"0.9998594213497901"
+],
+"a": [
+"1.9998581180454271",
+"-0.9998586121229676"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Nocturne%20%282026%29%20%28Season%20S01E04%29%20%28%2B5.5%20gain%29%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Nocturne%20%282026%29%20%28Season%20S01E04%29%20%28%2B5.5%20gain%29%20DD%2B%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "01E04",
+"episode": "",
+"mv": "5.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65145941",
+"sortTitle": "nocturne",
+"edition": "",
+"note": "Dialnorm Compensation: 2dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his prot\u00e9g\u00e9 Saga Bauer goes undercover to get answers from the killer himself.",
+"theMovieDB": "292741",
+"rating": "TV-MA",
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"underlying": "Nocturne (2026) (Season S01E04) (+5.5 gain) BEQ DD+ Atmos remixmark",
+"digest": "917d9acd01b4a6b444fc476aa0db444a5e8f69de4015a648e913dfbf9adc4877",
+"created_at": 1798558994,
+"updated_at": 1798558994,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
+"title": "Nocturne",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/nocturne/#season-01e05",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.41,
+"gain": 4.01,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000105094395757",
+"-1.9991904325918695",
+"0.9990859227075258"
+],
+"a": [
+"1.9991905406588688",
+"-0.9991909090362838"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.91,
+"gain": 0.65,
+"q": 2.45,
+"biquads": {
+"96000": {
+"b": [
+"1.0000079706406915",
+"-1.9995818565441044",
+"0.9995750113296153"
+],
+"a": [
+"1.999581897117131",
+"-0.9995829413972801"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 22.44,
+"gain": 1.15,
+"q": 1.78,
+"biquads": {
+"96000": {
+"b": [
+"1.0000273763401042",
+"-1.999199912288644",
+"0.9991748397211498"
+],
+"a": [
+"1.999200055132086",
+"-0.9992020732178117"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.45,
+"gain": 14.14,
+"q": 0.71,
+"biquads": {
+"96000": {
+"b": [
+"1.0010204705671053",
+"-1.9983742459561087",
+"0.9973605333612372"
+],
+"a": [
+"1.9983769615255136",
+"-0.9983782883589372"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 0.7,
+"q": 0.78,
+"biquads": {
+"96000": {
+"b": [
+"1.0000169087027315",
+"-1.9991775456267342",
+"0.9991610827226229"
+],
+"a": [
+"1.9991775628855097",
+"-0.9991779741665789"
+]
+}
+},
+"count": 1
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Nocturne%20%282026%29%20%28Season%20S01E05%29%20%28%2B8.0%20gain%29%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Nocturne%20%282026%29%20%28Season%20S01E05%29%20%28%2B8.0%20gain%29%20DD%2B%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "01E05",
+"episode": "",
+"mv": "8.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65145941",
+"sortTitle": "nocturne",
+"edition": "",
+"note": "Dialnorm Compensation: 2dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his prot\u00e9g\u00e9 Saga Bauer goes undercover to get answers from the killer himself.",
+"theMovieDB": "292741",
+"rating": "TV-MA",
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"underlying": "Nocturne (2026) (Season S01E05) (+8.0 gain) BEQ DD+ Atmos remixmark",
+"digest": "4c0bafa378e926f8b8d6fc8cefb4a9ce5d581f52ffae8245947b8187ea52f76c",
+"created_at": 1798559054,
+"updated_at": 1798559054,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
+"title": "Nocturne",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/nocturne/#season-01e06",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 12.78,
+"gain": 10.68,
+"q": 0.68,
+"biquads": {
+"96000": {
+"b": [
+"1.0003841563115454",
+"-1.9990950274099686",
+"0.9987121643487966"
+],
+"a": [
+"1.9990954849520979",
+"-0.9990958631182133"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.39,
+"gain": 1.65,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000274870002066",
+"-1.9994481177775951",
+"0.9994239104218615"
+],
+"a": [
+"1.9994484014840463",
+"-0.9994511137156175"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 36.04,
+"gain": 5.4,
+"q": 0.63,
+"biquads": {
+"96000": {
+"b": [
+"1.0005842200714639",
+"-1.996794121231824",
+"0.9962174815469752"
+],
+"a": [
+"1.9967958759708109",
+"-0.996799946879452"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 34.51,
+"gain": 0.48,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000104685051059",
+"-1.9992526131920667",
+"0.9992473872758728"
+],
+"a": [
+"1.9992527541202976",
+"-0.9992577148527474"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 23.45,
+"gain": -6.1,
+"q": 1.4,
+"biquads": {
+"96000": {
+"b": [
+"0.9996073919000822",
+"-1.9984413752976335",
+"0.9988363371718043"
+],
+"a": [
+"1.9984413752976335",
+"-0.9984437290718865"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 13.7,
+"gain": 3.29,
+"q": 1.02,
+"biquads": {
+"96000": {
+"b": [
+"1.0001674232365823",
+"-1.999272051247654",
+"0.9991054317230658"
+],
+"a": [
+"1.999272051247654",
+"-0.9992728549596481"
+]
+}
+}
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 0.01,
+"q": 1.09,
+"biquads": {
+"96000": {
+"b": [
+"1.0000001728968972",
+"-1.999399467408883",
+"0.9993997229982693"
+],
+"a": [
+"1.9993994676553977",
+"-0.9993998956486524"
+]
+}
+},
+"count": 1
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Nocturne%20%282026%29%20%28Season%20S01E06%29%20%28%2B7.5%20gain%29%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Nocturne%20%282026%29%20%28Season%20S01E06%29%20%28%2B7.5%20gain%29%20DD%2B%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "01E06",
+"episode": "",
+"mv": "7.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65145941",
+"sortTitle": "nocturne",
+"edition": "",
+"note": "Dialnorm Compensation: 3dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his prot\u00e9g\u00e9 Saga Bauer goes undercover to get answers from the killer himself.",
+"theMovieDB": "292741",
+"rating": "TV-MA",
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"underlying": "Nocturne (2026) (Season S01E06) (+7.5 gain) BEQ DD+ Atmos remixmark",
+"digest": "a9bb104dbaabcf0a11ed79b33ff150512352188d3db86393957bbd77068525d4",
+"created_at": 1798559112,
+"updated_at": 1798559112,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
+"title": "Nocturne",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/nocturne/#season-01e07",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 15.32,
+"gain": 3.67,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0000817036240208",
+"-1.9993052299065661",
+"0.9992247677465018"
+],
+"a": [
+"1.9993054438168354",
+"-0.9993062574602531"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.32,
+"gain": 3.67,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0000817036240208",
+"-1.9993052299065661",
+"0.9992247677465018"
+],
+"a": [
+"1.9993054438168354",
+"-0.9993062574602531"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.32,
+"gain": 3.67,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0000817036240208",
+"-1.9993052299065661",
+"0.9992247677465018"
+],
+"a": [
+"1.9993054438168354",
+"-0.9993062574602531"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 33.49,
+"gain": 3.87,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001885951644867",
+"-1.9984878555975218",
+"0.9983052593117727"
+],
+"a": [
+"1.9984889339806142",
+"-0.9984927760931669"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 33.49,
+"gain": 3.87,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001885951644867",
+"-1.9984878555975218",
+"0.9983052593117727"
+],
+"a": [
+"1.9984889339806142",
+"-0.9984927760931669"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 33.49,
+"gain": 3.87,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001885951644867",
+"-1.9984878555975218",
+"0.9983052593117727"
+],
+"a": [
+"1.9984889339806142",
+"-0.9984927760931669"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 33.49,
+"gain": 3.87,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001885951644867",
+"-1.9984878555975218",
+"0.9983052593117727"
+],
+"a": [
+"1.9984889339806142",
+"-0.9984927760931669"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.42,
+"gain": -12.0,
+"q": 0.81,
+"biquads": {
+"96000": {
+"b": [
+"0.9992764030175889",
+"-1.9970994124431403",
+"0.9978243947082251"
+],
+"a": [
+"1.9970973476296494",
+"-0.9971028625393048"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 28.44,
+"gain": -8.0,
+"q": 8.0,
+"biquads": {
+"96000": {
+"b": [
+"0.99988904238969",
+"-1.9996278402821057",
+"0.999742262039"
+],
+"a": [
+"1.9996278402821057",
+"-0.9996313044286897"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 52.39,
+"gain": 3.98,
+"q": 1.22,
+"biquads": {
+"96000": {
+"b": [
+"1.0006488477203934",
+"-1.9977556538233283",
+"0.9971185504416441"
+],
+"a": [
+"1.9977556538233283",
+"-0.9977673981620376"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Nocturne%20%282026%29%20%28Season%20S01E07%29%20%28%2B4.5%20gain%29%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Nocturne%20%282026%29%20%28Season%20S01E07%29%20%28%2B4.5%20gain%29%20DD%2B%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "01E07",
+"episode": "",
+"mv": "4.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65145941",
+"sortTitle": "nocturne",
+"edition": "",
+"note": "Dialnorm Compensation: 4dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his prot\u00e9g\u00e9 Saga Bauer goes undercover to get answers from the killer himself.",
+"theMovieDB": "292741",
+"rating": "TV-MA",
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"underlying": "Nocturne (2026) (Season S01E07) (+4.5 gain) BEQ DD+ Atmos remixmark",
+"digest": "a3f801876395ffe8903d1834e2b446d89c58388b727ce615beae109c3ba99f4e",
+"created_at": 1798559234,
+"updated_at": 1798559234,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
+"title": "Nocturne",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/nocturne/#season-01e08",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 12.0,
+"gain": 2.06,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000466141808058",
+"-1.9992594686148053",
+"0.9992135486890512"
+],
+"a": [
+"1.9992595419072703",
+"-0.9992600895773921"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 12.0,
+"gain": 2.06,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000466141808058",
+"-1.9992594686148053",
+"0.9992135486890512"
+],
+"a": [
+"1.9992595419072703",
+"-0.9992600895773921"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 12.0,
+"gain": 2.06,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000466141808058",
+"-1.9992594686148053",
+"0.9992135486890512"
+],
+"a": [
+"1.9992595419072703",
+"-0.9992600895773921"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 12.0,
+"gain": 2.06,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000466141808058",
+"-1.9992594686148053",
+"0.9992135486890512"
+],
+"a": [
+"1.9992595419072703",
+"-0.9992600895773921"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 8.3,
+"q": 0.72,
+"biquads": {
+"96000": {
+"b": [
+"1.0006579442935388",
+"-1.9978504346479713",
+"0.9971987003846143"
+],
+"a": [
+"1.997852345499775",
+"-0.9978547338263493"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 30.0,
+"gain": -3.53,
+"q": 1.9,
+"biquads": {
+"96000": {
+"b": [
+"0.9997886918686641",
+"-1.9987306792353712",
+"0.9989458402403002"
+],
+"a": [
+"1.9987306792353712",
+"-0.9987345321089642"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 24.41,
+"gain": -1.04,
+"q": 6.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999840517870202",
+"-1.99971478843062",
+"0.9997332887063816"
+],
+"a": [
+"1.99971478843062",
+"-0.9997173404934017"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Nocturne%20%282026%29%20%28Season%20S01E08%29%20%28%2B8.0%20gain%29%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Nocturne%20%282026%29%20%28Season%20S01E08%29%20%28%2B8.0%20gain%29%20DD%2B%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "01E08",
+"episode": "",
+"mv": "8.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65145941",
+"sortTitle": "nocturne",
+"edition": "",
+"note": "Dialnorm Compensation: 3dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his prot\u00e9g\u00e9 Saga Bauer goes undercover to get answers from the killer himself.",
+"theMovieDB": "292741",
+"rating": "TV-MA",
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"underlying": "Nocturne (2026) (Season S01E08) (+8.0 gain) BEQ DD+ Atmos remixmark",
+"digest": "505b3d8c1f91b6f7ee5ca1b434234efd3eb117631364a23e7fe97295f63751f7",
+"created_at": 1798559322,
+"updated_at": 1798559322,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
+"title": "Nocturne",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/nocturne/#season-01e09",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 14.0,
+"gain": 3.11,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0000632322070582",
+"-1.999354861700039",
+"0.9992926333766728"
+],
+"a": [
+"1.9993550127660948",
+"-0.999355714517675"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 14.0,
+"gain": 3.11,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0000632322070582",
+"-1.999354861700039",
+"0.9992926333766728"
+],
+"a": [
+"1.9993550127660948",
+"-0.999355714517675"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 14.0,
+"gain": 3.11,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0000632322070582",
+"-1.999354861700039",
+"0.9992926333766728"
+],
+"a": [
+"1.9993550127660948",
+"-0.999355714517675"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 29.8,
+"gain": 4.19,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.000181715671573",
+"-1.9986671096714057",
+"0.9984902325034478"
+],
+"a": [
+"1.99866803550627",
+"-0.9986710223401564"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 29.8,
+"gain": 4.19,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.000181715671573",
+"-1.9986671096714057",
+"0.9984902325034478"
+],
+"a": [
+"1.99866803550627",
+"-0.9986710223401564"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 29.8,
+"gain": 4.19,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.000181715671573",
+"-1.9986671096714057",
+"0.9984902325034478"
+],
+"a": [
+"1.99866803550627",
+"-0.9986710223401564"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 29.8,
+"gain": 4.19,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.000181715671573",
+"-1.9986671096714057",
+"0.9984902325034478"
+],
+"a": [
+"1.99866803550627",
+"-0.9986710223401564"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 24.88,
+"gain": -12.0,
+"q": 0.92,
+"biquads": {
+"96000": {
+"b": [
+"0.9993762292932182",
+"-1.9974996390943347",
+"0.9981247371193877"
+],
+"a": [
+"1.9974976606788633",
+"-0.9975029448280773"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 26.04,
+"gain": -8.0,
+"q": 8.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9998984043111249",
+"-1.9996595085004685",
+"0.9997640083846084"
+],
+"a": [
+"1.9996595085004685",
+"-0.9996624126957334"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 46.87,
+"gain": 4.0,
+"q": 1.34,
+"biquads": {
+"96000": {
+"b": [
+"1.0005313124483324",
+"-1.9981738136574683",
+"0.9976519030338075"
+],
+"a": [
+"1.9981738136574683",
+"-0.99818321548214"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Nocturne%20%282026%29%20%28Season%20S01E09%29%20%28%2B4.5%20gain%29%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Nocturne%20%282026%29%20%28Season%20S01E09%29%20%28%2B4.5%20gain%29%20DD%2B%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "01E09",
+"episode": "",
+"mv": "4.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65145941",
+"sortTitle": "nocturne",
+"edition": "",
+"note": "Dialnorm Compensation: 4dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his prot\u00e9g\u00e9 Saga Bauer goes undercover to get answers from the killer himself.",
+"theMovieDB": "292741",
+"rating": "TV-MA",
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"underlying": "Nocturne (2026) (Season S01E09) (+4.5 gain) BEQ DD+ Atmos remixmark",
+"digest": "eb59f03b4efda037a5250cbf2314dfe6ec4b8d20b9b639acb0c843ff066f891e",
+"created_at": 1798559382,
+"updated_at": 1798559382,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
+"title": "Nocturne",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "TV",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/nocturne/#season-01e10",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 15.22,
+"gain": 2.82,
+"q": 1.16,
+"biquads": {
+"96000": {
+"b": [
+"1.0000698309738778",
+"-1.9992075087998011",
+"0.9991388445674426"
+],
+"a": [
+"1.9992076705277915",
+"-0.99920851381333"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.22,
+"gain": 2.82,
+"q": 1.16,
+"biquads": {
+"96000": {
+"b": [
+"1.0000698309738778",
+"-1.9992075087998011",
+"0.9991388445674426"
+],
+"a": [
+"1.9992076705277915",
+"-0.99920851381333"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.22,
+"gain": 2.82,
+"q": 1.16,
+"biquads": {
+"96000": {
+"b": [
+"1.0000698309738778",
+"-1.9992075087998011",
+"0.9991388445674426"
+],
+"a": [
+"1.9992076705277915",
+"-0.99920851381333"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 31.06,
+"gain": 3.73,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001685322119054",
+"-1.9985921965130615",
+"0.9984287830664933"
+],
+"a": [
+"1.998593090048294",
+"-0.9985964217431662"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 31.06,
+"gain": 3.73,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001685322119054",
+"-1.9985921965130615",
+"0.9984287830664933"
+],
+"a": [
+"1.998593090048294",
+"-0.9985964217431662"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 31.06,
+"gain": 3.73,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001685322119054",
+"-1.9985921965130615",
+"0.9984287830664933"
+],
+"a": [
+"1.998593090048294",
+"-0.9985964217431662"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 31.06,
+"gain": 3.73,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001685322119054",
+"-1.9985921965130615",
+"0.9984287830664933"
+],
+"a": [
+"1.998593090048294",
+"-0.9985964217431662"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.51,
+"gain": -8.23,
+"q": 0.8,
+"biquads": {
+"96000": {
+"b": [
+"0.9995009658680226",
+"-1.997355524469206",
+"0.9978562920617134"
+],
+"a": [
+"1.997354155651663",
+"-0.9973586267472792"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 24.98,
+"gain": -8.0,
+"q": 7.79,
+"biquads": {
+"96000": {
+"b": [
+"0.9998999123786697",
+"-1.999664751204521",
+"0.9997675114003366"
+],
+"a": [
+"1.999664751204521",
+"-0.9996674237790064"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 49.51,
+"gain": 3.73,
+"q": 1.24,
+"biquads": {
+"96000": {
+"b": [
+"1.0005648303321004",
+"-1.9978834468051794",
+"0.9973291057409486"
+],
+"a": [
+"1.9978834468051794",
+"-0.997893936073049"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Nocturne%20%282026%29%20%28Season%20S01E10%29%20%28%2B6.0%20gain%29%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Nocturne%20%282026%29%20%28Season%20S01E10%29%20%28%2B6.0%20gain%29%20DD%2B%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "01E10",
+"episode": "",
+"mv": "6.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65145941",
+"sortTitle": "nocturne",
+"edition": "",
+"note": "Dialnorm Compensation: 2dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his prot\u00e9g\u00e9 Saga Bauer goes undercover to get answers from the killer himself.",
+"theMovieDB": "292741",
+"rating": "TV-MA",
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"underlying": "Nocturne (2026) (Season S01E10) (+6.0 gain) BEQ DD+ Atmos remixmark",
+"digest": "e9e55c3803b28f06a06e055b9f08d90636ccba3b242cf25542a553158072e2b9",
+"created_at": 1798559442,
+"updated_at": 1798559442,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
 "title": "ONE PIECE",
 "year": "2023",
 "audioTypes": [
