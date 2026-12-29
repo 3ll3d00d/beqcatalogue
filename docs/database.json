@@ -1863718,6 +1863718,189 @@
 "filterAuthor": "model"
 },
 {
+"title": "Digger",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/digger/#dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 11.01,
+"gain": 2.52,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000523324478463",
+"-1.9993295130499906",
+"0.9992777807336032"
+],
+"a": [
+"1.9993295886156937",
+"-0.9993300376157469"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 11.01,
+"gain": 2.52,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000523324478463",
+"-1.9993295130499906",
+"0.9992777807336032"
+],
+"a": [
+"1.9993295886156937",
+"-0.9993300376157469"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 11.01,
+"gain": 2.52,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000523324478463",
+"-1.9993295130499906",
+"0.9992777807336032"
+],
+"a": [
+"1.9993295886156937",
+"-0.9993300376157469"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 11.01,
+"gain": 2.52,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000523324478463",
+"-1.9993295130499906",
+"0.9992777807336032"
+],
+"a": [
+"1.9993295886156937",
+"-0.9993300376157469"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 4.35,
+"q": 0.78,
+"biquads": {
+"96000": {
+"b": [
+"1.0003161345251306",
+"-1.9977774323804907",
+"0.9974662446935402"
+],
+"a": [
+"1.9977784068131264",
+"-0.997781404786035"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 35.34,
+"gain": -1.66,
+"q": 2.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9998893903301427",
+"-1.9987230005817838",
+"0.9988389568054697"
+],
+"a": [
+"1.9987230005817838",
+"-0.9987283471356122"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 14.65,
+"gain": -0.11,
+"q": 6.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999989881612505",
+"-1.999838271821095",
+"0.9998402029604924"
+],
+"a": [
+"1.999838271821095",
+"-0.9998391911217427"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Digger%20%282026%29%20%28%2B2.5%20gain%29%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Digger%20%282026%29%20%28%2B2.5%20gain%29%20DD%2B%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "2.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65145901",
+"sortTitle": "digger",
+"edition": "",
+"note": "Dialnorm Compensation: 7dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+"theMovieDB": "1248832",
+"rating": "R",
+"runtime": "129",
+"genres": [
+"Comedy",
+"Drama"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Digger (2026) (+2.5 gain) BEQ DD+ Atmos remixmark",
+"digest": "41b0f9364bd7062a59debc0513cad8ca799f262bae00e4bae919f7a237f8f818",
+"created_at": 1798545540,
+"updated_at": 1798545540,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
 "title": "Dinner for Schmucks",
 "year": "2010",
 "audioTypes": [
