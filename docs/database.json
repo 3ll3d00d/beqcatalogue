@@ -1961303,6 +1961303,230 @@
 "filterAuthor": "model"
 },
 {
+"title": "The Hunger Games: Sunrise on the Reaping",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/the-hunger-games-sunrise-on-the-reaping/#dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 15.58,
+"gain": 8.5,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001940261815916",
+"-1.9993848604519908",
+"0.9991925298525665"
+],
+"a": [
+"1.9993853896114742",
+"-0.9993860268746744"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.58,
+"gain": 8.5,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001940261815916",
+"-1.9993848604519908",
+"0.9991925298525665"
+],
+"a": [
+"1.9993853896114742",
+"-0.9993860268746744"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.58,
+"gain": 8.5,
+"q": 1.3,
+"biquads": {
+"96000": {
+"b": [
+"1.0001940261815916",
+"-1.9993848604519908",
+"0.9991925298525665"
+],
+"a": [
+"1.9993853896114742",
+"-0.9993860268746744"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.0,
+"gain": 5.74,
+"q": 0.5,
+"biquads": {
+"96000": {
+"b": [
+"1.000564510039096",
+"-1.9971159984788156",
+"0.9965555122538254"
+],
+"a": [
+"1.997116971404133",
+"-0.9971190493676041"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.0,
+"gain": 5.74,
+"q": 0.5,
+"biquads": {
+"96000": {
+"b": [
+"1.000564510039096",
+"-1.9971159984788156",
+"0.9965555122538254"
+],
+"a": [
+"1.997116971404133",
+"-0.9971190493676041"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.0,
+"gain": 5.74,
+"q": 0.5,
+"biquads": {
+"96000": {
+"b": [
+"1.000564510039096",
+"-1.9971159984788156",
+"0.9965555122538254"
+],
+"a": [
+"1.997116971404133",
+"-0.9971190493676041"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.94,
+"gain": -7.81,
+"q": 0.82,
+"biquads": {
+"96000": {
+"b": [
+"0.9995305931313067",
+"-1.9974078566569768",
+"0.9978790998288262"
+],
+"a": [
+"1.9974065184174195",
+"-0.9974110311996903"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 29.83,
+"gain": 5.77,
+"q": 8.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000825508118494",
+"-1.9998211299260356",
+"0.9997423905237925"
+],
+"a": [
+"1.9998211299260356",
+"-0.9998249413356419"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 52.73,
+"gain": -1.64,
+"q": 0.61,
+"biquads": {
+"96000": {
+"b": [
+"0.999466748494136",
+"-1.9937896117399392",
+"0.9943347368974089"
+],
+"a": [
+"1.9937896117399392",
+"-0.9938014853915447"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/The%20Hunger%20Games%20-%20Sunrise%20on%20the%20Reaping%20%282026%29%20%28%2B3.0%20gain%29%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/The%20Hunger%20Games%20-%20Sunrise%20on%20the%20Reaping%20%282026%29%20%28%2B3.0%20gain%29%20DD%2B%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "3.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1820#post-65145831",
+"sortTitle": "the hunger games: sunrise on the reaping",
+"edition": "",
+"note": "Dialnorm Compensation: 4dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+"theMovieDB": "1300968",
+"rating": "PG-13",
+"runtime": "159",
+"genres": [
+"Science Fiction",
+"Action",
+"Adventure"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "The Hunger Games - Sunrise on the Reaping (2026) (+3.0 gain) BEQ DD+ Atmos remixmark",
+"digest": "acd88729a58a7e631259041dff4c3e501de066a8374d2340ae35d0893ecafbd4",
+"created_at": 1798541423,
+"updated_at": 1798541423,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
 "title": "The Hunt",
 "year": "2020",
 "audioTypes": [
