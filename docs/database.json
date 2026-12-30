@@ -1870696,6 +1870696,189 @@
 "filterAuthor": "human"
 },
 {
+"title": "Exit 8",
+"year": "2025",
+"audioTypes": [
+"DTS-HD MA 7.1"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/exit-8/#dts-hd-ma-71",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 16.59,
+"gain": 11.63,
+"q": 1.1,
+"biquads": {
+"96000": {
+"b": [
+"1.0003369321435065",
+"-1.9992924997134272",
+"0.9989578695773407"
+],
+"a": [
+"1.9992933490161553",
+"-0.9992939524181187"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 16.59,
+"gain": 11.63,
+"q": 1.1,
+"biquads": {
+"96000": {
+"b": [
+"1.0003369321435065",
+"-1.9992924997134272",
+"0.9989578695773407"
+],
+"a": [
+"1.9992933490161553",
+"-0.9992939524181187"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 37.91,
+"gain": 9.39,
+"q": 1.1,
+"biquads": {
+"96000": {
+"b": [
+"1.0006182848833851",
+"-1.998272958041304",
+"0.9976652340656511"
+],
+"a": [
+"1.998276447183098",
+"-0.9982800298072418"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 37.91,
+"gain": 9.39,
+"q": 1.1,
+"biquads": {
+"96000": {
+"b": [
+"1.0006182848833851",
+"-1.998272958041304",
+"0.9976652340656511"
+],
+"a": [
+"1.998276447183098",
+"-0.9982800298072418"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 26.11,
+"gain": -12.15,
+"q": 3.34,
+"biquads": {
+"96000": {
+"b": [
+"0.9996124525784719",
+"-1.9989678918242118",
+"0.9993583580660896"
+],
+"a": [
+"1.9989678918242118",
+"-0.9989708106445615"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 69.89,
+"gain": 3.0,
+"q": 1.03,
+"biquads": {
+"96000": {
+"b": [
+"1.0007693213222746",
+"-1.9962494116223426",
+"0.9955009753704627"
+],
+"a": [
+"1.9962494116223426",
+"-0.9962702966927374"
+]
+}
+}
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 0.3,
+"q": 1.1,
+"biquads": {
+"96000": {
+"b": [
+"1.0000051398775085",
+"-1.9994098625700663",
+"0.9994051583941862"
+],
+"a": [
+"1.9994098699659097",
+"-0.999410290875851"
+]
+}
+},
+"count": 1
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Exit%208%20%282025%29%20%28-0.5%20gain%29%20DTS-HD%20MA%207.1%20Japanese.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Exit%208%20%282025%29%20%28-0.5%20gain%29%20DTS-HD%20MA%207.1%20Japanese%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "-0.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1821#post-65151069",
+"sortTitle": "exit 8",
+"edition": "",
+"note": "AI Created",
+"language": "Japanese",
+"source": "Disc",
+"overview": "A man trapped in an endless sterile subway passageway sets out to find Exit 8. The rules of his quest are simple: do not overlook anything out of the ordinary. If you discover an anomaly, turn back immediately. If you don\u2019t, carry on. Then leave from Exit 8. But even a single oversight will send him back to the beginning. Will he ever reach his goal and escape this infinite corridor?",
+"theMovieDB": "1408208",
+"rating": "PG-13",
+"runtime": "95",
+"genres": [
+"Horror",
+"Mystery"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Exit 8 (2025) (-0.5 gain) BEQ DTS-HD MA 7.1 Japanese remixmark",
+"digest": "2d40318c89a0308eed2b3a4de53f3b76a75a58d562ab2ca29475f3a43c249061",
+"created_at": 1798673816,
+"updated_at": 1798673816,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"7.1"
+],
+"filterAuthor": "model"
+},
+{
 "title": "F1",
 "year": "2025",
 "audioTypes": [
