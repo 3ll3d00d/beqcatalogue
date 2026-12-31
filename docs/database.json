@@ -1984793,6 +1984793,150 @@
 "filterAuthor": "human"
 },
 {
+"title": "Tony",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/tony/#dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 12.38,
+"gain": 6.08,
+"q": 0.8,
+"biquads": {
+"96000": {
+"b": [
+"1.0001781903036522",
+"-1.9991494288701568",
+"0.9989721698329823"
+],
+"a": [
+"1.9991496632735046",
+"-0.9991501257332865"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 12.38,
+"gain": 6.08,
+"q": 0.8,
+"biquads": {
+"96000": {
+"b": [
+"1.0001781903036522",
+"-1.9991494288701568",
+"0.9989721698329823"
+],
+"a": [
+"1.9991496632735046",
+"-0.9991501257332865"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 12.38,
+"gain": 6.08,
+"q": 0.8,
+"biquads": {
+"96000": {
+"b": [
+"1.0001781903036522",
+"-1.9991494288701568",
+"0.9989721698329823"
+],
+"a": [
+"1.9991496632735046",
+"-0.9991501257332865"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 12.38,
+"gain": 6.08,
+"q": 0.8,
+"biquads": {
+"96000": {
+"b": [
+"1.0001781903036522",
+"-1.9991494288701568",
+"0.9989721698329823"
+],
+"a": [
+"1.9991496632735046",
+"-0.9991501257332865"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 33.0,
+"gain": 0.06,
+"q": 0.9,
+"biquads": {
+"96000": {
+"b": [
+"1.000008278821727",
+"-1.997606645538359",
+"0.9976030260734778"
+],
+"a": [
+"1.997606645538359",
+"-0.9976113048952051"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Tony%20%282026%29%20%28%2B5.5%20gain%29%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Tony%20%282026%29%20%28%2B5.5%20gain%29%20DD%2B%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "5.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1821#post-65152051",
+"sortTitle": "tony",
+"edition": "",
+"note": "Dialnorm Compensation: 4dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "A 19-year-old Anthony Bourdain travels to Provincetown and stumbles into the chaotic world of a restaurant kitchen, setting off a summer that will shape the course of his life.",
+"theMovieDB": "1329016",
+"rating": "R",
+"runtime": "107",
+"genres": [
+"Drama",
+"Comedy"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Tony (2026) (+5.5 gain) BEQ DD+ Atmos remixmark",
+"digest": "341b34ea014018540a83f6536844e39cee1b877d9e0a60779f2441bc66338835",
+"created_at": 1798694336,
+"updated_at": 1798694336,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
 "title": "Toy Story",
 "year": "1995",
 "audioTypes": [
