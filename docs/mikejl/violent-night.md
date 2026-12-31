@@ -1,0 +1,16 @@
+# Violent Night
+
+## DD+ Atmos
+
+**2022 • R • 1h 52m • Action, Comedy • mikejl**
+
+When a team of mercenaries breaks into a wealthy family compound on Christmas Eve, taking everyone inside hostage, the team isn’t prepared for a surprise combatant: Santa Claus is on the grounds, and he’s about to show why this Nick is no saint.
+{ data-search-exclude }
+
+[TMDB](https://www.themoviedb.org/movie/899112)  [Compare across authors](../compare/index.md?t=film-violent-night_899112)
+{ data-search-exclude }
+
+![img 0](https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/V/Violent%20Night/Violent%20Night%20(2022)%20DD%2B%20Atmos.jpg)
+
+![img 1](https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/V/Violent%20Night/Violent%20Night%20(2022)%20DD%2B%20Atmoshm.jpg)
+

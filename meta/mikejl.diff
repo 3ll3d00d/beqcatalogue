@@ -346,6 +346,7 @@
 "Movies/D/Diabolic (2025) BEQ DTS-HD MA 5.1.xml",1780369465
 "Movies/D/Die Alone (2024) BEQ DTS-HD MA 5.1.xml",1742140617
 "Movies/D/Die My Love (2025) BEQ DTS-HD MA 5.1.xml",1775751352
+"Movies/D/Digger (2026) BEQ DD+ Atmos.xml",1798734826
 "Movies/D/Disclosure Day (2026) BEQ Atmos.xml",1786895097
 "Movies/D/District 9 (2009) BEQ Atmos.xml",1793471609
 "Movies/D/Divinity (2023) BEQ DTS-HD MA 5.1.xml",1771024135
@@ -379,6 +380,8 @@
 "Movies/D/Dust Bunny (2025) BEQ Atmos.xml",1777217217
 "Movies/E/Early Man (2018) BEQ DD+.xml",1796014045
 "Movies/E/Earthquake (1974) BEQ DD 5.1.xml",1790256712
+"Movies/E/Ebenezer (2026) BEQ DD+ Atmos.xml",1798734826
+"Movies/E/Ebenezer (2026) BEQ DD+.xml",1798734826
 "Movies/E/Echo Valley (2025) BEQ DD+.xml",1751299598
 "Movies/E/Eddington (2025) BEQ Atmos.xml",1760734829
 "Movies/E/Eddington (2025) BEQ DD+ Atmos.xml",1755025576
@@ -1011,6 +1014,7 @@
 "Movies/S/Shelter (2026) BEQ TrueHD 5.1.xml",1778341683
 "Movies/S/Shock Wave (2017) BEQ Atmos.xml",1749825484
 "Movies/S/Shock Wave 2 (2020) BEQ Atmos.xml",1749826968
+"Movies/S/Signal One (2026) BEQ DD+.xml",1798734826
 "Movies/S/Silent Hill- Revelation (2012) BEQ DTS-HD MA 5.1.xml",1772408462
 "Movies/S/Silent Night (2021) BEQ DTS-HD MA 5.1.xml",1745166786
 "Movies/S/Silent Night (2023) BEQ Atmos.xml",1795410734
@@ -1221,6 +1225,7 @@
 "Movies/T/The Hunchback, Soul of Paris (2026) (Netflix) BEQ DD+ Atmos.xml",1795829080
 "Movies/T/The Hunger Games- Mockingjay - Part 1 (2014) BEQ DD 5.1.xml",1788638772
 "Movies/T/The Hunger Games- Mockingjay - Part 2 (2015) BEQ DD 5.1.xml",1788615189
+"Movies/T/The Hunger Games- Sunrise on the Reaping (2026) BEQ DD+ Atmos.xml",1798734826
 "Movies/T/The Hunger Games- The Ballad of Songbirds & Snakes (2023) BEQ Atmos.xml",1745591410
 "Movies/T/The Hunt (2020) BEQ Atmos.xml",1745259171
 "Movies/T/The Hunted (2024) BEQ DD+.xml",1793187371
@@ -1248,6 +1253,8 @@
 "Movies/T/The Last Winter (2006) BEQ DTS-HD MA 5.1.xml",1759672452
 "Movies/T/The Legend of Halloween Jack (2018) BEQ DD+.xml",1796184638
 "Movies/T/The Legend of Ochi (2025) BEQ Atmos.xml",1753229861
+"Movies/T/The Librarian- Return to King Solomon's Mines (2006) BEQ DD+.xml",1798734826
+"Movies/T/The Librarian- Return to King Solomon's Mines (2006) BEQ DTS-HD MA 5.1.xml",1798734826
 "Movies/T/The Life Aquatic with Steve Zissou (2004) BEQ DTS-HD MA 5.1.xml",1745671611
 "Movies/T/The Life of Chuck (2024) BEQ DTS-HD MA 5.1.xml",1769316051
 "Movies/T/The Limehouse Golem (2016) BEQ DTS-HD MA 5.1.xml",1752940892
@@ -1432,6 +1439,7 @@
 "Movies/U/UNABOMBER (2026) (Netflix) BEQ DD+ Atmos.xml",1790856448
 "Movies/U/Uglies (2024) BEQ DD+ Atmos.xml",1753731770
 "Movies/U/Unbearable Christmas (2026) BEQ DD+.xml",1795409835
+"Movies/U/Unfinished Business (2015) BEQ DTS-HD MA 5.1.xml",1798734826
 "Movies/U/Unfriended- Dark Web (2018) BEQ DTS-HD MA 5.1.xml",1753216891
 "Movies/U/Until Dawn (2025) BEQ Atmos.xml",1751331308
 "Movies/U/Until Dawn (2025) BEQ DD+ Atmos.xml",1748021690
@@ -1456,9 +1464,11 @@
 "Movies/V/Victor Frankenstein (2015) BEQ DTS-HD MA 7.1.xml",1788189679
 "Movies/V/Vindicta (2023) BEQ DD+.xml",1744932742
 "Movies/V/Violent Ends (2025) BEQ DD+.xml",1763496103
+"Movies/V/Violent Night (2022) BEQ DD+ Atmos.xml",1798734826
 "Movies/V/Vivarium (2019) BEQ DTS-HD MA 5.1.xml",1762129139
 "Movies/V/Vivo (2021) (Netflix) BEQ DD+ Atmos.xml",1795579742
 "Movies/V/Voicemails for Isabelle (2026) (Netflix) BEQ DD+ Atmos.xml",1781921031
+"Movies/W/WALL·E (2008) BEQ Atmos.xml",1798734826
 "Movies/W/Wake Up Dead Man- A Knives Out Mystery (2025) BEQ DD+ Atmos.xml",1765549985
 "Movies/W/War 2 (2025) BEQ DD+.xml",1760017140
 "Movies/W/War Machine (2026) BEQ DD+ Atmos.xml",1772819968
@@ -1471,6 +1481,7 @@
 "Movies/W/We Bury the Dead (2026) BEQ DTS-HD MA 5.1.xml",1774013331
 "Movies/W/Weapons (2025) BEQ Atmos.xml",1760098234
 "Movies/W/Weapons (2025) BEQ DD+ Atmos.xml",1757445136
+"Movies/W/Werewolves (2024) BEQ DD+.xml",1798734826
 "Movies/W/Werewolves (2024) BEQ DTS-HD MA 5.1.xml",1742906909
 "Movies/W/Werewolves Within (2021) BEQ DD+.xml",1755821106
 "Movies/W/Westworld (1973) (UHD) BEQ DTS-HD MA 5.1.xml",1771179979
@@ -1491,6 +1502,7 @@
 "Movies/W/Worldbreaker (2025) BEQ DTS-HD MA 7.1.xml",1792373565
 "Movies/W/Worldbreaker (2026) BEQ DD+.xml",1772655464
 "Movies/W/Wormtown (2025) BEQ DD+.xml",1776727937
+"Movies/W/Wrath of Man (2021) BEQ Atmos.xml",1798734826
 "Movies/W/Wrongful Death (2023) BEQ DTS-HD MA 5.1.xml",1755899205
 "Movies/W/Wrongful Death 2- Bloodlines (2025) BEQ DTS-HD MA 5.1.xml",1774968813
 "Movies/W/Wuthering Heights (2026) BEQ Atmos.xml",1777215658

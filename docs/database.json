@@ -2159677,6 +2159677,113 @@
 "filterAuthor": "human"
 },
 {
+"title": "Digger",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos",
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/digger/#dd-atmos-dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 8.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002156685939154",
+"-1.9993164749644814",
+"0.9991015048746131"
+],
+"a": [
+"1.999316692954531",
+"-0.9993169554784787"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 8.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002156685939154",
+"-1.9993164749644814",
+"0.9991015048746131"
+],
+"a": [
+"1.999316692954531",
+"-0.9993169554784787"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 18.0,
+"gain": -1.1,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999751224554623",
+"-1.9995803305977782",
+"0.999606595765005"
+],
+"a": [
+"1.9995803305977782",
+"-0.999581718220467"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/D/Digger/Digger%20(2026)%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/D/Digger/Digger%20(2026)%20DD%2B%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "digger",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+"theMovieDB": "1248832",
+"rating": "R",
+"runtime": "129",
+"genres": [
+"Comedy",
+"Drama"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Digger (2026) BEQ DD+ Atmos",
+"digest": "649c6b827dc17b74d752617118477b5ab972c2cbe21384d4158bce6aa0ae3af9",
+"created_at": 1798734826,
+"updated_at": 1798734826,
+"audioCodecs": [
+"DD+ Atmos",
+"DD+"
+],
+"audioChannelCounts": [
+"",
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Disclosure Day",
 "year": "2026",
 "audioTypes": [
@@ -2165152,6 +2165259,312 @@
 ],
 "audioChannelCounts": [
 "5.1"
+],
+"filterAuthor": "human"
+},
+{
+"title": "Ebenezer",
+"year": "2026",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/ebenezer/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 7.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000177038576006",
+"-1.999286367531921",
+"0.9991099696672101"
+],
+"a": [
+"1.999286544789957",
+"-0.9992868309851797"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 7.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000177038576006",
+"-1.999286367531921",
+"0.9991099696672101"
+],
+"a": [
+"1.999286544789957",
+"-0.9992868309851797"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 6.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000378758967842",
+"-1.9981632082754461",
+"0.9977882276286283"
+],
+"a": [
+"1.9981641506128272",
+"-0.9981660442590887"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 6.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000378758967842",
+"-1.9981632082754461",
+"0.9977882276286283"
+],
+"a": [
+"1.9981641506128272",
+"-0.9981660442590887"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 36.0,
+"gain": -1.7,
+"q": 2.8,
+"biquads": {
+"96000": {
+"b": [
+"0.9999175579454282",
+"-1.9990668712265303",
+"0.9991548623562104"
+],
+"a": [
+"1.9990668712265303",
+"-0.9990724203016387"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/E/Ebenezer/Ebenezer%20(2026)%202K%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/E/Ebenezer/Ebenezer%20(2026)%202K%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "ebenezer",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
+"theMovieDB": "1567605",
+"rating": "PG-13",
+"runtime": "120",
+"genres": [
+"Fantasy",
+"Comedy"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Ebenezer (2026) BEQ DD+",
+"digest": "123d52d34e4768a73520dab7a742b3cf55523a069c0b0ae5f9f83ba90191b739",
+"created_at": 1798734826,
+"updated_at": 1798734826,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "Ebenezer",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/ebenezer/#dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002027506418185",
+"-1.9993065836021406",
+"0.9991045116430174"
+],
+"a": [
+"1.9993067878492643",
+"-0.9993070580377119"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002027506418185",
+"-1.9993065836021406",
+"0.9991045116430174"
+],
+"a": [
+"1.9993067878492643",
+"-0.9993070580377119"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 9.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000604264759595",
+"-1.9983385615683136",
+"0.9977389188844537"
+],
+"a": [
+"1.998340098488367",
+"-0.9983416467239953"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 36.0,
+"gain": -1.5,
+"q": 2.8,
+"biquads": {
+"96000": {
+"b": [
+"0.9999272823172205",
+"-1.999077484245938",
+"0.9991557510332857"
+],
+"a": [
+"1.999077484245938",
+"-0.9990830333505062"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/E/Ebenezer/Ebenezer%20(2026)%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/E/Ebenezer/Ebenezer%20(2026)%20DD%2B%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "ebenezer",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
+"theMovieDB": "1567605",
+"rating": "PG-13",
+"runtime": "120",
+"genres": [
+"Fantasy",
+"Comedy"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Ebenezer (2026) BEQ DD+ Atmos",
+"digest": "d90552657ef8d4800a9a570eb8e7e17fec775918ef306c73e2e2b2a995daead8",
+"created_at": 1798734826,
+"updated_at": 1798734826,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
 ],
 "filterAuthor": "human"
 },
@@ -2270659,6 +2271072,150 @@
 "filterAuthor": "human"
 },
 {
+"title": "Signal One",
+"year": "2026",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/signal-one/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 8.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002156685939154",
+"-1.9993164749644814",
+"0.9991015048746131"
+],
+"a": [
+"1.999316692954531",
+"-0.9993169554784787"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 8.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002156685939154",
+"-1.9993164749644814",
+"0.9991015048746131"
+],
+"a": [
+"1.999316692954531",
+"-0.9993169554784787"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 8.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002156685939154",
+"-1.9993164749644814",
+"0.9991015048746131"
+],
+"a": [
+"1.999316692954531",
+"-0.9993169554784787"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 12.0,
+"gain": 3.4,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000515615090866",
+"-1.9997841437823944",
+"0.999733199057166"
+],
+"a": [
+"1.9997841437823944",
+"-0.9997847605662524"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 26.0,
+"gain": -0.2,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999934712321706",
+"-1.9994234696708493",
+"0.9994328933767689"
+],
+"a": [
+"1.9994234696708493",
+"-0.9994263646089396"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/S/Signal%20One/Signal%20One%20(2026)%204K%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/S/Signal%20One/Signal%20One%20(2026)%204K%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "signal one",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "A computer scientist is invited by a tech billionaire to join his private facility on a Caribbean island to investigate extraterrestrial matter on Earth. When they make contact beyond our world, chaos erupts as we\u2019re left to wonder: do they come in peace?",
+"theMovieDB": "1083884",
+"rating": "NR",
+"runtime": "87",
+"genres": [
+"Science Fiction",
+"TV Movie",
+"Action"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Signal One (2026) BEQ DD+",
+"digest": "13298a9ccf9bc41aff3bf8dfa9500ee31696b1b423d0bf321d262dba33d46732",
+"created_at": 1798734826,
+"updated_at": 1798734826,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Silent Hill: Revelation",
 "year": "2012",
 "audioTypes": [
@@ -2305240,6 +2305797,212 @@
 "filterAuthor": "human"
 },
 {
+"title": "The Hunger Games: Sunrise on the Reaping",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/the-hunger-games-sunrise-on-the-reaping/#dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003041498537468",
+"-1.9989596998348271",
+"0.9986570767526609"
+],
+"a": [
+"1.99896015931126",
+"-0.9989607671299741"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003041498537468",
+"-1.9989596998348271",
+"0.9986570767526609"
+],
+"a": [
+"1.99896015931126",
+"-0.9989607671299741"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003041498537468",
+"-1.9989596998348271",
+"0.9986570767526609"
+],
+"a": [
+"1.99896015931126",
+"-0.9989607671299741"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003041498537468",
+"-1.9989596998348271",
+"0.9986570767526609"
+],
+"a": [
+"1.99896015931126",
+"-0.9989607671299741"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003041498537468",
+"-1.9989596998348271",
+"0.9986570767526609"
+],
+"a": [
+"1.99896015931126",
+"-0.9989607671299741"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 27.0,
+"gain": -2.3,
+"q": 2.8,
+"biquads": {
+"96000": {
+"b": [
+"0.9999162259838803",
+"-1.9992766706828944",
+"0.9993635663781855"
+],
+"a": [
+"1.9992766706828944",
+"-0.9992797923620658"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 55.0,
+"gain": 0.2,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000138066056572",
+"-1.9988015766464569",
+"0.9988007204855124"
+],
+"a": [
+"1.9988015766464569",
+"-0.9988145270911697"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Hunger%20Games/The%20Hunger%20Games%20-%20Sunrise%20on%20the%20Reaping%20(2026)%204K%20HDR%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Hunger%20Games/The%20Hunger%20Games%20-%20Sunrise%20on%20the%20Reaping%20(2026)%20DD%2B%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "hunger games: sunrise on the reaping",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games, also known as the Second Quarter Quell, setting in motion a rebellion that will change Panem forever.",
+"theMovieDB": "1300968",
+"rating": "PG-13",
+"runtime": "159",
+"genres": [
+"Science Fiction",
+"Action",
+"Adventure"
+],
+"altTitle": "",
+"collection": {
+"id": "1701563",
+"name": "The Hunger Games Prequel Collection"
+},
+"underlying": "The Hunger Games- Sunrise on the Reaping (2026) BEQ DD+ Atmos",
+"digest": "1ba5b51e578194d96bedb64a3af5daed2009937a785a588ccafefefa3de56afd",
+"created_at": 1798734826,
+"updated_at": 1798734826,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
 "year": "2023",
 "audioTypes": [
@@ -2309883,6 +2310646,280 @@
 "audioChannelCounts": [
 "",
 ""
+],
+"filterAuthor": "human"
+},
+{
+"title": "The Librarian: Return to King Solomon's Mines",
+"year": "2006",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/the-librarian-return-to-king-solomons-mines/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005069959941155",
+"-1.9982655815500239",
+"0.9977628251195103"
+],
+"a": [
+"1.9982668574314897",
+"-0.9982685452321594"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005069959941155",
+"-1.9982655815500239",
+"0.9977628251195103"
+],
+"a": [
+"1.9982668574314897",
+"-0.9982685452321594"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 44.0,
+"gain": -1.0,
+"q": 2.8,
+"biquads": {
+"96000": {
+"b": [
+"0.9999407945482062",
+"-1.9989028660234855",
+"0.9989703601637939"
+],
+"a": [
+"1.9989028660234855",
+"-0.9989111547120002"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Librarian%20-%20Return%20to%20King%20Solomons%20Mines/The%20Librarian%20-%20Return%20to%20King%20Solomons%20Mines%20(2006)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Librarian%20-%20Return%20to%20King%20Solomons%20Mines/The%20Librarian%20-%20Return%20to%20King%20Solomons%20Mines%20(2006)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "librarian: return to king solomon's mines",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "After retrieving the Crystal Skull in Utah, Flynn Carsen receives a map in the mail with the secret location of King Solomon's Mines. When the scroll is stolen, Judson explains the power of the Key of Solomon's book and assigns Flynn to retrieve the map. The map is useless without the legend piece to decipher it, which is located in Volubilis near the Roman ruins in Morocco. Flynn heads to Casablanca to the ruins where he is chased by a group of mercenaries leaded by General Samir. They too want to find the location of King Solomon's mines. Flynn teams-up with Professor Emily Davenport working in the dig and they escape from General Samir and his men. While traveling to Gedi, they save the local Jomo from death and the trio faces a dangerous journey through the wild Africa.",
+"theMovieDB": "14208",
+"rating": "",
+"runtime": "92",
+"genres": [
+"Fantasy",
+"Action",
+"Adventure"
+],
+"altTitle": "",
+"collection": {
+"id": "85890",
+"name": "The Librarian Collection"
+},
+"underlying": "The Librarian- Return to King Solomon's Mines (2006) BEQ DD+",
+"digest": "89386967616132e1be9b9907603108529bf3511bb1a72c54e70485ea7cf6076e",
+"created_at": 1798734826,
+"updated_at": 1798734826,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "The Librarian: Return to King Solomon's Mines",
+"year": "2006",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/the-librarian-return-to-king-solomons-mines/#dts-hd-ma-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 7.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0004426919299572",
+"-1.9982151358979345",
+"0.9977764462728287"
+],
+"a": [
+"1.9982162431684063",
+"-0.9982180309323144"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 7.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0004426919299572",
+"-1.9982151358979345",
+"0.9977764462728287"
+],
+"a": [
+"1.9982162431684063",
+"-0.9982180309323144"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 7.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0004426919299572",
+"-1.9982151358979345",
+"0.9977764462728287"
+],
+"a": [
+"1.9982162431684063",
+"-0.9982180309323144"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 44.0,
+"gain": -1.3,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999281347076927",
+"-1.998957724577118",
+"0.9990378787854174"
+],
+"a": [
+"1.998957724577118",
+"-0.9989660134931101"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Librarian%20-%20Return%20to%20King%20Solomons%20Mines/The%20Librarian%20-%20Return%20to%20King%20Solomons%20Mines%20(2006)%202K%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Librarian%20-%20Return%20to%20King%20Solomons%20Mines/The%20Librarian%20-%20Return%20to%20King%20Solomons%20Mines%20(2006)%202K%20DTS-HD%20MA%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "librarian: return to king solomon's mines",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "After retrieving the Crystal Skull in Utah, Flynn Carsen receives a map in the mail with the secret location of King Solomon's Mines. When the scroll is stolen, Judson explains the power of the Key of Solomon's book and assigns Flynn to retrieve the map. The map is useless without the legend piece to decipher it, which is located in Volubilis near the Roman ruins in Morocco. Flynn heads to Casablanca to the ruins where he is chased by a group of mercenaries leaded by General Samir. They too want to find the location of King Solomon's mines. Flynn teams-up with Professor Emily Davenport working in the dig and they escape from General Samir and his men. While traveling to Gedi, they save the local Jomo from death and the trio faces a dangerous journey through the wild Africa.",
+"theMovieDB": "14208",
+"rating": "",
+"runtime": "92",
+"genres": [
+"Fantasy",
+"Action",
+"Adventure"
+],
+"altTitle": "",
+"collection": {
+"id": "85890",
+"name": "The Librarian Collection"
+},
+"underlying": "The Librarian- Return to King Solomon's Mines (2006) BEQ DTS-HD MA 5.1",
+"digest": "bf38cce05c0443a2180ea3d283784c33b4b95023683b10b4dacc3e2aab8a8c40",
+"created_at": 1798734826,
+"updated_at": 1798734826,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
 ],
 "filterAuthor": "human"
 },
@@ -2341444,6 +2342481,168 @@
 "filterAuthor": "human"
 },
 {
+"title": "Unfinished Business",
+"year": "2015",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/unfinished-business/#dts-hd-ma-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 15.0,
+"gain": 10.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003820885611732",
+"-1.9990177449462851",
+"0.9986373695008236"
+],
+"a": [
+"1.9990183306367637",
+"-0.9990188723715183"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0006084428963844",
+"-1.997918347186967",
+"0.9973160082053688"
+],
+"a": [
+"1.9979201841382377",
+"-0.9979226141504823"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0006084428963844",
+"-1.997918347186967",
+"0.9973160082053688"
+],
+"a": [
+"1.9979201841382377",
+"-0.9979226141504823"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 30.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0006084428963844",
+"-1.997918347186967",
+"0.9973160082053688"
+],
+"a": [
+"1.9979201841382377",
+"-0.9979226141504823"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 44.0,
+"gain": -3.4,
+"q": 2.6,
+"biquads": {
+"96000": {
+"b": [
+"0.9997819787977376",
+"-1.9986455577419227",
+"0.9988718665657401"
+],
+"a": [
+"1.9986455577419227",
+"-0.9986538453634779"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 100.0,
+"gain": 0.2,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000075110065843",
+"-1.9935081458550943",
+"0.9934757343308118"
+],
+"a": [
+"1.9935081458550943",
+"-0.993550844396655"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/U/Unfinished%20Business/Unfinished%20Business%20(2015)%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/U/Unfinished%20Business/Unfinished%20Business%20(2015)%20DTS-HD%20MA%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "unfinished business",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "A hard-working small business owner and his two associates travel to Europe to close the most important deal of their lives.  But what began as a routine business trip goes off the rails in every imaginable \u2013 and unimaginable \u2013 way, including unplanned stops at a massive sex fetish event and a global economic summit.",
+"theMovieDB": "239573",
+"rating": "R",
+"runtime": "91",
+"genres": [
+"Comedy"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Unfinished Business (2015) BEQ DTS-HD MA 5.1",
+"digest": "bb4c9f69804a24987e6e5e9ff0bc62eb5b655c9ec49703b6285b09ed7f2d9d6b",
+"created_at": 1798734826,
+"updated_at": 1798734826,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "human"
+},
+{
 "title": "Unfriended: Dark Web",
 "year": "2018",
 "audioTypes": [
@@ -2345500,6 +2346699,192 @@
 "filterAuthor": "human"
 },
 {
+"title": "Violent Night",
+"year": "2022",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/violent-night/#dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002027506418185",
+"-1.9993065836021406",
+"0.9991045116430174"
+],
+"a": [
+"1.9993067878492643",
+"-0.9993070580377119"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002027506418185",
+"-1.9993065836021406",
+"0.9991045116430174"
+],
+"a": [
+"1.9993067878492643",
+"-0.9993070580377119"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 8.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005393038550634",
+"-1.9982902616225218",
+"0.9977553211825778"
+],
+"a": [
+"1.9982916233627754",
+"-0.998293263297388"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 8.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005393038550634",
+"-1.9982902616225218",
+"0.9977553211825778"
+],
+"a": [
+"1.9982916233627754",
+"-0.998293263297388"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 8.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005393038550634",
+"-1.9982902616225218",
+"0.9977553211825778"
+],
+"a": [
+"1.9982916233627754",
+"-0.998293263297388"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 36.0,
+"gain": -3.8,
+"q": 2.4,
+"biquads": {
+"96000": {
+"b": [
+"0.9997836626419697",
+"-1.9987733994467791",
+"0.998995285065289"
+],
+"a": [
+"1.9987733994467791",
+"-0.9987789477072588"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 100.0,
+"gain": 0.2,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000075110065843",
+"-1.9935081458550943",
+"0.9934757343308118"
+],
+"a": [
+"1.9935081458550943",
+"-0.993550844396655"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/V/Violent%20Night/Violent%20Night%20(2022)%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/V/Violent%20Night/Violent%20Night%20(2022)%20DD%2B%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "violent night",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "When a team of mercenaries breaks into a wealthy family compound on Christmas Eve, taking everyone inside hostage, the team isn\u2019t prepared for a surprise combatant: Santa Claus is on the grounds, and he\u2019s about to show why this Nick is no saint.",
+"theMovieDB": "899112",
+"rating": "R",
+"runtime": "112",
+"genres": [
+"Action",
+"Comedy"
+],
+"altTitle": "",
+"collection": {
+"id": "1078456",
+"name": "Violent Night Collection"
+},
+"underlying": "Violent Night (2022) BEQ DD+ Atmos",
+"digest": "b7a9d867967ea90c20d7382ef494f2b5a9e4965d2843bc586553e846f1f9fa74",
+"created_at": 1798734826,
+"updated_at": 1798734826,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Vivarium",
 "year": "2019",
 "audioTypes": [
@@ -2346026,6 +2347411,133 @@
 "DD+ Atmos"
 ],
 "audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "WALL\u00b7E",
+"year": "2008",
+"audioTypes": [
+"Atmos",
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/walle/#atmos-dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 6.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000328523374608",
+"-1.9985516843199689",
+"0.9982256501640028"
+],
+"a": [
+"1.9985523400408225",
+"-0.9985535178177568"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 6.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000328523374608",
+"-1.9985516843199689",
+"0.9982256501640028"
+],
+"a": [
+"1.9985523400408225",
+"-0.9985535178177568"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 27.0,
+"gain": -2.3,
+"q": 2.2,
+"biquads": {
+"96000": {
+"b": [
+"0.9998933889952194",
+"-1.999080340737861",
+"0.9991900731152625"
+],
+"a": [
+"1.999080340737861",
+"-0.999083462110482"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/W/WALL-E/WALL-E%20(2008)%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/W/WALL-E/WALL-E%20(2008)%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "wall\u00b7e",
+"edition": "",
+"note": "Also Good For Criterion Collection - Atmos",
+"language": "English",
+"source": "Disc",
+"overview": "After hundreds of lonely years of doing what he was built for, the curious and lovable robot WALL\u00b7E discovers a new purpose in life when he meets a sleek robot named EVE.",
+"theMovieDB": "10681",
+"rating": "G",
+"runtime": "98",
+"genres": [
+"Animation",
+"Family",
+"Science Fiction"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "WALL\u00b7E (2008) BEQ Atmos",
+"digest": "c4aca2bae8597292107fd0b2f8752aeb168c2e03a2a3b309d2950ab882f5e9bf",
+"created_at": 1798734826,
+"updated_at": 1798734826,
+"audioCodecs": [
+"Atmos",
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+"",
 ""
 ],
 "filterAuthor": "human"
@@ -2348135,6 +2349647,151 @@
 "updated_at": 1757445136,
 "audioCodecs": [
 "DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "Werewolves",
+"year": "2024",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/werewolves/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 7.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000177038576006",
+"-1.999286367531921",
+"0.9991099696672101"
+],
+"a": [
+"1.999286544789957",
+"-0.9992868309851797"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 7.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000177038576006",
+"-1.999286367531921",
+"0.9991099696672101"
+],
+"a": [
+"1.999286544789957",
+"-0.9992868309851797"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 7.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000177038576006",
+"-1.999286367531921",
+"0.9991099696672101"
+],
+"a": [
+"1.999286544789957",
+"-0.9992868309851797"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 18.0,
+"gain": -1.2,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999728574467259",
+"-1.9995779163403289",
+"0.9996064465146167"
+],
+"a": [
+"1.9995779163403289",
+"-0.9995793039613426"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 30.0,
+"gain": 0.1,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000037663889627",
+"-1.9993456163257044",
+"0.9993457039957248"
+],
+"a": [
+"1.9993456163257044",
+"-0.9993494703846874"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/W/Werewolves/Werewolves%20(2024)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/W/Werewolves/Werewolves%20(2024)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "werewolves",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "A year after a supermoon\u2019s light activated a dormant gene, transforming humans into bloodthirsty werewolves and causing nearly a billion deaths, the nightmare resurfaces as the supermoon rises again. Two scientists attempt to stop the mutation but fail and must now struggle to reach one of their family homes.",
+"theMovieDB": "970450",
+"rating": "R",
+"runtime": "93",
+"genres": [
+"Action",
+"Horror",
+"Thriller",
+"Science Fiction"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Werewolves (2024) BEQ DD+",
+"digest": "5f17375c438e25f1af791d7dafb21ae141e1d4d4dec13f31134a12210d0ebdf9",
+"created_at": 1798734826,
+"updated_at": 1798734826,
+"audioCodecs": [
+"DD+"
 ],
 "audioChannelCounts": [
 ""
@@ -2351577,6 +2353234,111 @@
 "updated_at": 1776727937,
 "audioCodecs": [
 "DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "Wrath of Man",
+"year": "2021",
+"audioTypes": [
+"Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/wrath-of-man/#atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 6.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0001642391331267",
+"-1.9992760386527828",
+"0.9991124220494404"
+],
+"a": [
+"1.9992762026422997",
+"-0.9992764971930507"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 33.0,
+"gain": -0.7,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999709925528762",
+"-1.9992460669810597",
+"0.99927973760893"
+],
+"a": [
+"1.9992460669810597",
+"-0.9992507301618063"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/W/Wrath%20Of%20Man/Wrath%20Of%20Man%20(2021)%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/W/Wrath%20Of%20Man/Wrath%20Of%20Man%20(2021)%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "wrath of man",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "A cold and mysterious new security guard for a Los Angeles cash truck company surprises his co-workers when he unleashes precision skills during a heist. The crew is left wondering who he is and where he came from. Soon, the marksman's ultimate motive becomes clear as he takes dramatic and irrevocable steps to settle a score.",
+"theMovieDB": "637649",
+"rating": "R",
+"runtime": "119",
+"genres": [
+"Thriller",
+"Crime",
+"Drama"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Wrath of Man (2021) BEQ Atmos",
+"digest": "37ab48417413f4d7c42b2c466e86e1dd9be9999dbf52160bb09b11db69734bd3",
+"created_at": 1798734826,
+"updated_at": 1798734826,
+"audioCodecs": [
+"Atmos"
 ],
 "audioChannelCounts": [
 ""
