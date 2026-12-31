@@ -1921287,6 +1921287,226 @@
 "title": "Other Mommy",
 "year": "2026",
 "audioTypes": [
+"Atmos"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/other-mommy/#atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 7.31,
+"q": 0.71,
+"biquads": {
+"96000": {
+"b": [
+"1.0001954055610414",
+"-1.9992528901249074",
+"0.9990581368003815"
+],
+"a": [
+"1.9992530756788394",
+"-0.9992533568074909"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 7.31,
+"q": 0.71,
+"biquads": {
+"96000": {
+"b": [
+"1.0001954055610414",
+"-1.9992528901249074",
+"0.9990581368003815"
+],
+"a": [
+"1.9992530756788394",
+"-0.9992533568074909"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 7.31,
+"q": 0.71,
+"biquads": {
+"96000": {
+"b": [
+"1.0001954055610414",
+"-1.9992528901249074",
+"0.9990581368003815"
+],
+"a": [
+"1.9992530756788394",
+"-0.9992533568074909"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 18.77,
+"gain": 5.69,
+"q": 1.17,
+"biquads": {
+"96000": {
+"b": [
+"1.000172903279799",
+"-1.9991074287828194",
+"0.9989366186623602"
+],
+"a": [
+"1.9991079317714435",
+"-0.9991090189535349"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 21.0,
+"gain": -3.24,
+"q": 0.7,
+"biquads": {
+"96000": {
+"b": [
+"0.9998166498047618",
+"-1.997844991311059",
+"0.9980299074926052"
+],
+"a": [
+"1.9978446373107575",
+"-0.9978469112976683"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 13.72,
+"gain": -13.14,
+"q": 5.11,
+"biquads": {
+"96000": {
+"b": [
+"0.9998540641038551",
+"-1.9996248587460856",
+"0.9997716008447867"
+],
+"a": [
+"1.9996248587460856",
+"-0.9996256649486419"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 46.95,
+"gain": 0.69,
+"q": 1.31,
+"biquads": {
+"96000": {
+"b": [
+"1.0000930897743345",
+"-1.9977387515835294",
+"0.9976550937023165"
+],
+"a": [
+"1.9977387515835294",
+"-0.9977481834766513"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 21.0,
+"gain": 4.22,
+"q": 4.56,
+"biquads": {
+"96000": {
+"b": [
+"1.0000739337589433",
+"-1.9997617306352256",
+"0.9996896857566787"
+],
+"a": [
+"1.9997617306352256",
+"-0.9997636195156219"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 10.08,
+"gain": 5.15,
+"q": 3.08,
+"biquads": {
+"96000": {
+"b": [
+"1.0000644302364563",
+"-1.9998403315051596",
+"0.9997763364835885"
+],
+"a": [
+"1.9998403315051596",
+"-0.9998407667200448"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Other%20Mommy%20%282026%29%20%28%2B3.5%20gain%29%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Other%20Mommy%20%282026%29%20%28%2B3.5%20gain%29%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "3.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1822#post-65152621",
+"sortTitle": "other mommy",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+"theMovieDB": "1400837",
+"rating": "R",
+"runtime": "93",
+"genres": [
+"Horror"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Other Mommy (2026) (+3.5 gain) BEQ Atmos remixmark",
+"digest": "ccf218be76ebc07ae63c882bb492ebcee1026db6c78a95773b8b6b6e120c450c",
+"created_at": 1798723837,
+"updated_at": 1798723837,
+"audioCodecs": [
+"Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
+"title": "Other Mommy",
+"year": "2026",
+"audioTypes": [
 "DD+ Atmos"
 ],
 "content_type": "film",
