@@ -1886222,6 +1886222,249 @@
 "title": "Hope",
 "year": "2026",
 "audioTypes": [
+"DD+ 5.1"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/hope/#dd-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 15.9,
+"gain": 0.56,
+"q": 0.59,
+"biquads": {
+"96000": {
+"b": [
+"1.0000284234040409",
+"-1.998264806181805",
+"0.9982375002449086"
+],
+"a": [
+"1.9982648410680077",
+"-0.9982658887627467"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.9,
+"gain": 0.56,
+"q": 0.59,
+"biquads": {
+"96000": {
+"b": [
+"1.0000284234040409",
+"-1.998264806181805",
+"0.9982375002449086"
+],
+"a": [
+"1.9982648410680077",
+"-0.9982658887627467"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 15.9,
+"gain": 0.56,
+"q": 0.59,
+"biquads": {
+"96000": {
+"b": [
+"1.0000284234040409",
+"-1.998264806181805",
+"0.9982375002449086"
+],
+"a": [
+"1.9982648410680077",
+"-0.9982658887627467"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.02,
+"gain": 8.5,
+"q": 0.5,
+"biquads": {
+"96000": {
+"b": [
+"1.0008412328784209",
+"-1.9973334681227435",
+"0.9964969597150477"
+],
+"a": [
+"1.997334942541699",
+"-0.997336718174513"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.02,
+"gain": 8.5,
+"q": 0.5,
+"biquads": {
+"96000": {
+"b": [
+"1.0008412328784209",
+"-1.9973334681227435",
+"0.9964969597150477"
+],
+"a": [
+"1.997334942541699",
+"-0.997336718174513"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.02,
+"gain": 8.5,
+"q": 0.5,
+"biquads": {
+"96000": {
+"b": [
+"1.0008412328784209",
+"-1.9973334681227435",
+"0.9964969597150477"
+],
+"a": [
+"1.997334942541699",
+"-0.997336718174513"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.0,
+"gain": -6.43,
+"q": 1.11,
+"biquads": {
+"96000": {
+"b": [
+"0.999714369289343",
+"-1.9981538728147192",
+"0.9984415016074653"
+],
+"a": [
+"1.9981527773414574",
+"-0.9981569663700699"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 29.72,
+"gain": 4.66,
+"q": 8.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000660031292965",
+"-1.9998102963712558",
+"0.999748076573229"
+],
+"a": [
+"1.9998102963712558",
+"-0.9998140797025254"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 44.0,
+"gain": -6.85,
+"q": 0.95,
+"biquads": {
+"96000": {
+"b": [
+"0.9987762160213784",
+"-1.9955051830503698",
+"0.9967372416286092"
+],
+"a": [
+"1.9955051830503698",
+"-0.9955134576499877"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 17.58,
+"gain": -0.05,
+"q": 6.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999994480996096",
+"-1.9998063739627827",
+"0.999808249635214"
+],
+"a": [
+"1.9998063739627827",
+"-0.9998076977348237"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Hope%20%282026%29%20%28-0.5%20gain%29%20DD%2B%205.1%20Korean.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Hope%20%282026%29%20%28-0.5%20gain%29%20DD%2B%205.1%20Korean%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "-0.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1821#post-65151527",
+"sortTitle": "hope",
+"edition": "",
+"note": "AI Created",
+"language": "Korean",
+"source": "Disc",
+"overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
+"theMovieDB": "1058424",
+"rating": "R",
+"runtime": "157",
+"genres": [
+"Science Fiction",
+"Mystery",
+"Action"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Hope (2026) (-0.5 gain) BEQ DD+ 5.1 Korean remixmark",
+"digest": "70cf9697d6ea65c73d9de5b1dbbfef794131d06f213891749946cc52e44131cd",
+"created_at": 1798681260,
+"updated_at": 1798681260,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
+"title": "Hope",
+"year": "2026",
+"audioTypes": [
 "DD+ Atmos"
 ],
 "content_type": "film",
