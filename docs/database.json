@@ -2043988,6 +2043988,168 @@
 ],
 "content_type": "TV",
 "author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/mobland/#season-02e05",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 11.57,
+"gain": 6.04,
+"q": 1.77,
+"biquads": {
+"96000": {
+"b": [
+"1.0000748392017687",
+"-1.9996398985005954",
+"0.9995658710182086"
+],
+"a": [
+"1.9996401018831822",
+"-0.99964050683739"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 23.49,
+"gain": 10.14,
+"q": 1.49,
+"biquads": {
+"96000": {
+"b": [
+"1.000306045460928",
+"-1.9992268733222351",
+"0.9989250634718491"
+],
+"a": [
+"1.99922833212658",
+"-0.9992296501284319"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 42.05,
+"gain": 8.74,
+"q": 0.59,
+"biquads": {
+"96000": {
+"b": [
+"1.0011856880658714",
+"-1.9963708209462923",
+"0.99519763726716"
+],
+"a": [
+"1.9963747873703297",
+"-0.9963793589089937"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 46.75,
+"gain": 0.72,
+"q": 1.8,
+"biquads": {
+"96000": {
+"b": [
+"1.0000353940990288",
+"-1.9983270114727483",
+"0.9983013676921957"
+],
+"a": [
+"1.9983273992937531",
+"-0.998336373970219"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 10.44,
+"gain": -9.04,
+"q": 1.6,
+"biquads": {
+"96000": {
+"b": [
+"0.9997676811661953",
+"-1.9992811882247103",
+"0.9995139737847747"
+],
+"a": [
+"1.9992811882247103",
+"-0.9992816549509701"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 42.89,
+"gain": -2.01,
+"q": 2.97,
+"biquads": {
+"96000": {
+"b": [
+"0.9998904537138662",
+"-1.9989315835063324",
+"0.9990490056658096"
+],
+"a": [
+"1.9989315835063324",
+"-0.9989394593796758"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/MobLand%20%282025%29%20%28Season%20S02E05%29%20%28%2B5.5%20gain%29%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/MobLand%20%282025%29%20%28Season%20S02E05%29%20%28%2B5.5%20gain%29%20DD%2B%20Atmos%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"season": "02E05",
+"episode": "",
+"mv": "5.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1780#post-64853525",
+"sortTitle": "mobland",
+"edition": "",
+"note": "Dialnorm Compensation: 4dB AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "Two mob families clash in a war that threatens to topple empires and lives.",
+"theMovieDB": "247718",
+"rating": "TV-MA",
+"genres": [
+"Crime",
+"Drama"
+],
+"underlying": "MobLand (2025) (Season S02E05) (+5.5 gain) BEQ DD+ Atmos remixmark",
+"digest": "d705f38a4442a791e298b0deb99e213b8bb7bf957ee7b9882e9d840fdf02c301",
+"created_at": 1798687768,
+"updated_at": 1798687768,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "model"
+},
+{
+"title": "MobLand",
+"year": "2025",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "TV",
+"author": "remixmark",
 "catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/mobland/#season-02e06",
 "filters": [
 {
