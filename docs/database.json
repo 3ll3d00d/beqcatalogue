@@ -1832514,6 +1832514,131 @@
 "filterAuthor": "human"
 },
 {
+"title": "Acid",
+"year": "2023",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/acid/#dts-hd-ma-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 26.37,
+"gain": 7.36,
+"q": 0.8,
+"biquads": {
+"96000": {
+"b": [
+"1.0004606906186648",
+"-1.9982527393556042",
+"0.9977965950429147"
+],
+"a": [
+"1.9982540383522427",
+"-0.9982559866649414"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 26.37,
+"gain": 7.36,
+"q": 0.8,
+"biquads": {
+"96000": {
+"b": [
+"1.0004606906186648",
+"-1.9982527393556042",
+"0.9977965950429147"
+],
+"a": [
+"1.9982540383522427",
+"-0.9982559866649414"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 28.68,
+"gain": 8.41,
+"q": 0.7,
+"biquads": {
+"96000": {
+"b": [
+"1.00065565344069",
+"-1.9978932121640864",
+"0.9972432704671599"
+],
+"a": [
+"1.9978949835130835",
+"-0.9978971525588525"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 55.0,
+"gain": -0.33,
+"q": 0.9,
+"biquads": {
+"96000": {
+"b": [
+"0.9999241702971817",
+"-1.9959189497124605",
+"0.9960077111831498"
+],
+"a": [
+"1.9959189497124605",
+"-0.9959318814803317"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Acid%20%282023%29%20%28-3.5%20gain%29%20DTS-HD%20MA%205.1%20French.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Acid%20%282023%29%20%28-3.5%20gain%29%20DTS-HD%20MA%205.1%20French%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "-3.5",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1821#post-65151781",
+"sortTitle": "acid",
+"edition": "",
+"note": "AI Created",
+"language": "French",
+"source": "Disc",
+"overview": "During a heat wave, strange clouds start pouring down acid rain, wreaking devastation and panic throughout France. In a world teetering on the edge, a girl and her divorced parents must join forces to confront and try to escape this climate catastrophe.",
+"theMovieDB": "852445",
+"rating": "",
+"runtime": "100",
+"genres": [
+"Drama",
+"Science Fiction",
+"Adventure"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Acid (2023) (-3.5 gain) BEQ DTS-HD MA 5.1 French remixmark",
+"digest": "1940cf4a71b23ed5a13e78f5e09a45acb32215f100dd79cf98bcd3e20e363150",
+"created_at": 1798686446,
+"updated_at": 1798686446,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
 "title": "Afterburn",
 "year": "2025",
 "audioTypes": [
