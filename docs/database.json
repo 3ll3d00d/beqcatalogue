@@ -1839607,6 +1839607,132 @@
 "filterAuthor": "human"
 },
 {
+"title": "Avengers: Doomsday",
+"year": "2026",
+"audioTypes": [
+"AC3 5.1"
+],
+"content_type": "film",
+"author": "remixmark",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/remixmark/avengers-doomsday/#ac3-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 5.17,
+"q": 1.18,
+"biquads": {
+"96000": {
+"b": [
+"1.0000828857060045",
+"-1.999521695760806",
+"0.9994393867727792"
+],
+"a": [
+"1.999521825106479",
+"-0.9995221431331107"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 13.98,
+"gain": 9.25,
+"q": 0.72,
+"biquads": {
+"96000": {
+"b": [
+"1.0003424160072436",
+"-1.999025741380795",
+"0.9986847505551941"
+],
+"a": [
+"1.9990262083083488",
+"-0.999026699634884"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.93,
+"gain": 11.32,
+"q": 1.17,
+"biquads": {
+"96000": {
+"b": [
+"1.0004817640785135",
+"-1.9989498468238893",
+"0.9984736059993647"
+],
+"a": [
+"1.998951858271682",
+"-0.9989533586300847"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 59.14,
+"gain": 2.74,
+"q": 0.61,
+"biquads": {
+"96000": {
+"b": [
+"1.0005006583824734",
+"-1.99413781270127",
+"0.9936546450543273"
+],
+"a": [
+"1.9941401786948394",
+"-0.9941529374432317"
+]
+}
+},
+"count": 1
+}
+],
+"images": [
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Avengers%20-%20Doomsday%20%282026%29%20%28-1.0%20gain%29%20AC3%205.1.jpg",
+"https://raw.githubusercontent.com/remixmark/images/refs/heads/main/Avengers%20-%20Doomsday%20%282026%29%20%28-1.0%20gain%29%20AC3%205.1%20Peak%20Spectrum.jpg"
+],
+"warning": "",
+"mv": "-1.0",
+"avs": "https://www.avsforum.com/threads/bass-eq-for-filtered-movies.2995212/page-1823#post-65156155",
+"sortTitle": "avengers: doomsday",
+"edition": "",
+"note": "AI Created",
+"language": "English",
+"source": "Disc",
+"overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+"theMovieDB": "1003596",
+"rating": "PG-13",
+"runtime": "152",
+"genres": [
+"Science Fiction",
+"Action",
+"Adventure"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Avengers - Doomsday (2026) (-1.0 gain) BEQ AC3 5.1 remixmark",
+"digest": "823d0923742a0292494e5739f70663569b8c550fe7b1d7bede4c70163c30f212",
+"created_at": 1798817341,
+"updated_at": 1798817341,
+"audioCodecs": [
+"AC3"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "model"
+},
+{
 "title": "Avengers: Endgame",
 "year": "2019",
 "audioTypes": [
