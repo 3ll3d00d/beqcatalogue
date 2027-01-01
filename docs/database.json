@@ -2179794,6 +2179794,130 @@
 "filterAuthor": "human"
 },
 {
+"title": "Get Smart",
+"year": "2008",
+"audioTypes": [
+"DD 5.1"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/get-smart/#dd-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 7.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003541280953918",
+"-1.9985723174002294",
+"0.9982207512364719"
+],
+"a": [
+"1.9985730261796337",
+"-0.9985741705524592"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 7.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003541280953918",
+"-1.9985723174002294",
+"0.9982207512364719"
+],
+"a": [
+"1.9985730261796337",
+"-0.9985741705524592"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 32.0,
+"gain": -1.4,
+"q": 2.8,
+"biquads": {
+"96000": {
+"b": [
+"0.9999396776870544",
+"-1.9991851689900015",
+"0.9992498760146816"
+],
+"a": [
+"1.9991851689900015",
+"-0.999189553701736"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/G/Get%20Smart/Get%20Smart%20(2008)%20DD%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/G/Get%20Smart/Get%20Smart%20(2008)%20DD%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "get smart",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Apple TV+",
+"overview": "When members of the nefarious crime syndicate KAOS attack the U.S. spy agency Control and the identities of secret agents are compromised, the Chief has to promote hapless but eager analyst Maxwell Smart to field agent. He is partnered with veteran and capable Agent 99, the only spy whose cover remains intact. Can they work together to thwart the evil world-domination plans of KAOS and its crafty operative?",
+"theMovieDB": "11665",
+"rating": "PG-13",
+"runtime": "110",
+"genres": [
+"Action",
+"Comedy",
+"Thriller"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Get Smart (2008) (Apple TV+) BEQ DD 5.1",
+"digest": "588b244cb6e6d713810837464db2c636bca8155d4a7b7cebfed9066cd2825cc7",
+"created_at": 1798770200,
+"updated_at": 1798770200,
+"audioCodecs": [
+"DD"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "human"
+},
+{
 "title": "Ghost Killer",
 "year": "2024",
 "audioTypes": [
@@ -2258043,6 +2258167,131 @@
 "filterAuthor": "human"
 },
 {
+"title": "Ray Gunn",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/ray-gunn/#dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 6.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003029873811276",
+"-1.9985307507915822",
+"0.9982301819794888"
+],
+"a": [
+"1.9985313539981375",
+"-0.9985325661540613"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 6.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003029873811276",
+"-1.9985307507915822",
+"0.9982301819794888"
+],
+"a": [
+"1.9985313539981375",
+"-0.9985325661540613"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 30.0,
+"gain": -1.5,
+"q": 2.8,
+"biquads": {
+"96000": {
+"b": [
+"0.9999393972830019",
+"-1.9992319486742935",
+"0.9992964052311619"
+],
+"a": [
+"1.9992319486742935",
+"-0.9992358025141639"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/R/Ray%20Gunn/Ray%20Gunn%20(2026)%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/R/Ray%20Gunn/Ray%20Gunn%20(2026)%20DD%2B%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "ray gunn",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Netflix",
+"overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+"theMovieDB": "940009",
+"rating": "PG",
+"runtime": "120",
+"genres": [
+"Animation",
+"Science Fiction",
+"Crime",
+"Mystery"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Ray Gunn (2026) (Netflix) BEQ DD+ Atmos",
+"digest": "d66954c8f2542ee75ec42762dc837b545b90dd6f565f22dbc1bd74c866247df4",
+"created_at": 1798770200,
+"updated_at": 1798770200,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Ready or Not",
 "year": "2019",
 "audioTypes": [
@@ -2309151,6 +2309400,169 @@
 "filterAuthor": "human"
 },
 {
+"title": "The Lady of Silence: The Mataviejitas Murders",
+"year": "2023",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/the-lady-of-silence-the-mataviejitas-murders/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 18.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003649970184785",
+"-1.998751513437105",
+"0.9983887147412537"
+],
+"a": [
+"1.9987521750144182",
+"-0.9987530501824189"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 18.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003649970184785",
+"-1.998751513437105",
+"0.9983887147412537"
+],
+"a": [
+"1.9987521750144182",
+"-0.9987530501824189"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 18.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003649970184785",
+"-1.998751513437105",
+"0.9983887147412537"
+],
+"a": [
+"1.9987521750144182",
+"-0.9987530501824189"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 18.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003649970184785",
+"-1.998751513437105",
+"0.9983887147412537"
+],
+"a": [
+"1.9987521750144182",
+"-0.9987530501824189"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 30.0,
+"gain": -2.8,
+"q": 2.8,
+"biquads": {
+"96000": {
+"b": [
+"0.9998865289019437",
+"-1.9991725910814484",
+"0.9992899159049536"
+],
+"a": [
+"1.9991725910814484",
+"-0.9991764448068974"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 75.0,
+"gain": 0.2,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000056378173865",
+"-1.9951351785101563",
+"0.9951028376808199"
+],
+"a": [
+"1.9951351785101563",
+"-0.9951592158546846"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Lady%20of%20Silence%20-%20The%20Mataviejitas%20Murders/The%20Lady%20of%20Silence%20-%20The%20Mataviejitas%20Murders%20(2023)%20(sp)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Lady%20of%20Silence%20-%20The%20Mataviejitas%20Murders/The%20Lady%20of%20Silence%20-%20The%20Mataviejitas%20Murders%20(2023)%20(sp)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "lady of silence: the mataviejitas murders",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Between 1998 and 2005, a wave of murders targeting elderly women hit Mexico City, triggering the hunt for \u2014 and capture \u2014 of a most unlikely suspect.",
+"theMovieDB": "1142216",
+"rating": "R",
+"runtime": "111",
+"genres": [
+"Documentary",
+"Crime"
+],
+"altTitle": "La Dama del Silencio: El caso Mataviejitas",
+"collection": {},
+"underlying": "The Lady of Silence- The Mataviejitas Murders (2023) BEQ DD+",
+"digest": "dbdb2ce97eed994ae8e6f16f98d766d2fc4057fb0e8369aea62c0a0a774e0ed2",
+"created_at": 1798770200,
+"updated_at": 1798770200,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "The Last Duel",
 "year": "2021",
 "audioTypes": [
@@ -2309355,6 +2309767,170 @@
 "",
 "7.1",
 ""
+],
+"filterAuthor": "human"
+},
+{
+"title": "The Last Full Measure",
+"year": "2019",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/the-last-full-measure/#dts-hd-ma-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 7.6,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0001924467700694",
+"-1.9992985671052006",
+"0.9991067835664607"
+],
+"a": [
+"1.9992987604804473",
+"-0.9992990369612826"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 7.6,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0001924467700694",
+"-1.9992985671052006",
+"0.9991067835664607"
+],
+"a": [
+"1.9992987604804473",
+"-0.9992990369612826"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 7.6,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0001924467700694",
+"-1.9992985671052006",
+"0.9991067835664607"
+],
+"a": [
+"1.9992987604804473",
+"-0.9992990369612826"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 7.6,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0001924467700694",
+"-1.9992985671052006",
+"0.9991067835664607"
+],
+"a": [
+"1.9992987604804473",
+"-0.9992990369612826"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 17.0,
+"gain": -2.3,
+"q": 2.6,
+"biquads": {
+"96000": {
+"b": [
+"0.9999431893623321",
+"-1.99951035962416",
+"0.9995684079436153"
+],
+"a": [
+"1.99951035962416",
+"-0.9995115973059473"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 40.0,
+"gain": 0.2,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000301024468932",
+"-1.997408476579529",
+"0.9973852191631183"
+],
+"a": [
+"1.997408476579529",
+"-0.9974153216100115"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Last%20Full%20Measure/The%20Last%20Full%20Measure%20(2019)%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Last%20Full%20Measure/The%20Last%20Full%20Measure%20(2019)%20DTS-HD%20MA%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "last full measure",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "The incredible true story of Vietnam War hero William H. Pitsenbarger, a U.S. Air Force Pararescuemen medic who personally saved over sixty men. Thirty-two years later, Pentagon staffer Scott Huffman investigates a Congressional Medal of Honor request for Pitsenbarger and uncovers a high-level conspiracy behind the decades-long denial of the medal, prompting Huffman to put his own career on the line to seek justice for the fallen airman.",
+"theMovieDB": "442065",
+"rating": "R",
+"runtime": "116",
+"genres": [
+"Drama",
+"Action",
+"War"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "The Last Full Measure (2019) BEQ DTS-HD MA 5.1",
+"digest": "1395293a5c1343c61c052c712e7274f82947cc91ab2297de6707850576fdf782",
+"created_at": 1798770200,
+"updated_at": 1798770200,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
 ],
 "filterAuthor": "human"
 },
@@ -2320661,6 +2321237,130 @@
 ],
 "audioChannelCounts": [
 "5.1",
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "The One",
+"year": "2001",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/the-one/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 6.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000378758967842",
+"-1.9981632082754461",
+"0.9977882276286283"
+],
+"a": [
+"1.9981641506128272",
+"-0.9981660442590887"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 6.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000378758967842",
+"-1.9981632082754461",
+"0.9977882276286283"
+],
+"a": [
+"1.9981641506128272",
+"-0.9981660442590887"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 36.0,
+"gain": -1.7,
+"q": 2.6,
+"biquads": {
+"96000": {
+"b": [
+"0.9999112194162716",
+"-1.998995554776772",
+"0.9990898842376462"
+],
+"a": [
+"1.998995554776772",
+"-0.9990011036539176"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20One/The%20One%20(2001)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20One/The%20One%20(2001)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "one",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "A sheriff's deputy fights an alternate universe version of himself who grows stronger with each alternate self he kills.",
+"theMovieDB": "10796",
+"rating": "PG-13",
+"runtime": "87",
+"genres": [
+"Science Fiction",
+"Thriller",
+"Action"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "The One (2001) BEQ DD+",
+"digest": "173eccb2604272fcc81079df81d12c51fc4a46154f8d9cfb6aea472b3f55a8f1",
+"created_at": 1798770200,
+"updated_at": 1798770200,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
 ""
 ],
 "filterAuthor": "human"
@@ -2332645,6 +2333345,189 @@
 "filterAuthor": "human"
 },
 {
+"title": "The Unholy",
+"year": "2021",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/the-unholy/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 12.0,
+"gain": 7.9,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002402141221416",
+"-1.999165450197178",
+"0.9989262076999786"
+],
+"a": [
+"1.9991657403646916",
+"-0.9991661316546065"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 12.0,
+"gain": 7.9,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002402141221416",
+"-1.999165450197178",
+"0.9989262076999786"
+],
+"a": [
+"1.9991657403646916",
+"-0.9991661316546065"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 12.0,
+"gain": 7.9,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002402141221416",
+"-1.999165450197178",
+"0.9989262076999786"
+],
+"a": [
+"1.9991657403646916",
+"-0.9991661316546065"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 5.9,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003723840371006",
+"-1.9981579323741037",
+"0.9977893049608046"
+],
+"a": [
+"1.9981588583993237",
+"-0.9981607629726856"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 5.9,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0003723840371006",
+"-1.9981579323741037",
+"0.9977893049608046"
+],
+"a": [
+"1.9981588583993237",
+"-0.9981607629726856"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 33.0,
+"gain": -2.5,
+"q": 2.6,
+"biquads": {
+"96000": {
+"b": [
+"0.9998800958032152",
+"-1.9990365094739082",
+"0.9991610763626533"
+],
+"a": [
+"1.9990365094739082",
+"-0.9990411721658685"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Unholy/The%20Unholy%20(2021)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/The%20Unholy/The%20Unholy%20(2021)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "unholy",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Alice is a young hearing-impaired girl who, after a supposed visitation from the Virgin Mary, is inexplicably able to hear, speak and heal the sick. As word spreads and people from near and far flock to witness her miracles, a disgraced journalist hoping to revive his career visits the small New England town to investigate. When terrifying events begin to happen all around, he starts to question if these phenomena are the works of the Virgin Mary or something much more sinister.",
+"theMovieDB": "632357",
+"rating": "PG-13",
+"runtime": "99",
+"genres": [
+"Horror",
+"Mystery"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "The Unholy (2021) BEQ DD+",
+"digest": "33098b6e8f2fbf2bf959fa3de5009373b604c87129079ce3a806b8857f56be36",
+"created_at": 1798770200,
+"updated_at": 1798770200,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "The Unholy Trinity",
 "year": "2025",
 "audioTypes": [
@@ -2338881,6 +2339764,129 @@
 "filterAuthor": "human"
 },
 {
+"title": "To Catch a Killer",
+"year": "2023",
+"audioTypes": [
+"DTS-HD MA 5.1"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/to-catch-a-killer/#dts-hd-ma-51",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 25.0,
+"gain": 8.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0005393038550634",
+"-1.9982902616225218",
+"0.9977553211825778"
+],
+"a": [
+"1.9982916233627754",
+"-0.998293263297388"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 26.0,
+"gain": 3.0,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000984215902882",
+"-1.999519952762023",
+"0.9994244262495217"
+],
+"a": [
+"1.999519952762023",
+"-0.9995228478398097"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 31.0,
+"gain": -3.1,
+"q": 2.2,
+"biquads": {
+"96000": {
+"b": [
+"0.999834640952594",
+"-1.9988940723041053",
+"0.9990635457010768"
+],
+"a": [
+"1.9988940723041053",
+"-0.9988981866536707"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/To%20Catch%20a%20Killer/To%20Catch%20a%20Killer%20(2023)%20DTS-HD%20MA%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/To%20Catch%20a%20Killer/To%20Catch%20a%20Killer%20(2023)%20DTS-HD%20MA%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "to catch a killer",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Baltimore. New Year's Eve. A talented but troubled police officer is recruited by the FBI's chief investigator to help profile and track down a mass murderer.",
+"theMovieDB": "605886",
+"rating": "R",
+"runtime": "119",
+"genres": [
+"Thriller",
+"Crime",
+"Drama"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "To Catch a Killer (2023) BEQ DTS-HD MA 5.1",
+"digest": "e84feec3f6238158425a9fe90b073dcc073353110a42467d431f413e1da517aa",
+"created_at": 1798770200,
+"updated_at": 1798770200,
+"audioCodecs": [
+"DTS-HD MA"
+],
+"audioChannelCounts": [
+"5.1"
+],
+"filterAuthor": "human"
+},
+{
 "title": "Together",
 "year": "2025",
 "audioTypes": [
@@ -2340189,6 +2341195,153 @@
 "filterAuthor": "human"
 },
 {
+"title": "Transporter 3",
+"year": "2008",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/transporter-3/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002027506418185",
+"-1.9993065836021406",
+"0.9991045116430174"
+],
+"a": [
+"1.9993067878492643",
+"-0.9993070580377119"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002027506418185",
+"-1.9993065836021406",
+"0.9991045116430174"
+],
+"a": [
+"1.9993067878492643",
+"-0.9993070580377119"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000405564975543",
+"-1.998612699125038",
+"0.9982098479400572"
+],
+"a": [
+"1.9986135158305778",
+"-0.9986145962100599"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 26.0,
+"gain": -1.9,
+"q": 2.6,
+"biquads": {
+"96000": {
+"b": [
+"0.9999282990801617",
+"-1.999267227905591",
+"0.9993418235372994"
+],
+"a": [
+"1.999267227905591",
+"-0.9992701226174612"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 80.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000030062545675",
+"-1.9947802614526042",
+"0.9947775432360203"
+],
+"a": [
+"1.9947802614526042",
+"-0.9948076057816954"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/Transporter/Transporter%203%20(2008)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/Transporter/Transporter%203%20(2008)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "transporter 3",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Frank Martin puts the driving gloves on to deliver Valentina, the kidnapped daughter of a Ukrainian government official, from Marseilles to Odessa on the Black Sea. En route, he has to contend with thugs who want to intercept Valentina's safe delivery and not let his personal feelings get in the way of his dangerous objective.",
+"theMovieDB": "13387",
+"rating": "PG-13",
+"runtime": "104",
+"genres": [
+"Action",
+"Thriller",
+"Crime"
+],
+"altTitle": "",
+"collection": {
+"id": "9518",
+"name": "The Transporter Collection"
+},
+"underlying": "Transporter 3 (2008) BEQ DD+",
+"digest": "385d2b15cab3c461ed2d933cc1fdb16a198e9f54f2143053a52f65f9283eb7d7",
+"created_at": 1798770200,
+"updated_at": 1798770200,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Trap",
 "year": "2024",
 "audioTypes": [
@@ -2340816,6 +2341969,135 @@
 "updated_at": 1794166571,
 "audioCodecs": [
 "DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "Trolls",
+"year": "2016",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/trolls/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0004314078038012",
+"-1.9986324560703128",
+"0.9982038413288543"
+],
+"a": [
+"1.9986333277328339",
+"-0.9986343774701348"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 8.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0004314078038012",
+"-1.9986324560703128",
+"0.9982038413288543"
+],
+"a": [
+"1.9986333277328339",
+"-0.9986343774701348"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 28.0,
+"gain": -2.7,
+"q": 2.2,
+"biquads": {
+"96000": {
+"b": [
+"0.9998700731001126",
+"-1.9990240471918606",
+"0.9991573308646752"
+],
+"a": [
+"1.9990240471918606",
+"-0.9990274039647875"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 80.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000030062545675",
+"-1.9947802614526042",
+"0.9947775432360203"
+],
+"a": [
+"1.9947802614526042",
+"-0.9948076057816954"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/Trolls/Trolls%20(2016)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/T/Trolls/Trolls%20(2016)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "trolls",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "After the monstrous Bergens invade Troll Village, Princess Poppy, the happiest Troll ever born, and overly-cautious, curmudgeonly outcast Branch set off on a journey to rescue her friends. Their mission is full of adventure and mishaps, as this mismatched duo try to tolerate each other long enough to get the job done.",
+"theMovieDB": "136799",
+"rating": "PG",
+"runtime": "92",
+"genres": [
+"Adventure",
+"Animation",
+"Comedy",
+"Family",
+"Fantasy"
+],
+"altTitle": "",
+"collection": {
+"id": "489724",
+"name": "The Trolls Collection"
+},
+"underlying": "Trolls (2016) BEQ DD+",
+"digest": "4a2dca82e7874d5e887b2c7cfe6aac24527726c3270501b61b03de44f3a9d375",
+"created_at": 1798770200,
+"updated_at": 1798770200,
+"audioCodecs": [
+"DD+"
 ],
 "audioChannelCounts": [
 ""
@@ -2346316,6 +2347598,130 @@
 "filterAuthor": "human"
 },
 {
+"title": "Victorian Psycho",
+"year": "2026",
+"audioTypes": [
+"DD+"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/victorian-psycho/#dd",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002027506418185",
+"-1.9993065836021406",
+"0.9991045116430174"
+],
+"a": [
+"1.9993067878492643",
+"-0.9993070580377119"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002027506418185",
+"-1.9993065836021406",
+"0.9991045116430174"
+],
+"a": [
+"1.9993067878492643",
+"-0.9993070580377119"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002027506418185",
+"-1.9993065836021406",
+"0.9991045116430174"
+],
+"a": [
+"1.9993067878492643",
+"-0.9993070580377119"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 19.0,
+"gain": -1.1,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999737406754535",
+"-1.999556939417627",
+"0.9995847448099633"
+],
+"a": [
+"1.999556939417627",
+"-0.9995584854854168"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/V/Victorian%20Psycho/Victorian%20Psycho%20(2026)%20DD%2B%205.1.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/V/Victorian%20Psycho/Victorian%20Psycho%20(2026)%20DD%2B%205.1hm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "victorian psycho",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be\u2014but the truth may be far more dangerous than they imagine.",
+"theMovieDB": "1379486",
+"rating": "R",
+"runtime": "102",
+"genres": [
+"Horror",
+"Thriller"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Victorian Psycho (2026) BEQ DD+",
+"digest": "bf870ca452d2995e704edda20ad762b2cc2a9dc8f9776c737d737f4aaf193ac9",
+"created_at": 1798770200,
+"updated_at": 1798770200,
+"audioCodecs": [
+"DD+"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Vindicta",
 "year": "2023",
 "audioTypes": [
@@ -2349664,6 +2351070,207 @@
 "digest": "1ef732dbb6bc41ac853c0939b9a7636dd910430465d3ae967de8fe4f7c7fc1a0",
 "created_at": 1757441875,
 "updated_at": 1757445136,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
+"title": "Wendy",
+"year": "2020",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/wendy/#dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002027506418185",
+"-1.9993065836021406",
+"0.9991045116430174"
+],
+"a": [
+"1.9993067878492643",
+"-0.9993070580377119"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002027506418185",
+"-1.9993065836021406",
+"0.9991045116430174"
+],
+"a": [
+"1.9993067878492643",
+"-0.9993070580377119"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 10.0,
+"gain": 8.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0002027506418185",
+"-1.9993065836021406",
+"0.9991045116430174"
+],
+"a": [
+"1.9993067878492643",
+"-0.9993070580377119"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 15.0,
+"gain": -2.0,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"0.9999622476904695",
+"-1.9996319241249414",
+"0.9996706400860328"
+],
+"a": [
+"1.9996319241249414",
+"-0.9996328877765023"
+]
+}
+}
+},
+{
+"type": "LowShelf",
+"freq": 18.0,
+"gain": 10.0,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.0004585315573546",
+"-1.9988211390433428",
+"0.9983650741306309"
+],
+"a": [
+"1.9988219823549016",
+"-0.9988227623764266"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 20.0,
+"gain": 2.8,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.0000706202357916",
+"-1.99962697687089",
+"0.9995580697897255"
+],
+"a": [
+"1.99962697687089",
+"-0.9996286900255171"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 26.0,
+"gain": -2.2,
+"q": 2.6,
+"biquads": {
+"96000": {
+"b": [
+"0.9999169220464659",
+"-1.9992545186432236",
+"0.999340491290226"
+],
+"a": [
+"1.9992545186432236",
+"-0.9992574133366919"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 80.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000030062545675",
+"-1.9947802614526042",
+"0.9947775432360203"
+],
+"a": [
+"1.9947802614526042",
+"-0.9948076057816954"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/W/Wendy/Wendy%20(2020)%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/W/Wendy/Wendy%20(2020)%20DD%2B%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "wendy",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "A re-imagining of \"Peter Pan\" from the point of view of Wendy Darling, who finds herself lost on a mysterious island where aging and time have come unglued. She must fight to save her family, her freedom and the joyous spirit of youth.",
+"theMovieDB": "399363",
+"rating": "PG-13",
+"runtime": "111",
+"genres": [
+"Fantasy",
+"Drama"
+],
+"altTitle": "",
+"collection": {},
+"underlying": "Wendy (2020) BEQ DD+ Atmos",
+"digest": "d9324345a2badd19dd8c3768a0378e8feddf22e292098b448b08eda845bf15c0",
+"created_at": 1798770200,
+"updated_at": 1798770200,
 "audioCodecs": [
 "DD+ Atmos"
 ],
