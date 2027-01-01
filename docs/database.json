@@ -2176444,6 +2176444,151 @@
 "filterAuthor": "human"
 },
 {
+"title": "Focker In-Law",
+"year": "2026",
+"audioTypes": [
+"DD+ Atmos"
+],
+"content_type": "film",
+"author": "mikejl",
+"catalogue_url": "https://beqcatalogue.readthedocs.io/en/latest/mikejl/focker-in-law/#dd-atmos",
+"filters": [
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000379806853703",
+"-1.998592654274975",
+"0.9982154841895409"
+],
+"a": [
+"1.9985934167011294",
+"-0.998594528617089"
+]
+}
+},
+"count": 1
+},
+{
+"type": "LowShelf",
+"freq": 20.0,
+"gain": 7.5,
+"q": 0.75,
+"biquads": {
+"96000": {
+"b": [
+"1.000379806853703",
+"-1.998592654274975",
+"0.9982154841895409"
+],
+"a": [
+"1.9985934167011294",
+"-0.998594528617089"
+]
+}
+},
+"count": 1
+},
+{
+"type": "PeakingEQ",
+"freq": 26.0,
+"gain": -3.3,
+"q": 2.2,
+"biquads": {
+"96000": {
+"b": [
+"0.9998522476026559",
+"-1.9990622252195511",
+"0.9992128720319445"
+],
+"a": [
+"1.9990622252195511",
+"-0.9990651196346005"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 55.0,
+"gain": 0.1,
+"q": 3.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000006903164831",
+"-1.9987947369609627",
+"0.9988007841965291"
+],
+"a": [
+"1.9987947369609627",
+"-0.9988076873613604"
+]
+}
+}
+},
+{
+"type": "PeakingEQ",
+"freq": 90.0,
+"gain": 0.1,
+"q": 1.0,
+"biquads": {
+"96000": {
+"b": [
+"1.000033809350989",
+"-1.994125862230346",
+"0.9941266492975938"
+],
+"a": [
+"1.994125862230346",
+"-0.9941604586485825"
+]
+}
+}
+}
+],
+"images": [
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/F/Focker%20In-Law/Focker%20In-Law%20(2026)%20DD%2B%20Atmos.jpg",
+"https://raw.githubusercontent.com/MikejLarson/Images/refs/heads/main/F/Focker%20In-Law/Focker%20In-Law%20(2026)%20DD%2B%20Atmoshm.jpg"
+],
+"warning": "",
+"mv": "0",
+"avs": "",
+"sortTitle": "focker in-law",
+"edition": "",
+"note": "",
+"language": "English",
+"source": "Disc",
+"overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
+"theMovieDB": "1400336",
+"rating": "PG-13",
+"runtime": "105",
+"genres": [
+"Comedy",
+"Romance"
+],
+"altTitle": "",
+"collection": {
+"id": "51509",
+"name": "Meet the Parents Collection"
+},
+"underlying": "Focker In-Law (2026) BEQ DD+ Atmos",
+"digest": "3134f5a5e324e86cc064762049606c4245779a7639d8266aa3e92295c2e94dff",
+"created_at": 1798814935,
+"updated_at": 1798814935,
+"audioCodecs": [
+"DD+ Atmos"
+],
+"audioChannelCounts": [
+""
+],
+"filterAuthor": "human"
+},
+{
 "title": "Foe",
 "year": "2023",
 "audioTypes": [
